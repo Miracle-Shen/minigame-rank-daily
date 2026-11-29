@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "name": "Tidy Room!",
+ "updated_at": "2026-11-29",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Circle Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 4,
+   "ios/日区免费榜": 9
+  },
+  "platform_app_ids": {
+   "ios": "6831317859"
+  },
+  "first_seen": "2026-11-24",
+  "appearances": 4,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "手绘插画风，俯视房间场景 + 密集小物件贴图，白描边圆润填色",
+  "dims": {
+   "engine": 2,
+   "art": 5,
+   "anim": 2,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "玩法只有点击拾取、层级遮挡与槽位计数，成熟引擎的常规 UI 层即可承载，不需要自研框架",
+   "art": "每个房间是一整张手绘插画，再拆成数十件可独立点击的物品贴图；包体 490MB 几乎全是这套场景资产，是本品最大的成本项",
+   "anim": "只有物品飞入篮子、消失缩放与轻微弹跳，无骨骼动画，Tween 即可",
+   "physics": "无刚体模拟，但有遮挡层级判定——点上层物品会露出下层，这层排序规则需要与美术交付严格对齐",
+   "logic": "需要关卡编辑器：物品坐标与遮挡层级、每轮篮子的品类与配额、可解性校验；数十关的内容量不算小",
+   "data": "只有关卡进度与金币，没有养成线，数值层极薄",
+   "server": "纯单机，无联网，进度靠本地存档",
+   "audio": "定制 BGM 加拾取/装满音效，量级常规"
+  },
+  "asset_notes": "素材是 2D 手绘场景与独立物品切片，可用 AI 生图 + 人工切图批量产出房间，边际成本随房间数递减；难点在遮挡关系要与美术分层一一对上，不是画不出来而是切不准",
+  "notes": "同玩法国内已跑出疯狂收杂物、不停找找找、指尖快消三款，本品是同一机制向海外的平移；490MB 对寻物类明显偏重，说明它把预算压在场景插画而不是系统上",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "顶部三个篮子各自写明品类与目标数（如 Vegetable 0/7），在塞满杂物的房间里点出属于该品类的物品，装满即消掉换新篮；点错会进下方 7 格暂存槽，槽满即失败。没有倒计时，一关 1-3 分钟，通关后房间被清空再进下一间。",
+  "highlights": [
+   "核心反馈不是「找到了」，而是画面从杂乱逐格变干净——不需要任何数值奖励，玩家自己就能感知到在推进",
+   "物品藏物品，点开一件可能翻出底下的三件，制造「先搬哪件」的顺序决策，比纯找茬多一层思考",
+   "篮子装满就自动换新目标，目标连续滚动，玩家不用回主界面就能一直玩下去",
+   "失败只有一种（槽满），且误点只是进暂存不扣命，整体压强很低，适合睡前与通勤"
+  ],
+  "innovations": [
+   "对国内同类做减法：去掉倒计时、生命与多层系统，把失败条件收窄成唯一一条，把「解压工具」的定位做实",
+   "把广告点做成「救援」而非「加速」——槽将满时玩家主动求助，变现发生在用户最需要那一刻"
+  ],
+  "target_user": "25-45 岁泛休闲用户，女性占比更高，通勤与睡前碎片时间",
+  "monetization": "IAA 为主 + 轻内购（去广告/金币）。广告位集中在三处：槽位将满时加槽或加篮子、失败续命、过关插屏。Google Play 评论集中投诉广告层级多、5 格实际用满第 5 格即判负、一关只给 20-40 金币而复活要 1-2k",
+  "lifecycle": "短平快买量型：11-18 上线、11-21 进美榜、11-25 到第 4，单日下载破 15 万，上线前后单日最高新增 154 条素材；靠关卡包更新与素材迭代维持，不是长线养成"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "机制与国内疯狂收杂物、不停找找找完全同构，代码量小、无联网无物理，一个有基建的前端一周能出可玩版；真正的门槛在关卡美术与关卡量，而不在技术。题材与房间场景可任意替换，换皮即差异化，是本品类里成本最低的一档。但它已用「广告过载」把口碑做坏，照搬变现节奏会重踩同一个坑。",
+  "suggestions": [
+   "题材换成「后备箱装行李」——按目的地清单收物，篮子改成行李箱分层，天然带出行场景与分享欲",
+   "把固定配额改成按当前可见物品数动态配比，从根上消掉「配额卡死导致无解」这个被差评点名的死局",
+   "暂存槽给到 7 格且最后一格才做广告位，把「第 5 格即判负」的挫败改成「最后一格才求助」",
+   "每关自动生成一张清理前后对比图当分享素材，零成本获量，也顺带解决「房间美术贵」的传播问题"
+  ],
+  "risks": [
+   "堆叠寻物 + 分类消除在国内外都已饱和，同题材直接撞车，买量成本高",
+   "一房间需要数十件独立物品贴图且遮挡关系要对齐，美术是硬成本，不是外包就能糊过去",
+   "它已验证「广告密度过高会被差评」，照搬其变现节奏会同时踩到平台与用户两端"
+  ],
+  "effort": "25–40 人日（1 前端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "「画面一点点变干净」这层反馈不需要数值奖励就成立：本作上线 7 天冲到美榜第 4、单日下载 15 万、iOS 4.8 分 1063 条评价，说明低压解压的定位在买量之外也留得住人"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（篮子要什么就点什么），零教学；去掉原作「第 5 格即判负」的苛刻度体验不会掉，我们的存量用户首日不会因为看不懂或太难而流失"
+    },
+    {
+     "lens": "业务",
+     "text": "机制与题材完全解耦，篮子 + 暂存槽 + 遮挡三件套不依赖 IP 与剧情，可整块搬进现成活动位，约一周开发量就能出可玩版"
+    },
+    {
+     "lens": "业务",
+     "text": "活动位现在缺的是不靠推送的每日回访理由，这套「每日一间房」天然是日更内容位；不做则活动位只能继续做一次性抽奖"
+    }
+   ],
+   "how": [
+    "先做「每日一间房」活动：一间房 = 一关、暂存槽 6 格，入口挂一号位，两周内看次日留存与广告渗透率",
+    "把「槽将满 → 看广告加槽」做成唯一救援广告位跑 A/B，用它的触发时机对照现有激励视频点位校准价值"
+   ],
+   "gain": [
+    "一套可复用的「每日内容位」框架，之后每天换一间房即可持续供给，不必每次重做活动",
+    "拿到「救援式广告」的点击率与转化基准，可直接用于校准自有激励视频点位的定价",
+    "房间美术可 AI 生图 + 人工切图批量产，边际成本随房间数递减，是最便宜的内容扩容方式",
+    "明确砍掉长线养成与赛季体系，省下一整套数值设计与调优投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Circle Games 自研自发，2026 年 9 月刚拿腾讯领投的 2500 万美元 A 轮（累计 3225 万），不缺钱也不缺买量能力，没有放代理的动机",
+    "本品是其第三款产品（前作 Sort Express 已到千万级月流水），唯一可谈的只有美术外包或素材授权，量级不对等"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商大促凑单",
+     "how": "篮子改成「满 N 件同品类解锁优惠券」，暂存槽当购物车容量，点错即占用一个购物车位"
+    },
+    {
+     "scene": "品牌私域签到",
+     "how": "每日一间房改成每日清理一个「待办清单」，槽位当当日精力，清完领积分"
+    }
+   ]
+  },
+  "summary": "机制可整块搬做日更活动位，救援广告位可校准定价"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a7/8b/ada78b82-06a2-9858-3df2-0afebfa849b4/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/1a/8d/cd1a8d6b-18ce-a355-0f9a-90e8dafb1584/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/14/c0/1f14c03d-c70e-b328-aca4-4703af57d26b/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/3c/f4/eb3cf48c-4d86-f523-5017-e0db5cdb20ca/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/eb/da5deb05-0043-9d79-87c3-c13c32977dd7/SplashMarketing.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/8d/50/3a8d50bf-5bcd-cb05-2f45-537aa142390e/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a0/46/c1a04650-b744-5f17-5f22-98a0a0d04319/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/a2/e2/cfa2e2c9-299d-71fd-b033-ec66140939b3/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/47/10/0c471001-75aa-871e-bd2c-52b0707a09c6/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/da/98/64da98b4-4439-561b-13cf-fddd8e844ff1/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/f9/a1/57f9a1ac-c76b-f890-bf7b-a34b66a7dbd5/SplashMarketing.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/4b/51/4b4b517b-fdb5-f634-b392-112fe89d4bdd/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "美区 iOS 包体 490,254,336 字节、v1.0.5、2026-11-18 上线、4.80 分 1063 条评价",
+   "level": "confirmed"
+  },
+  {
+   "claim": "11-21 首进美榜、11-25 升至免费榜第 4；截至 11-26 累计下载超 70 万、单日破 15 万；11-12 开始投放，单日最高新增 154 条素材",
+   "level": "confirmed"
+  },
+  {
+   "claim": "发行商 Circle Games 成立于 2024 年伊斯坦布尔，创始团队来自 Gram Games / Dream Games / Good Job Games；2026 年 9 月完成腾讯领投 2500 万美元 A 轮，累计 3225 万",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法为顶部篮子配额 + 场景点选 + 7 格暂存槽，槽满失败、无倒计时（商店截图与官方描述一致）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 评论集中投诉广告层级多、用满第 5 格即判负、一关 20-40 金币而复活需 1-2k",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断为 Unity：土耳其休闲团队常规选择，且上架 Google Play Games on PC；未见官方技术披露",
+   "level": "inferred"
+  },
+  {
+   "claim": "与国内疯狂收杂物 / 不停找找找 / 指尖快消为同一玩法族，团队与国内小游戏生态有无渊源目前无公开信息",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/tidy-room/id6831317859",
+  "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom",
+  "https://www.baijing.cn/article/57540",
+  "https://www.bijetic.com/circle-games"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Tidy Room!",
+  "country": "us",
+  "track_id": 6831317859,
+  "seller": "Circle Games Teknoloji Anonim Sirketi",
+  "genres": [
+   "Games",
+   "Puzzle",
+   "Casual"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a7/8b/ada78b82-06a2-9858-3df2-0afebfa849b4/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/1a/8d/cd1a8d6b-18ce-a355-0f9a-90e8dafb1584/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/14/c0/1f14c03d-c70e-b328-aca4-4703af57d26b/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/3c/f4/eb3cf48c-4d86-f523-5017-e0db5cdb20ca/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/eb/da5deb05-0043-9d79-87c3-c13c32977dd7/SplashMarketing.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/8d/50/3a8d50bf-5bcd-cb05-2f45-537aa142390e/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a0/46/c1a04650-b744-5f17-5f22-98a0a0d04319/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/a2/e2/cfa2e2c9-299d-71fd-b033-ec66140939b3/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/47/10/0c471001-75aa-871e-bd2c-52b0707a09c6/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/da/98/64da98b4-4439-561b-13cf-fddd8e844ff1/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/f9/a1/57f9a1ac-c76b-f890-bf7b-a34b66a7dbd5/SplashMarketing.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/4b/51/4b4b517b-fdb5-f634-b392-112fe89d4bdd/5.jpg/626x1112bb.jpg"
+  ],
+  "description": "A bedroom floor full of stray things. A kitchen counter lost under mugs. A study where nothing made it back to the shelf. Tidy Room! hands you the mess and a few baskets, and asks you to put it right.\n\nEach basket names what it wants. Hunt through the room, tap the right things, and watch the clutter disappear. Objects hide under other objects, so the fun is in the order: what do you pick up first?\n\nPlay at your own pace. There is no countdown, just a room that looks better every time you find the thing a basket asked for.\n\nWhat you will do\n• Explore illustrated rooms, from quiet studies to busy kitchens\n• Fill baskets by finding the items they ask for\n• Dig through piles to reach what is hidden underneath\n• Plan your taps so the tray does not overflow\n• Clear one level and start the next\n\nOne room at a time, until the house feels like home again.",
+  "release_notes": "- Bug Fixes & Improvements",
+  "file_size_bytes": 490254336,
+  "min_os": "15.0",
+  "version": "1.0.5",
+  "release_date": "2026-11-18",
+  "rating": 4.79586,
+  "rating_count": 1063,
+  "price": "Free",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/us/app/tidy-room/id6831317859?uo=4",
+  "fetched_at": "2026-11-25T12:13:05+08:00"
+ },
+ "slug": "Tidy_Room_64fe96"
+}

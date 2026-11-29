@@ -1,0 +1,153 @@
+{
+ "batch": 30,
+ "total_batches": 30,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_30.json",
+ "games": [
+  {
+   "name": "Tidy Room!",
+   "boards": [
+    "ios/日区免费榜",
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 4,
+    "ios/日区免费榜": 9
+   },
+   "category_l1": "Games",
+   "category_l2": "",
+   "publisher": "Circle Games",
+   "first_seen": "2026-11-24",
+   "appearances": 4,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "Tidy Room!",
+    "country": "us",
+    "track_id": 6831317859,
+    "seller": "Circle Games Teknoloji Anonim Sirketi",
+    "genres": [
+     "Games",
+     "Puzzle",
+     "Casual"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a7/8b/ada78b82-06a2-9858-3df2-0afebfa849b4/1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/1a/8d/cd1a8d6b-18ce-a355-0f9a-90e8dafb1584/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/14/c0/1f14c03d-c70e-b328-aca4-4703af57d26b/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/3c/f4/eb3cf48c-4d86-f523-5017-e0db5cdb20ca/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/eb/da5deb05-0043-9d79-87c3-c13c32977dd7/SplashMarketing.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/8d/50/3a8d50bf-5bcd-cb05-2f45-537aa142390e/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a0/46/c1a04650-b744-5f17-5f22-98a0a0d04319/1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/a2/e2/cfa2e2c9-299d-71fd-b033-ec66140939b3/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/47/10/0c471001-75aa-871e-bd2c-52b0707a09c6/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/da/98/64da98b4-4439-561b-13cf-fddd8e844ff1/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/f9/a1/57f9a1ac-c76b-f890-bf7b-a34b66a7dbd5/SplashMarketing.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/4b/51/4b4b517b-fdb5-f634-b392-112fe89d4bdd/5.jpg/626x1112bb.jpg"
+    ],
+    "description": "A bedroom floor full of stray things. A kitchen counter lost under mugs. A study where nothing made it back to the shelf. Tidy Room! hands you the mess and a few baskets, and asks you to put it right.\n\nEach basket names what it wants. Hunt through the room, tap the right things, and watch the clutter disappear. Objects hide under other objects, so the fun is in the order: what do you pick up first?\n\nPlay at your own pace. There is no countdown, just a room that looks better every time you find the thing a basket asked for.\n\nWhat you will do\n• Explore illustrated rooms, from quiet studies to busy kitchens\n• Fill baskets by finding the items they ask for\n• Dig through piles to reach what is hidden underneath\n• Plan your taps so the tray does not overflow\n• Clear one level and start the next\n\nOne room at a time, until the house feels like home again.",
+    "release_notes": "- Bug Fixes & Improvements",
+    "file_size_bytes": 490254336,
+    "min_os": "15.0",
+    "version": "1.0.5",
+    "release_date": "2026-11-18",
+    "rating": 4.79586,
+    "rating_count": 1063,
+    "price": "Free",
+    "advisory": "4+",
+    "url": "https://apps.apple.com/us/app/tidy-room/id6831317859?uo=4",
+    "fetched_at": "2026-11-25T12:13:05+08:00"
+   }
+  },
+  {
+   "name": "ケロロ軍曹 ぽちっと大出動であります!",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 5
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "G HOLDINGS CO., LTD.",
+   "first_seen": "2026-11-25",
+   "appearances": 3,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:32:50+08:00"
+   }
+  },
+  {
+   "name": "アズールプロミリア",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 4
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "YOSTAR LIMITED",
+   "first_seen": "2026-11-25",
+   "appearances": 3,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:33:06+08:00"
+   }
+  },
+  {
+   "name": "动物搬搬砖",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 9,
+    "wx/畅玩榜": 14
+   },
+   "category_l1": "休闲",
+   "category_l2": "消除",
+   "publisher": "广州摩摩达科技有限公司",
+   "first_seen": "2026-11-25",
+   "appearances": 3,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:32:30+08:00"
+   }
+  }
+ ]
+}

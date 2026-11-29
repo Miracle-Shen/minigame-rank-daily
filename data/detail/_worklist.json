@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-27T22:37:59+08:00",
+ "generated_at": "2026-11-29T12:15:24+08:00",
  "source": "today",
  "total": 151,
- "pending": 61,
- "done": 90,
+ "pending": 57,
+ "done": 94,
  "with_icon": 36,
  "entries": [
   {
@@ -128,130 +128,6 @@
    "first_seen": "2026-11-24",
    "appearances": 2,
    "best_rank": 14,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "我叫MT:崛起",
-   "slug": "我叫MT_崛起_dd1308",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "wx/畅销榜"
-   ],
-   "ranks": {
-    "wx/畅销榜": 4
-   },
-   "platform_app_ids": {
-    "wx": "wx96d5cd65b58b13b2"
-   },
-   "publisher": "海南祺曜互动娱乐有限公司",
-   "category_l1": "角色",
-   "category_l2": "卡牌",
-   "first_seen": "2026-09-02",
-   "appearances": 13,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "ホロライブ麻雀 -ホロじゃん-",
-   "slug": "ホロライブ麻雀_ホロじゃん_76b4ff",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 1
-   },
-   "platform_app_ids": {
-    "ios": "6762111285"
-   },
-   "publisher": "Aiming Inc.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-25",
-   "appearances": 3,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "デジモンアリシオン",
-   "slug": "デジモンアリシオン_9bd446",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 3
-   },
-   "platform_app_ids": {
-    "ios": "6740988190"
-   },
-   "publisher": "BANDAI Co., Ltd.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-26",
-   "appearances": 2,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "Jelly Busters: Puzzle Game",
-   "slug": "Jelly_Busters_Puzzle_Game_c90352",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/美区免费榜"
-   ],
-   "ranks": {
-    "ios/美区免费榜": 3
-   },
-   "platform_app_ids": {
-    "ios": "6756058501"
-   },
-   "publisher": "Moon Active",
-   "category_l1": "Games",
-   "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 26,
-   "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2766,6 +2642,37 @@
    }
   },
   {
+   "name": "我叫MT:崛起",
+   "slug": "我叫MT_崛起_dd1308",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "wx/畅销榜"
+   ],
+   "ranks": {
+    "wx/畅销榜": 4
+   },
+   "platform_app_ids": {
+    "wx": "wx96d5cd65b58b13b2"
+   },
+   "publisher": "海南祺曜互动娱乐有限公司",
+   "category_l1": "角色",
+   "category_l2": "卡牌",
+   "first_seen": "2026-09-02",
+   "appearances": 13,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "无尽冬日",
    "slug": "无尽冬日_41b1c1",
    "status": "done",
@@ -3469,6 +3376,37 @@
    }
   },
   {
+   "name": "ホロライブ麻雀 -ホロじゃん-",
+   "slug": "ホロライブ麻雀_ホロじゃん_76b4ff",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 1
+   },
+   "platform_app_ids": {
+    "ios": "6762111285"
+   },
+   "publisher": "Aiming Inc.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-25",
+   "appearances": 3,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "モンスターハンターアウトランダーズ",
    "slug": "モンスターハンターアウトランダーズ_4f68bb",
    "status": "done",
@@ -3717,6 +3655,37 @@
    }
   },
   {
+   "name": "デジモンアリシオン",
+   "slug": "デジモンアリシオン_9bd446",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 3
+   },
+   "platform_app_ids": {
+    "ios": "6740988190"
+   },
+   "publisher": "BANDAI Co., Ltd.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-26",
+   "appearances": 2,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "[777Real]パチスロ かぐや様は告らせたい",
    "slug": "777Real_パチスロ_かぐや様は告らせたい_f1dadb",
    "status": "done",
@@ -3829,6 +3798,37 @@
    "category_l2": "塔防",
    "first_seen": "2026-06-29",
    "appearances": 145,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "Jelly Busters: Puzzle Game",
+   "slug": "Jelly_Busters_Puzzle_Game_c90352",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 3
+   },
+   "platform_app_ids": {
+    "ios": "6756058501"
+   },
+   "publisher": "Moon Active",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
+   "appearances": 26,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
