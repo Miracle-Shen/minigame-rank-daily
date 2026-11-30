@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "name": "シノビNEXUS ―閃乱カグラ― (シノネク)",
+ "updated_at": "2026-11-30",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "HONEY PARADE GAMES Inc.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 1
+  },
+  "platform_app_ids": {
+   "ios": "6569243522"
+  },
+  "first_seen": "2026-11-28",
+  "appearances": 2,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "3D（赛璐珞着色 Cel-look）",
+  "art_style": "日系赛璐珞 3D，角色建模接近动画立绘质感，换装部件量大",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 5,
+   "physics": 2,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "成熟手游框架即可承载回合制战斗与 3D 展示，不需要改引擎能力，但要接抽卡、亲爱度、换装多套子系统",
+   "art": "每位角色一套赛璐珞 3D 模型，服装按上下装拆分可自由组合，服装种类随养成解锁，资产是纯手工的量",
+   "anim": "对话时表情与动作随台词变化，必杀技有专门演出，属于骨骼动画加分镜演出的组合",
+   "logic": "编队为前卫 3 人／后卫 2 人，护盾→弱点属性削防→BREAK 封行动→BURST 点数增幅，决策链完整但要靠关卡数值调",
+   "data": "SSR/SR/R 三档稀有度、抽卡、等级上限解放素材、亲爱度与个别指导故事，多线养成叠在一起",
+   "server": "抽卡、账号、排行与活动都需在线，PC（DMM）与手机双端同服",
+   "audio": "全角色语音，官方逐位公布声优，配乐与语音是内容主体之一"
+  },
+  "asset_notes": "资产几乎全在 3D 角色与语音上：模型、服装部件、分镜演出、全语音，2D 换皮无法复现；这也是它无法被小体量团队照抄的根本原因",
+  "notes": "IP 授权 + 日服本地化的成熟手游产品，技术栈本身没有秘密，门槛在角色资产与运营体系",
+  "cost_score": 4.12,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "五人编队（前卫 3、后卫 2）打回合制：先用弱点属性削掉敌人护盾打出 BREAK，把它整回合封住，再把攒下的 BURST 点数压进忍法放大伤害；回合间换后卫上来补血补忍气。战斗外把角色送进桑拿攒体力、刷育成素材，强化后推下一段主线。",
+  "highlights": [
+   "护盾被削光的那一刻敌人整回合无法行动，一次成功的 BREAK 等于抵掉对面一次强攻，成就感全压在这几秒",
+   "BURST 点数每回合只加 1，用在哪一次攻击上是「现在爆还是留着等破防」的赌注",
+   "赛璐珞 3D 角色的表情动作随对话变化，配合换装与场景模型摆拍，把看剧情本身变成内容"
+  ],
+  "innovations": [
+   "把「护盾值」做成可被弱点属性精确削减的公共资源，再让 BURST 点数成为「何时破防」的决策货币——对指令 RPG 是小改良，不是新品类",
+   "新增「忍者 SPA」：把放置产出做成有 3D 模型与语音的演出（出汗、脸红、整备完成影片），让领奖也有观看价值"
+  ],
+  "target_user": "系列老玩家与日系二次元养成用户，18-35 岁男性为主",
+  "monetization": "基本免费 + 角色抽卡（SSR/SR/R），服装与素材礼包为辅",
+  "lifecycle": "长线运营，靠期间限定活动、高难关「妖魔之匣」与角色更新续命"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "角色设计（八重樫南）与系列七年半积累的认知不可替代，赛璐珞 3D + 全语音 + 换装部件是重资产，抽卡经济又依赖长期运营。玩法本身（护盾→BREAK→BURST）没有任何独占性，抄它拿不到东西，抄美术直接侵权。",
+  "suggestions": [
+   "只借「护盾→弱点→BREAK→BURST」这条决策链，套进自有回合制或卡牌玩法，角色与剧情完全不碰",
+   "借「忍者 SPA」的产出设计，做「离线挂机 + 回归一次性结算」的日回访钩子，用结算弹窗承载",
+   "若做二次元角色线，把「换装 + 场景模型摆拍」抽成 UGC 分享位，替代单纯抽卡炫耀"
+  ],
+  "risks": [
+   "閃乱カグラ 的商标、角色形象与服装设计受 Marvelous 保护，任何相似设定都有侵权风险",
+   "全语音 3D 换装的成本量级不是小游戏团队能覆盖，勉强做只会做出廉价感"
+  ],
+  "effort": "不可估（自研 3D 角色管线 + 全语音 + 抽卡运营，量级在百人月以上）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "爽点全在角色身上：本作上线即登日区免费榜第 1，靠的是七年半系列积累的角色认知与全语音 3D 演出，换成陌生角色后这套情绪价值立刻归零"
+    },
+    {
+     "lens": "用户",
+     "text": "破防与 BURST 给的是「算得清」的掌控感，但我们的存量用户多数不玩指令 RPG，教学成本高、首日流失风险大"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒在 IP 授权与 3D 角色管线，两者都不是加投入能短期补齐的，与常规小游戏产品线直接冲突"
+    },
+    {
+     "lens": "业务",
+     "text": "抽卡 + 多线养成的经济模型需要长线运营与合规支撑，搬进轻量产品只会把产品带偏"
+    }
+   ],
+   "how": [
+    "若只取一层：把「护盾值 + 弱点属性 + 破防回合」做成自有卡牌/回合制里的一次性战斗事件，一周内可灰度",
+    "把「送角色去桑拿攒体力」翻成「送角色去训练营」，只做离线结算弹窗，先验证回访率再决定是否展开"
+   ],
+   "gain": [
+    "规避掉一条不可能赢的投入：3D 角色管线 + 全语音，量级在百人月以上",
+    "拿走一个可复用的战斗事件模板：护盾→弱点→破防，可挂到任何有回合制的自有玩法上",
+    "明确不做「二次元角色养成」，省掉团队反复讨论同类立项的时间",
+    "拿到一条反面经验：媒体点名「稀有度性能差」，自有抽卡设计要避开「低稀有度练了也没用」"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "HONEY PARADE GAMES 是 Marvelous 子公司，自家 IP 自家发行，DMM 版同步上线，没有对外代理或联运入口",
+    "唯一可谈的是活动联动授权，但报价与监修周期对国内小游戏体量不成立"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "会员成长体系",
+     "how": "把「送角色去桑拿→按时间产出体力与亲爱度」改成「送虚拟形象去训练营→按离线时长产出积分」"
+    }
+   ]
+  },
+  "summary": "不建议搬：IP 与 3D 角色管线不可复制，只借破防决策链。"
+ },
+ "shots": [],
+ "evidence": [
+  {
+   "claim": "回合制指令 RPG，五人编队（前卫 3／后卫 2），护盾→BREAK→BURST 为核心战斗机制",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2026-11-29 上线 iOS/Android/PC(DMM GAMES)，基本游玩免费，为《シノビマスター NEW LINK》三年后的续作",
+   "level": "confirmed"
+  },
+  {
+   "claim": "赛璐珞着色 3D、全角色语音、换装与场景模型功能，角色设计为八重樫南",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎按 Marvelous 系手游惯例推断为 Unity，未见官方披露",
+   "level": "inferred"
+  },
+  {
+   "claim": "包体与安装大小未取到（本次 App Store 素材未命中）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://gnn.gamer.com.tw/detail.php?sn=309237",
+  "https://m.gamer.com.tw/gnn/detail.php?sn=315392",
+  "https://automaton-china.com/all/article/foreign-news/20261125-32679-ren-zhe-nexus-shan-luan-shen-le",
+  "https://www.memuplay.com/apkdownload.php?file_name=google-play&from=app_details_en_jp.hpgames.Nexus"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（赛璐珞着色 Cel-look）"
+ ],
+ "media": {
+  "matched": false,
+  "fetched_at": "2026-11-30T12:12:35+08:00"
+ },
+ "slug": "シノビNEXUS_閃乱カグラ_シノネク_18a9cf"
+}

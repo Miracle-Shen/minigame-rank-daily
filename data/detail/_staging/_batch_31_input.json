@@ -1,0 +1,114 @@
+{
+ "batch": 31,
+ "total_batches": 31,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_31.json",
+ "games": [
+  {
+   "name": "シノビNEXUS ―閃乱カグラ― (シノネク)",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 1
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "HONEY PARADE GAMES Inc.",
+   "first_seen": "2026-11-28",
+   "appearances": 2,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-30T12:12:35+08:00"
+   }
+  },
+  {
+   "name": "雾海之下",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 9
+   },
+   "category_l1": "多人联机",
+   "category_l2": "搜打撤、冒险",
+   "publisher": "网易游戏",
+   "first_seen": "2026-08-05",
+   "appearances": 20,
+   "best_rank": 1,
+   "profile_value": "low",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-30T12:12:31+08:00"
+   }
+  },
+  {
+   "name": "像素世界对决",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "厦门猫咪游网络科技有限公司",
+   "first_seen": "2026-11-27",
+   "appearances": 3,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:33:11+08:00"
+   }
+  },
+  {
+   "name": "捞火锅啊",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 2,
+    "wx/畅玩榜": 19
+   },
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "publisher": "武汉市多比特信息科技有限公司",
+   "first_seen": "2026-11-25",
+   "appearances": 5,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:33:15+08:00"
+   }
+  }
+ ]
+}

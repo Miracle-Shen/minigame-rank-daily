@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T22:34:45+08:00",
+ "updated_at": "2026-11-30T12:13:24+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -9258,6 +9258,139 @@
   "Sled Surfers - ファーズ - 坂冒険": {
    "matched": false,
    "fetched_at": "2026-11-27T22:34:43+08:00"
+  },
+  "雾海之下": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:31+08:00"
+  },
+  "シノビNEXUS ―閃乱カグラ― (シノネク)": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:35+08:00"
+  },
+  "十万八千里": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:38+08:00"
+  },
+  "战将大乱斗": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:42+08:00"
+  },
+  "突击战场逆袭": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:46+08:00"
+  },
+  "元素穿梭": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:49+08:00"
+  },
+  "吸管吸干海水": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:53+08:00"
+  },
+  "开局就疯": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:12:56+08:00"
+  },
+  "无限冒险挑战": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:00+08:00"
+  },
+  "你消没我快": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:04+08:00"
+  },
+  "魔怪幻想": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:08+08:00"
+  },
+  "灾难模拟器游戏": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:11+08:00"
+  },
+  "消了个球": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "消了个球",
+   "country": "cn",
+   "track_id": 1620139446,
+   "seller": "CronlyGames Inc.",
+   "genres": [
+    "游戏",
+    "休闲",
+    "娱乐",
+    "益智解谜"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/fc/1d/b0/fc1db095-c944-0a5f-89eb-e5d893458fd9/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9b/03/f7/9b03f739-07bc-512c-2511-832646d22a43/78a4e477-c4a5-4780-8c3f-515766de03dc_1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c9/b0/3b/c9b03b60-44c3-e713-3917-49f5a234b808/256f0f8e-0304-4c55-80a5-6f652ee84c14_2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ed/24/b1/ed24b137-b329-d411-d2e7-ca2d45d859a9/797a11c2-b22f-4cb4-9537-af26b9d688b7_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/73/c8/73/73c873c7-9ab0-ca43-b938-8ef7e261ab77/c39d1a77-ee49-402d-a7d0-5689d5ad8c17_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/c0/b6/a0/c0b6a02a-9a3a-aad1-bd3c-9ccbd64b63b3/3cf08b8b-d361-4013-b3e2-29312e45cb5e_1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/cb/f6/95/cbf6951c-0889-793d-a680-551ca12687af/33530ff6-e7cb-41dc-b7f5-fd68517c790a_2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/29/53/3b/29533bfc-2bde-8672-cdee-4d7e771518e9/8284a879-2edc-41e5-8709-0162a36c6317_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/e2/30/21/e2302122-f91d-7071-440a-d49146bc8aa9/ada34b1c-0560-470b-a538-76e4548115e8_4.jpg/626x1112bb.jpg"
+   ],
+   "description": "清除同环的小球\n每次都会有几个小球从天而降，触碰屏幕，可以左右移动，或者旋转小球\n合理安排位置，尽量填满同一环的小球，填满后自动消除\n消的越多，分数越多！",
+   "release_notes": "",
+   "file_size_bytes": 44166144,
+   "min_os": "11.0",
+   "version": "1.0.0",
+   "release_date": "2022-04-20",
+   "rating": 5,
+   "rating_count": 1,
+   "price": "免费",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/cn/app/%E6%B6%88%E4%BA%86%E4%B8%AA%E7%90%83/id1620139446?uo=4",
+   "fetched_at": "2026-11-30T12:13:13+08:00"
+  },
+  "タンクバスターズ:破壊バトル": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:17+08:00"
+  },
+  "甜瓜乱斗游乐场": {
+   "matched": false,
+   "fetched_at": "2026-11-30T12:13:20+08:00"
+  },
+  "穿越火线-枪战王者": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "穿越火线-枪战王者",
+   "country": "cn",
+   "track_id": 1042545880,
+   "seller": "Shenzhen Tencent Tianyou Technology Ltd",
+   "genres": [
+    "游戏",
+    "策略",
+    "动作"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/b3/3c/5eb33cb5-e0de-3800-f53b-fed879a705bf/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/52/bb/9252bbec-fb34-2912-8760-7c946a1f8ec2/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/41/39/924139b6-6bf0-131f-3b4c-97d64dad2621/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/c4/54/55c454f2-aed9-cb19-2768-2c7f5519a2ba/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/6d/69/106d69b6-cd98-ad8a-103f-2d6cf0a09857/7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/16/4a/f0164a6b-f237-39ec-2b4f-39de23af3c8d/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/de/4e/b9de4eac-4a0f-434a-a7aa-abff87d435b9/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/09/36/4109364c-6925-be71-2eca-0a21b92a255d/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/31/bd/5d31bd38-b343-ab84-f3e1-4a7802248e8e/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/66/55/3f665579-08d5-bd9e-9bce-ba94948a467d/7.jpg/626x1112bb.jpg"
+   ],
+   "description": "三亿手机枪战梦想。\n《穿越火线：枪战王者》是腾讯游戏出品的CF正版第一人称射击手游，作为一款国民级竞技手游，游戏完美传承了PC端的品质和玩法，同时还针对手机端的操作特点，将3亿鼠标的枪战梦想延续到手机上，爽快的手感，让玩家随时随地体验极致射击乐趣和竞技对抗的热血，好玩就要一起玩。\n\n\n\n【游戏特色】\n——细节制胜，引擎升级带来顶尖画质\n游戏的画面经过全新unity5引擎打造，应用最新的PBR真实感渲染管线，HDR高动态范围光照处理方案和ToneMapping色调映射技术，加入实时光照计算和动态光影效果，角色和枪械更加精细，特效更加爆炸，带动游戏品质全面提升。得益于全新引擎，在美术资源上不仅实现了对端游经典内容的重现，而且在带给用户熟悉感和亲切感之余，画面色彩更为厚重，光影对比更为强烈。\n\n\n\n——生化3.0全面升级，32人赤壁开战\nCF手游“终极生化”在端游经典的“生化终结者”玩法基础上，人数增加至最多32人，并大幅增加进化玩法，猎手与幽灵都可通过拾取强化补给箱超级强化为更强形态，解锁强大超能力。该玩法采用全新地图“决战赤壁”，融合三国题材与未来元素，更有专属英雄角色孙尚香可以选择。游玩生化模式，提升生化等级，超多奖励等你来拿。\n\n\n\n——继承原作精髓，延续经典枪战体验\n《穿越火线：枪战王者》从世界观、玩法模式、操作规则等多个方面完美继承端游原作精髓，依旧是保卫者和潜伏者的斗争贯穿始终；依旧拥有爆破模式、个人竞技、团队竞技等经典玩法；依旧是左手控制玩家移动，右手控制瞄准和射击的操作方式；这些熟悉的元素让亿万玩家的枪战梦想完美延续至移动端。\n\n\n\n——创新玩法层出不穷，跳伞求生任君选择\n最终12小时、荒岛特训、战术攻防等模式轮番开启，区别于端游的创新玩法，快节奏的对战体验让玩家迅速上手。无论是在最终12小时中抗击尸潮、在神秘孤岛上闯出一片生天，还是在荒岛特训里跳伞求生、体验紧张刺激的多人竞技，多元的创新玩法将带你进入不一样的穿越火线世界，多种体验总有一款适合你。\n\n\n\n——各式挑战轮番上阵，同仇敌忾攻克难关\n在挑战模式中，玩家将重返战场，面对更加强大的生化怪兽和战争机器。这一次，玩家双拳难敌四手，只有与队友一起协作奋战同心协力，才能顶住敌人强势的进攻。并肩击退僵尸狂潮，20人大战世界BOSS，设立塔防一夫当关，勇往直前斩杀泰坦，深入剧情粉碎阴谋，炼狱大门开启，等你来挑战。\n\n\n\n——完美支持3D Touch功能，射击手机游戏新革命\n《穿越火线：枪战王者》在iPhone 6s和iPhone 6s Plus上支持最新3D Touch功能，革命性的把射击手游的瞄准和射击这两个维度的操作合并到一起，玩家在瞄准过程中同时加大自己的按压力度即可完成开火，极大的降低了操作上手的门槛。\n\n\n【联系我们】\n如果您喜欢我们的游戏，欢迎随时给我们评价、留言\n官网地址：http://cfm.qq.com/\n手机官网：http://cfm.qq.com/m/index.shtml\n官方微信号：cfmcyhx\n客服电话：0755-61619966\n\n\n【特别说明】\n在游戏《穿越火线：枪战王者》中，用户登录时可以选择“与QQ好友玩/与微信好友玩/游客登录”，三种登录方式在iOS设备上的游戏数据不互通（包括等级、分数、金币、钻石等）。用户在游戏中购买的代币“钻石”仅限于在本应用中使用。腾讯的虚拟货币，比如Q币、Q点无法在本应用中使用。",
+   "release_notes": "*新增内容\n1、【新玩法】全新地图沙漠灰-寒沙初雪上线爆破模式，引擎升级全新制作地图让战斗体验更真实、更有趣，众多局内新特性等你体验！\n2、【排位新赛季】2026年S6赛季等你来战，完成排位任务可领取加利尔ACE-沁雪！\n3、【竞技优化】设置面板全面刷新，银行扩容至4000，局内新增标点功能，Tick值提升至64tTick；全新战斗特性、射击反馈升级、第一人称腿部显示功能现已实装！\n4、【雷神新生】经典雷神，正在新生！11月19日起，M4A1-雷神-新生携Glock-雷神-新生、万钧上线，性能全面提升，同时带来新特性：外观与数值随开火变化，新老雷神可以互凑套装！\n5、【新角色关小雪】12月5日起，HeartShot限定合作成员：关小雪角色上线，参与活动免费领，自带双洗炼槽，可洗炼三防和开局加速等技能！\n6、【福利换购】11月19日起，分解旧武器得换购币，可兑换：81式-雷神、机关蛇头套、角色万能觉醒石*100等道具；12月5日-12月6日，更有超值道具全服限量免费兑换！\n7、【新生愿望】11月12日起，邀请好友共同完成任务，可获得一个随机三国/王者道具（可能获得主武器/副武器/近战武器/手雷/角色）！12月5日起，随机王者/三国道具开放领取！\n8、【王尊返场】11月19日起，王者之尊限时上架典藏飞行棋！\n9、【黑市狂欢】12月5日-12月11日，黑市稀有奖励刷新概率提升，每天可以免费自选4个黑市商品！\n10、【周年登录礼】12月5日当天登录，即领10000钻+水晶球挂饰！\n11、【红魔联动】11月27日起，红魔联动英雄级武器MK5-红魔登场，参与活动还有机会抽取红魔手机！\n12、【破晓钻石夺宝】11月19日起，灵笼联动破晓钻石夺宝返场，参与夺宝可获取HK416-破晓、撕裂者T97型、变形双斩等奖励！\n13、【版本更新礼】11月19日起，登录新版本即领1000钻石+王者之骰*3！\n14、【圣骑审判夺宝】11月19日起，圣骑天降！全新皮肤KSG-孟获-圣骑审判，COP 357-堕天幻曜，COP 357-雷霆幻曜，音乐盒-幻曜圣颂重磅来袭！\n15、【流金掣电夺宝】11月26日起，引擎轰鸣！M4A1-雷霆王者、王者之城的全新流金掣电主题皮肤以及音乐盒-赤焰轰鸣正式上线！\n16、【镭射夺宝】12月3日起，镭射重燃！经典HD复刻皮肤王者之武-镭射重磅登场！\n*详细公告内容以实际版本发布时的游戏内内容为准",
+   "file_size_bytes": 3776468992,
+   "min_os": "13.0",
+   "version": "1.0.590",
+   "release_date": "2015-12-03",
+   "rating": 3.78686,
+   "rating_count": 925799,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF-%E6%9E%AA%E6%88%98%E7%8E%8B%E8%80%85/id1042545880?uo=4",
+   "fetched_at": "2026-11-30T12:13:22+08:00"
   }
  }
 }
