@@ -1,0 +1,112 @@
+{
+ "batch": 32,
+ "total_batches": 32,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_32.json",
+ "games": [
+  {
+   "name": "三國志 戦棋版",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 1
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Qookka Entertainment Limited",
+   "first_seen": "2026-11-30",
+   "appearances": 1,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-01T12:11:41+08:00"
+   }
+  },
+  {
+   "name": "涡轮螺旋桨飞行模拟",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "北京安思科技发展有限公司",
+   "first_seen": "2026-11-25",
+   "appearances": 6,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:32:55+08:00"
+   }
+  },
+  {
+   "name": "休闲大闯关",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆斐爵科技有限公司",
+   "first_seen": "2026-11-30",
+   "appearances": 1,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-01T12:11:45+08:00"
+   }
+  },
+  {
+   "name": "少女前线:蓝蝶契约",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 3
+   },
+   "category_l1": "二次元",
+   "category_l2": "TPS、射击",
+   "publisher": "黑卡蒂工作室",
+   "first_seen": "2026-07-10",
+   "appearances": 5,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-01T12:11:49+08:00"
+   }
+  }
+ ]
+}
