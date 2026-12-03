@@ -1,0 +1,315 @@
+{
+ "schema_version": 1,
+ "name": "プチプラネット",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "COGNOSPHERE PTE. LTD.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 6
+  },
+  "platform_app_ids": {
+   "ios": "6776621908"
+  },
+  "first_seen": "2026-12-02",
+  "appearances": 2,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "赛璐珞卡通 3D，低多边形星面 + 手绘贴图，吉卜力式暖色调",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "PC/iOS/Android/Switch2(2027) 四端同包、跨端进度同步、常驻在线的星面与星之市场，是自建的长线框架，不是现成小游戏模板改配置能出的东西",
+   "art": "iOS 包体 3.58GB，官方称 1000+ 服装与家具靠游玩获得，全是独立 3D 模型与贴图，美术是这款产品的绝对成本中心",
+   "server": "四个大区（美洲/亚洲/欧洲/港澳台）数据不互通、搬家不支持，同时要跨 PC 与手机同步进度，还有玩家自由交易与聚集的星之市场",
+   "audio": "日服主要邻居角色由久野美咲、小市真琴、小松昌平、矢野妃菜喜配音，属全定制语音",
+   "physics": "家具可斜放叠放、地形可刷改，但碰撞与手感是轻量级的，不涉及刚体模拟"
+  },
+  "asset_notes": "3D 场景件（房屋/树木/地形块）+ 角色模型 + 服装家具，必须成体系做；换成 2D 版本时这一层可整体降级为切片贴图 + 程序化地块",
+  "notes": "米哈游首个生活模拟品类，官方定位「小小星球上的慢生活」；与全球版《Petit Planet》（中文名《星布谷地》）为同一产品，日文名即本档名",
+  "cost_score": 4.0,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "在属于自己的小星球上开地、种田、造房子，攒「ルカ」之力改写天空、草原与砂浜；每天上线把邻居的委托清一遍，换材料解锁新家具与地貌，再摇船去别人的星球或星之市场逛一圈。",
+  "highlights": [
+   "地块是可涂改的：草地、沙滩、水面自己刷，改完立刻看到整颗星球变样，掌控感来自肉眼可见的地貌变化而不是数值",
+   "毛茸茸邻居会主动上门，每认识一个角色星球就热闹一分，收集的是关系不是道具",
+   "装饰没有死板网格，家具能斜放叠放，摆完拍照分享本身就是产出",
+   "钓鱼、抓虫、找秘密配方都有图鉴进度，把「到处乱逛」变成了有回报的行为"
+  ],
+  "innovations": [
+   "把生活模拟的舞台从一座岛缩成一颗能在宇宙里移动的星球，地貌可改写 + 可航行，绕开了同类产品「地图做满就没得玩」的问题",
+   "星之市场把单机式慢生活接上轻社交与自由交易，是 cozy 品类里少见的常驻公共空间"
+  ],
+  "target_user": "15-30 岁泛二次元与女性向休闲用户，追求低压力日常与审美表达",
+  "monetization": "F2P + 服装/家具抽卡内购（美区商店标注含 loot box），无强制广告",
+  "lifecycle": "长线运营，按赛季出活动与联动，Switch 2 版 2027 年接上"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "壁垒不在玩法而在工业化产能：3.58GB 的 3D 资产、1000+ 服装家具、四端同包同服、四语区独立数据，这是几百人团队做三年的量级。玩法层（开地/种植/装饰/图鉴/邻居好感）本身没有任何秘密，照抄只能抄到壳。",
+  "suggestions": [
+   "只借「地貌可改写」这一条：做一个 2D 的四季地块活动位，玩家用每日任务奖励换地块皮肤，整张地图的底色跟着换",
+   "把「邻居上门」压成 NPC 好感小线：每天来一个角色提一个需求，满足后解锁一件装饰，替代重资产的角色建模",
+   "星之市场降级成玩家装饰作品的互相点赞展板，不做实时交易",
+   "首日就开放家具自由摆放（不做网格吸附），把它当成差异化点，而不是后置解锁功能"
+  ],
+  "risks": [
+   "3D 生活模拟是重资产赛道，团队若按原版规格立项会直接失控",
+   "cozy 品类已被《动物森友会》《心动小镇》等占满，题材不新",
+   "米哈游的品牌与买量能力会把同类产品的获客成本整体抬高"
+  ],
+  "effort": "不建议独立立项；若只做 2D 活动位版本，15–25 人日（1 前端 + 1 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家被锁在「改造整颗星球」的宏大感里——地貌、天空、海洋都能自己刷，这份掌控感靠 3.58GB 的 3D 资产撑起来，降级成 2D 就只剩换皮"
+    },
+    {
+     "lens": "用户",
+     "text": "本作 11-30 上架、12-04 才开服，日区免费榜第 6 是预下载推上去的，还没有任何留存数据能证明这套慢生活在手机上留得住人"
+    },
+    {
+     "lens": "业务",
+     "text": "与常规产品线冲突：它要的是长线在线世界 + 四端同服，我们手里的活动位是一次性、轻量、不占排期的，接进来等于把主玩法改成慢生活"
+    },
+    {
+     "lens": "业务",
+     "text": "投入量级不对等：官方自述 1000+ 服装家具、千万级预约盘子，任何一层按原版做都不是 2–3 人小组能收口的"
+    }
+   ],
+   "how": [
+    "只取「地貌可改写」做一层：活动位给玩家 4 套地块底色，用每日任务进度解锁，一周内看它能不能拉动次日回访",
+    "把「邻居每日委托」抽象成通用组件：每天一个 NPC 提一个需求、给一件装饰，先挂到已有养成线上跑 A/B"
+   ],
+   "gain": [
+    "规避一次重资产立项：明确不碰 3D 生活模拟，省下的不是预算而是一个季度的人力和一次大概率失败的技术选型",
+    "拿到可复用的「每日委托 + 装饰奖励」组件，之后任何养成线都能挂上去，边际成本接近零",
+    "用它的预约与开服数据当参照系：真要做同类 2D 版本，获客成本要按它的买量水位上浮预估",
+    "确认了 cozy 品类的护城河在资产产能而非机制，团队以后不必再为「机制抄不抄」反复开会"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "米哈游自研自发、全球自己发行，不存在代理或联运的需求入口",
+    "IP 与美术资产全部自有且不外放，唯一可拿的是公开的买量素材与活动节奏参考"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌私域签到",
+     "how": "把「每日邻居委托」换成「每日品牌任务」，完成解锁一件虚拟装饰，接进会员积分体系"
+    },
+    {
+     "scene": "电商大促会场装扮",
+     "how": "把「地块换底色」改成会场地板与背景可换，用户用浏览任务换皮肤"
+    }
+   ]
+  },
+  "summary": "重资产慢生活，机制无秘密，只借地块改写一层"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/1b/a4/eb1ba45e-4dbd-1e96-7cda-b950e27b869c/KV-1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/dc/a0/a6dca059-3d69-ab47-157b-9c4a9e70eb55/screen-4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/95/7d/a8957d0d-ebe5-6734-dd86-10e0e509a50b/screen-5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/36/66/d23666f0-9ac1-0eb5-d122-0d0f29baeae9/screen-6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/55/b6/fd55b688-a19c-9358-30c5-14118cadc6db/screen-3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/d9/fb/ffd9fba2-089f-dad9-f97b-57431541d9d3/screen-7.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/d4/15/6bd415b6-b792-48ec-d9ee-d2e0412ee16c/screen-9.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/f0/e8/8af0e855-6008-aea7-f974-26eb25ef9341/KV-1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/d7/00/26d7004c-55b4-5c9f-d6ad-4e8d75e0ad06/screen-4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/56/ec/8256ec42-ed8c-e2e8-3a01-41c81f309e44/screen-5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/b5/cb/93b5cbad-5f14-02d4-a1f3-a15b86868c50/screen-6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/00/e6/7700e66c-fdb6-e592-d69f-5afda6e2dbef/screen-3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/57/77/ce577786-19a2-aaef-6c76-d075c7f64411/screen-7.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/d9/6e/a6d96e67-9bc7-161e-c8b7-b14185221b69/screen-9.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 3588MB、4.65 分（59 条）、版本 1.0.0、2026-11-30 上架、4+ 分级",
+   "level": "confirmed"
+  },
+  {
+   "claim": "研发与发行均为 COGNOSPHERE PTE. LTD.（HoYoverse/miHoYo），日本官网 planet.hoyoverse.com",
+   "level": "confirmed"
+  },
+  {
+   "claim": "12-04 09:00（UTC+8）全球开服，四个大区数据不互通、PC 与移动端进度同步、Switch 2 版 2027 年",
+   "level": "confirmed"
+  },
+  {
+   "claim": "预下载 11-30 开启，开服前已靠预下载冲到日区免费榜前列",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（米哈游全线产品均为 Unity，本作未见官方明示）",
+   "level": "inferred"
+  },
+  {
+   "claim": "日服四位邻居声优来自官方上线前直播的出演名单，具体角色归属未逐一核实",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6776621908",
+  "https://planet.hoyoverse.com/ja-jp/home",
+  "https://www.animonlifeofficial.com/animon-hub/petit-planet-release-date-platforms-pre-registration"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "プチプラネット",
+  "country": "jp",
+  "track_id": 6776621908,
+  "seller": "COGNOSPHERE PTE. LTD.",
+  "genres": [
+   "ゲーム",
+   "シミュレーション",
+   "カジュアル"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/1b/a4/eb1ba45e-4dbd-1e96-7cda-b950e27b869c/KV-1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/dc/a0/a6dca059-3d69-ab47-157b-9c4a9e70eb55/screen-4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/95/7d/a8957d0d-ebe5-6734-dd86-10e0e509a50b/screen-5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/36/66/d23666f0-9ac1-0eb5-d122-0d0f29baeae9/screen-6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/55/b6/fd55b688-a19c-9358-30c5-14118cadc6db/screen-3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/d9/fb/ffd9fba2-089f-dad9-f97b-57431541d9d3/screen-7.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/d4/15/6bd415b6-b792-48ec-d9ee-d2e0412ee16c/screen-9.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/f0/e8/8af0e855-6008-aea7-f974-26eb25ef9341/KV-1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/d7/00/26d7004c-55b4-5c9f-d6ad-4e8d75e0ad06/screen-4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/56/ec/8256ec42-ed8c-e2e8-3a01-41c81f309e44/screen-5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/b5/cb/93b5cbad-5f14-02d4-a1f3-a15b86868c50/screen-6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/00/e6/7700e66c-fdb6-e592-d69f-5afda6e2dbef/screen-3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/57/77/ce577786-19a2-aaef-6c76-d075c7f64411/screen-7.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/d9/6e/a6d96e67-9bc7-161e-c8b7-b14185221b69/screen-9.png/626x1112bb.jpg"
+  ],
+  "description": "小さな芽生えから、夢の星々へ\n\nHoYoverseが贈る、キミの星をつくるスローライフゲーム『プチプラネット』！\n\nこの小さな、キミだけの星で、\n理想の暮らしをつくり上げていきましょう——\n\n星づくりに励んだり、作物を育てたり、個性豊かなご近所さんたちと日々を過ごしたり…\n星に「ルカ」の力を注ぎ込み、空も海もあなたの思い描くままに！\n\n\n◆ここはあなたのための星◆\nこのプラネットは、すべてがあなたの思いのまま。お気に入りのアイテムで、あなただけの星を彩りましょう！\n星での暮らしが賑やかになるにつれて、空や草原、砂浜など、星の景色を変えられる「ルカ」を手に入れることができます。\nさあ、あなたの星を夢の世界へと育てましょう！\n\n◆モフモフなお友だちとの日々◆\nモフモフなお友だちのみんなは、あなたの星へやってきます！\n出会いを重ねるたびに、星は少しずつにぎわい、毎日の暮らしも色鮮やかに。\nあなたの小さな頑張りひとつひとつを、ご近所のみんなもきっと応援してくれるでしょう！\n\n◆好奇心を道しるべに◆\n田んぼの中や山、海の中など、暮らしの楽しみは至るところに隠されています。\n自由気ままに虫取りをしたり、釣りをしたり、海辺でカニを捕まえてみたり、奇想天外な発想で誰も知らない秘密のレシピを探し出してみたり…\n好奇心のおもむくままに、星での毎日を思いきり楽しみましょう！\n\n◆星々を気楽にめぐる◆\n小さな船に乗り、頼もしいご近所さんたちと共に、新しい友との出会いに胸を躍らせながら、広大な星の海を駆け抜けましょう。\nさまざまな特産物を集めたり、未知の生き物と出会ったり...\nもちろん、目的を持たずに旅そのものを楽しみ、思いがけないサプライズと出会うのも自由です！\n\n◆心がつながるひと時◆ \n星の海を行き交う人々が集う場所ーー「スターマーケット」。\nここでは自由に商売や交流ができ、さまざまな星空から訪れたお友だちが交わります。\nここに来れば、きっといろんな優しさや喜びと巡り会えるでしょう。\n\n◆いつでもどこでも癒される◆\nひとり気ままに、思うままに過ごすのもよし。モフモフなご近所さんたちと笑い合うのもよし。\n気が向けば、スターマーケットで自分と同じようにこの星空にたどり着いた人々と出会うのもいいかも。\n手のひらに宿るこの小さな星で、いつだって自分らしく生きていこう！\n\n\n▼フォローして最新情報をチェック\n· 公式サイト: https://planet.hoyoverse.com/ja-jp/home\n· X: https://x.com/PetitPlanet_JP\n· TikTok: https://www.tiktok.com/@petitplanet_jp\n· Instagram: https://www.instagram.com/petitplanet.jp/",
+  "release_notes": "HoYoverseが贈る、キミの星をつくるスローライフゲーム",
+  "file_size_bytes": 3762455552,
+  "min_os": "15.0",
+  "version": "1.0.0",
+  "release_date": "2026-11-30",
+  "rating": 4.76271,
+  "rating_count": 59,
+  "price": "無料",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/jp/app/%E3%83%97%E3%83%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88/id6776621908?uo=4",
+  "fetched_at": "2026-12-03T22:33:23+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "プチプラネット_101efc"
+}

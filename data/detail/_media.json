@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T12:12:55+08:00",
+ "updated_at": "2026-12-03T22:29:12+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -9413,8 +9413,46 @@
    "fetched_at": "2026-12-01T12:12:08+08:00"
   },
   "マイキャリ|野球シミュレーションゲーム": {
-   "matched": false,
-   "fetched_at": "2026-12-01T12:12:13+08:00"
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "マイキャリ｜野球シミュレーションゲーム",
+   "country": "jp",
+   "track_id": 6809578554,
+   "seller": "Yudai Yodogawa",
+   "genres": [
+    "ゲーム",
+    "シミュレーション",
+    "スポーツ"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/30/b2/5530b2f7-385d-6aae-7f69-c3fd35ddaf2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/6c/32/656c3283-1893-abfb-81c4-0bfe0bfd7919/01-batting.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/1b/ba/1f1bbaab-df88-820e-d0ec-3b5a0a13980e/02-draft.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/af/bf/d3afbf11-d2e4-a2d6-4d63-4f7ea6c667b7/03-major.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/3c/e4/da3ce48c-9328-41f6-868a-35d248b1ca3f/04-school-c.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/20/8c/fd208cda-ce21-8f47-e02d-6f4dd6c2858b/05-life.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/4d/e4/7e4de48b-8390-3254-a1f0-328466511f7d/06-records.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/22/c0/5822c079-3f76-6a63-46ac-5e1dac6a5b6b/01-batting.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/c3/cf/ecc3cf74-0c8a-df29-d956-a359f790a476/02-pro.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/cb/75/c6cb758a-2e54-c859-1666-75c84c914929/03-final.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/db/5b/f9db5b6a-9fc6-21da-9ce8-6a200f2676c4/04-start.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/9c/0b/569c0b52-09ba-f861-ffe9-a71a2e400150/05-sns.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/b4/b6/31b4b6d3-a59d-89f3-c03f-f3c6b71f901d/06-records.png/626x1112bb.jpg"
+   ],
+   "description": "小学生からプロ、そしてメジャーへ。\nひとりの選手として、あなただけの野球人生を歩もう。\n\nマイキャリ（MY BASEBALL CAREER／マイベースボールキャリア）は、選手の成長と暮らしを、小学生から引退まで楽しめる野球シミュレーションゲームです。\n\nどんな練習を重ね、どの進路を選ぶか。\nチームメイトの成長と自分の成長、どちらを優先するか。\nあなたの選択とプレーが、自分だけのキャリアを作ります。\n\n■ 小学生からプロの大舞台まで\n少年野球、中学、高校。仲間と全国大会を目指し、実績を積んでドラフトへ。\nプロではリーグ優勝や個人タイトルに挑戦。活躍を次の契約に繋げ、メジャーへの道を切り開け。\nシーズンの成績も、積み重ねた通算記録も残ります。引退までキャリアを楽しもう。\n\n■ 自由で多様な選択肢\n軟式か硬式か、部活かクラブチームか、名門校か無名校か。プロになったあとは、年俸交渉や移籍、海外挑戦...\nあなたの選択でその後の人生が大きく変わる。\n\n■ 野球だけじゃない、あなただけの人生\n恋愛、結婚、動画投稿、ゲーム内SNS、ゴルフ...\n野球に打ち込む日も、大切な人と過ごす日も、あなたの人生の一部です。\n\n■ 自分のプレーでチャンスをつかむ\n3Dの打撃・投球操作を搭載。相手の狙いを読み、自分の手で試合を決めよう。\n\n■ 小学生から引退まで、基本プレイ無料\n小学生からプロ引退まで無料でプレイできます。\n広告を表示する場合があります。\n\n買い切りの「完全版」では、次の追加機能を利用できます。\n\n・広告非表示\n・球団名、球場名、選手名のエディット\n・学生編をスキップしてドラフト直後から開始\n・ユニフォームのカスタマイズ\n・ドラフトで指名球団を指定\n・セーブ枠を2枠から7枠に拡張\n\n「スポンサー」は、任意で開発を応援するための購入です。ゲーム内の能力・成績・進行には影響しません。\n\nアカウント登録は不要。ゲーム本編はオフラインでも遊べます。\n※購入・購入の復元、広告の利用には通信が必要です。",
+   "release_notes": "【追加】\n・各球団に助っ人外国人が加わりました。\n・試合中の充電の減りを抑えるようにしました。\n・移籍やFAの契約条件提示書に、各球団の近年の順位と戦力が載るようになりました。\n・科学研究所の実験で、獲得できる野手能力を追加しました。\n\n【調整】\n・プロ編の本塁打数などのデータを現実のものに近づけました。\n・二刀流の年俸査定で投打それぞれの活躍が評価されるようになりました。\n・投手のモーションを見直しました。\n\n【不具合の修正】\n・投手が野手としてスタメンに入ることがある不具合を修正しました。\n・エディットで球団名を変えると、試合画面で別の球団名が出ることがある不具合を修正しました。\n・アカデミーの教え子が日本とメジャーの両方に所属してしまう不具合を修正しました。",
+   "file_size_bytes": 275249152,
+   "min_os": "15.0",
+   "version": "1.0.11",
+   "release_date": "2026-11-04",
+   "rating": 4.69937,
+   "rating_count": 1457,
+   "price": "無料",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%AA-%E9%87%8E%E7%90%83%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6809578554?uo=4",
+   "fetched_at": "2026-12-03T22:33:24+08:00",
+   "source": "manual-itunes-lookup"
   },
   "通关八百关": {
    "matched": false,
@@ -9489,6 +9527,372 @@
   "我不是菜鸟": {
    "matched": false,
    "fetched_at": "2026-12-01T12:12:54+08:00"
+  },
+  "僕のヒーローアカデミア ULTRA RUMBLE モバイル": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+   "country": "jp",
+   "track_id": 6761741781,
+   "seller": "Bandai Namco Entertainment Inc.",
+   "genres": [
+    "ゲーム",
+    "エンターテインメント",
+    "ロールプレイング",
+    "アクション"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/1b/2f/371b2f2d-6d13-93cf-7fa3-1006a9f4bd40/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_1_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/94/1f/d8941f85-7484-1d6e-3d94-3d5870f767fb/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_2_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/ea/77/c0ea77c0-b7d1-bcb9-9913-fde35db71319/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_3_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/13/28/171328f2-b69d-c16f-28a8-302e71227a4e/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_4_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/6f/e5/266fe51d-a0c6-0a7c-0298-0425fd18285d/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_5_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/92/22/1992224b-6fcd-bec9-19b3-4075550d12f5/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_6_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/07/b2/2507b24b-93e4-5ce4-fc42-1c2e8dba55a9/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_1_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/f6/b2/c4f6b2ec-b225-fbe6-544d-a480ebee1fe0/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_2_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/5f/2e/565f2e2a-e208-f734-0e90-a35597e9b0f8/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_3_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/44/62/6a44624e-20be-e8bb-9aef-55e1e3315219/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_4_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7e/7d/217e7d04-7619-f34a-f034-be41d4de21d5/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_5_261006.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/b3/a1/99b3a1a2-44bc-273e-2f41-01373e67dc71/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_6_261006.png/626x1112bb.jpg"
+   ],
+   "description": "「僕のヒーローアカデミア ULTRA RUMBLE モバイル」が登場！\n\n『僕のヒーローアカデミア』のキャラクターとなって、3人1組、合計8チームで行われるバトルロイヤルを勝ち抜け！\n”個性”を駆使して、オンラインの仲間達と協力しながら最後の1チームを目指そう！\n\n■「僕のヒーローアカデミア ULTRA RUMBLE モバイル」とは？\n『僕のヒーローアカデミア』のキャラクターで24人のバトルロイヤルを勝ち抜く、オンラインマルチ対戦アクションゲーム！\n\n広大なステージの中、キャラクターごとに異なる“個性”を駆使して、オンラインの仲間達と協力しながら、最後の1チームを目指せ！\n\nシーズンごとにキャラクターやコスチュームを中心とした新要素を随時アップデート予定！\n目まぐるしく変化する戦況のさなかへ飛び込もう！\n\n【動作環境、その他お問い合わせ】\n「Appサポート」をご確認ください\n\n※このアプリは、必ず「Appサポート」に記載の動作環境でご利用ください。動作環境でご利用の場合も、お客様のご利用状況やご利用機種特有の要因により、本サービスが正常に動作しないことがあります。\n\n※本アプリケーションは、権利者の正式な許諾を得て配信しています。\n\n■【ウルトラヒーローパス】について\n【ウルトラヒーローパス】は「月額1,200円」で追加機能を開放して楽しむことができる月額商品です。\n\n■お支払い・期間・更新について\n・本サービスの利用料金のお支払はApple IDに紐づき、購入後直ちに発生します。\n・有効期間終了時の24時間前までに本サービスを解約しない限り、有効期間は自動的に更新されます。\n・自動更新は有効期間が終了する前の24時間以内に行われ、更新の度に利用料金が発生します。\n\n■解約について\n・本サービスの解約は、本サービスの有効期間終了時の24時間前までに行う必要があります。\n・解約は以下手順にて行う事が可能です。\n　1.iPhoneの「設定」⇒「Apple ID、iCloud、メディアと購入」⇒「サブスクリプション」をタップ\n　2.購読コンテンツの管理画面から解約したいプランを選択\n　3.「サブスクリプションをキャンセル」で解約を実行\n・アプリを削除しても本サービスは解約されませんので、ご注意ください。\n・解約後も有効期間中は本サービスをお楽しみいただけます。\n\n■その他注意事項\n・本サービスを利用頂くための処理に問題が発生する可能性がございますので、\n　本サービスの購入処理（通信）を行っている際はアプリを中断しないでください。\n\n■利用規約\nhttps://legal.bandainamcoent.co.jp/terms/nejp\n\n■プライバシーポリシー\nhttps://legal.bandainamcoent.co.jp/privacy/jp",
+   "release_notes": "軽微な不具合の修正を行いました。",
+   "file_size_bytes": 1803996160,
+   "min_os": "18.0",
+   "version": "2.0.4",
+   "release_date": "2026-11-30",
+   "rating": 4.625,
+   "rating_count": 272,
+   "price": "無料",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/jp/app/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-ultra-rumble-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB/id6761741781?uo=4",
+   "fetched_at": "2026-12-03T22:33:23+08:00",
+   "source": "manual-itunes-lookup"
+  },
+  "プチプラネット": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "プチプラネット",
+   "country": "jp",
+   "track_id": 6776621908,
+   "seller": "COGNOSPHERE PTE. LTD.",
+   "genres": [
+    "ゲーム",
+    "シミュレーション",
+    "カジュアル"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/1b/a4/eb1ba45e-4dbd-1e96-7cda-b950e27b869c/KV-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/dc/a0/a6dca059-3d69-ab47-157b-9c4a9e70eb55/screen-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/95/7d/a8957d0d-ebe5-6734-dd86-10e0e509a50b/screen-5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/36/66/d23666f0-9ac1-0eb5-d122-0d0f29baeae9/screen-6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/55/b6/fd55b688-a19c-9358-30c5-14118cadc6db/screen-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/d9/fb/ffd9fba2-089f-dad9-f97b-57431541d9d3/screen-7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/d4/15/6bd415b6-b792-48ec-d9ee-d2e0412ee16c/screen-9.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/f0/e8/8af0e855-6008-aea7-f974-26eb25ef9341/KV-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/d7/00/26d7004c-55b4-5c9f-d6ad-4e8d75e0ad06/screen-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/56/ec/8256ec42-ed8c-e2e8-3a01-41c81f309e44/screen-5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/b5/cb/93b5cbad-5f14-02d4-a1f3-a15b86868c50/screen-6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/00/e6/7700e66c-fdb6-e592-d69f-5afda6e2dbef/screen-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/57/77/ce577786-19a2-aaef-6c76-d075c7f64411/screen-7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/d9/6e/a6d96e67-9bc7-161e-c8b7-b14185221b69/screen-9.png/626x1112bb.jpg"
+   ],
+   "description": "小さな芽生えから、夢の星々へ\n\nHoYoverseが贈る、キミの星をつくるスローライフゲーム『プチプラネット』！\n\nこの小さな、キミだけの星で、\n理想の暮らしをつくり上げていきましょう——\n\n星づくりに励んだり、作物を育てたり、個性豊かなご近所さんたちと日々を過ごしたり…\n星に「ルカ」の力を注ぎ込み、空も海もあなたの思い描くままに！\n\n\n◆ここはあなたのための星◆\nこのプラネットは、すべてがあなたの思いのまま。お気に入りのアイテムで、あなただけの星を彩りましょう！\n星での暮らしが賑やかになるにつれて、空や草原、砂浜など、星の景色を変えられる「ルカ」を手に入れることができます。\nさあ、あなたの星を夢の世界へと育てましょう！\n\n◆モフモフなお友だちとの日々◆\nモフモフなお友だちのみんなは、あなたの星へやってきます！\n出会いを重ねるたびに、星は少しずつにぎわい、毎日の暮らしも色鮮やかに。\nあなたの小さな頑張りひとつひとつを、ご近所のみんなもきっと応援してくれるでしょう！\n\n◆好奇心を道しるべに◆\n田んぼの中や山、海の中など、暮らしの楽しみは至るところに隠されています。\n自由気ままに虫取りをしたり、釣りをしたり、海辺でカニを捕まえてみたり、奇想天外な発想で誰も知らない秘密のレシピを探し出してみたり…\n好奇心のおもむくままに、星での毎日を思いきり楽しみましょう！\n\n◆星々を気楽にめぐる◆\n小さな船に乗り、頼もしいご近所さんたちと共に、新しい友との出会いに胸を躍らせながら、広大な星の海を駆け抜けましょう。\nさまざまな特産物を集めたり、未知の生き物と出会ったり...\nもちろん、目的を持たずに旅そのものを楽しみ、思いがけないサプライズと出会うのも自由です！\n\n◆心がつながるひと時◆ \n星の海を行き交う人々が集う場所ーー「スターマーケット」。\nここでは自由に商売や交流ができ、さまざまな星空から訪れたお友だちが交わります。\nここに来れば、きっといろんな優しさや喜びと巡り会えるでしょう。\n\n◆いつでもどこでも癒される◆\nひとり気ままに、思うままに過ごすのもよし。モフモフなご近所さんたちと笑い合うのもよし。\n気が向けば、スターマーケットで自分と同じようにこの星空にたどり着いた人々と出会うのもいいかも。\n手のひらに宿るこの小さな星で、いつだって自分らしく生きていこう！\n\n\n▼フォローして最新情報をチェック\n· 公式サイト: https://planet.hoyoverse.com/ja-jp/home\n· X: https://x.com/PetitPlanet_JP\n· TikTok: https://www.tiktok.com/@petitplanet_jp\n· Instagram: https://www.instagram.com/petitplanet.jp/",
+   "release_notes": "HoYoverseが贈る、キミの星をつくるスローライフゲーム",
+   "file_size_bytes": 3762455552,
+   "min_os": "15.0",
+   "version": "1.0.0",
+   "release_date": "2026-11-30",
+   "rating": 4.76271,
+   "rating_count": 59,
+   "price": "無料",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/jp/app/%E3%83%97%E3%83%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88/id6776621908?uo=4",
+   "fetched_at": "2026-12-03T22:33:23+08:00",
+   "source": "manual-itunes-lookup"
+  },
+  "俺不是孬种": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:27:45+08:00"
+  },
+  "お部屋片付け!": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:27:49+08:00"
+  },
+  "クイズアクションRPG ウィズジェネレーション": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:27:52+08:00"
+  },
+  "停不下来": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:27:56+08:00"
+  },
+  "激战王者": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:01+08:00"
+  },
+  "荒野牛仔": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:04+08:00"
+  },
+  "愤怒的小鸟:经典归来": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "愤怒的小鸟：经典归来",
+   "country": "cn",
+   "track_id": 6780719132,
+   "seller": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd.",
+   "genres": [
+    "游戏",
+    "休闲"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/02/80/0c02806b-acfb-c907-155c-522e5225768f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/ae/44/4eae4454-e0e8-5c4c-320e-2b6ddea87421/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/9b/6e/e19b6ea0-2d53-f9fb-f812-577d814de403/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/30/66/363066bd-f70b-a588-41c8-051938ec58c2/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/43/c2/ce43c2cb-a4e1-79f6-a17b-04612239faab/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/cb/11/33cb1120-655e-533f-3301-cad33afd6111/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/20/56/29205655-fd93-216e-50ed-239ae1739ad7/2048-2732-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/33/07/573307bc-4dd6-2e5e-8cb3-272e989d1e22/2048-2732-2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/4c/58/cb4c58ff-ceab-0fee-fc1d-a2418f52b582/2048-2732-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/08/f3/f408f354-2c53-51bf-bb06-ee87e4159e24/2048-2732-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/f3/94eff32a-1d23-1afc-78a2-e5dff4ba1743/2048-2732-5.jpg/626x1112bb.jpg"
+   ],
+   "description": "《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟2》的重续新篇，即将重回中国市场！\n\n游戏由Rovio官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到2.0时代，它继承了简单有趣的触屏操作方式，但通过3D引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。\n\n战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。\n\n充分发挥3D引擎优势，打造出融合动态场景、树摇花摆、风云雷电、特殊光影的超清世界，猪猪岛上从未有过如此惊艳的场面。\n\n超多关卡趣味无限，游戏中包含超过3000个截然不同的随机关卡，充满了未知的机关与陷阱。\n\n猪猪BOSS挑战升级，猪猪们也不再是任你欺负的小罗喽，强大的BOSS级猪猪如国王猪、厨师猪等将带来巨大挑战。\n\n轻松上手，趣味无限！《愤怒的小鸟：经典归来》适合所有年龄段的玩家，快加入这场全球性的弹弓游戏风暴吧！",
+   "release_notes": "【新增功能】 \n1、增加“猪猪岛”，玩家可以在岛上和其他玩家一起互动\n2、UI界面整体重构，使界面更加清晰简洁\n【优化】\n1、为解决玩家本地数据和服务器在部分特殊情况下无法及时完成同步会导致数据丢失的问题，游戏整体进行了服务器重构。\n2、集市周期间宝石商店增加活动帽子\n3、能量玩法融入主线作为新的游玩模式进行切换，不用再重新挑战一遍关卡。",
+   "file_size_bytes": 779476992,
+   "min_os": "15.0",
+   "version": "3.29.4",
+   "release_date": "2026-12-30",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/cn/app/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F-%E7%BB%8F%E5%85%B8%E5%BD%92%E6%9D%A5/id6780719132?uo=4",
+   "fetched_at": "2026-12-03T22:28:07+08:00"
+  },
+  "剑隐侠踪录": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "剑隐侠踪录",
+   "country": "cn",
+   "track_id": 6786984812,
+   "seller": "Shanghai Kuangshi Technology Co., Ltd",
+   "genres": [
+    "游戏",
+    "角色扮演",
+    "策略"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/6a/05/ea6a05eb-c9cc-571e-f638-736d0b17aef6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/8d/94/698d9404-cda0-ac76-d9b5-9327fdc451fb/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/2a/d8/9e2ad82d-e906-049e-3522-c3e6cf41469d/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/f8/d1/41f8d194-a3f5-c4fa-1149-ecc52bbd46a0/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/d2/08/ead20891-b6c7-3bc6-c93c-ca5201683201/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/46/81/46468130-2e3e-690c-9561-c3e8d0cc18b6/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/ff/32/9dff32d3-581b-efe6-ccd2-ca46ff92c357/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/77/72/e4777250-9d5d-825e-1ad7-9c9d697d48b4/_U753b_U677f_1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/0b/7a/240b7a2c-9ea7-4aa3-726d-6faa817c5fbe/_U753b_U677f_2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/8b/9e/718b9e40-e311-a04e-ad24-5ea05fe88915/_U753b_U677f_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/56/45/95564571-7bb9-2438-8a3c-ccad8e185a2f/_U753b_U677f_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/95/dd/5195dd11-fa97-3ecd-9e70-21c9701121f3/_U753b_U677f_5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/3d/c0/743dc0cd-1f1d-89cb-e299-135ad578deef/_U753b_U677f_6.jpg/626x1112bb.jpg"
+   ],
+   "description": "【致所有武侠梦未冷的人】\n小时候，我们都做过同一个梦： 梦里有喝不完的酒，有斩不尽的仇，有一把剑和一匹马，就能去最远的地方。 我们曾幻想在断崖下偶遇绝世高人，习得神功威震武林；也曾幻想在深夜的破庙里，围坐篝火聆听一段关于神兵与秘籍的传说。 这些关于江湖的诸多憧憬，最终汇聚成了这款游戏。\n我们不想做冷冰冰的数据堆砌，而想用最笨的办法，去还原那个有血有肉、众生百态的江湖。\n\n【关于这个世界】\n故事始于三十年前那场惊天动地的“夺天之战”。 传说中的至宝“八脉天书”现世，引得六大高手于西蜀荒山死战，最终却连人带书销声匿迹。那场血战成了说书人嘴里的段子，个中虚实真伪，早已无法分辨。 直到三十年后，一位重伤的神秘男子倒在东海渔村的破庙前——\n你救了他一命，命运的齿轮也就此转动。 面对死灰复燃的江湖乱局，是独善其身，还是以身入局？天书是福是祸？高手是正是邪？ 这一次，剧本由你来写。\n\n【我们的思考与坚持】\n在开发过程中，我们始终在思考一个问题：如何让武侠游戏不再枯燥？ 文字能承载想象，但我们希望这个江湖能更“真实”一点。为此，我们在视听体验上做了许多看似“多余”的努力：\n- 我们要让“武”回归纯粹： 真正的武侠，不应只是数值的堆砌，而是数百种功法的千变万化。我们构建了一个自由的武学体系：外功招式、内功心法、轻功身法皆可随心搭配。最令我们自豪的是“内外兼修”的真实呈现——根据玩家使用不同类型的内功，外功招式的视觉效果亦会发生肉眼可见的蜕变。这一次，武学不再是死板的图标，而是你行走江湖的独门底牌。\n- 我们要让“情”荡气回肠：真正的江湖，不应只有冰冷的刀剑，更应有滚烫的人心。我们以百万字笔墨，织就了一张错综复杂的情感网：既有挽狂澜于既倒的家国大义，亦有愿得一心人的儿女情长，更有肝胆两相照的兄弟义气。这一次，剧情不再是匆匆跳过的过场，而是你在这乱世中难以割舍的羁绊。\n- 我们要让“景”能入梦： 我们精心打磨了沉浸式的各类场景。从枯藤老树的萧瑟，到大漠孤烟的苍凉，每一次拔剑对决，都力求让你身临其境，感受到那份生死一线的压迫感。\n- 我们要让“声”动人心： 我们还邀请了专业的音乐团队，以乐为魂，配合剧情的起承转合进行定制化创作。丝竹管弦之间，为你奉上一场足以入梦的江湖冒险。\n长剑一杯酒，高楼万里心。 我们深知这款游戏尚不完美，但它承载了我们对武侠最纯粹的热爱。 愿你在这里，能找回那个久违的江湖梦。\n\n【游戏特色】\n- 笔墨绘苍生——以百万字笔墨勾勒世界，一砖一瓦皆有故事。既有荡气回肠的家国大义，亦不乏婉转凄美的儿女情长；\n- 声色动人心——邀名家以宫商谱写风云，丝竹管弦皆叙江湖心语；更将决战置于悠悠苍茫，风声剑鸣皆入耳畔，于天地肃杀间，重现高手过招时的生死一瞬；\n- 拆招破万式——还原武侠战斗精髓，没有最强的武功，只有最合适的套路，针对弱点方能制胜，拒绝数值碾压；\n- 云游遍九州——江湖自由探索，从东海渔村到西蜀荒山，奇遇无处不在，或许坠崖之后便是绝世高人；\n- 侠影任君邀——彻底摒弃盲盒机制。心仪侠客皆可指名邀约，亦可通过奇遇与互动结识豪杰，并肩作战；\n- 百业隐市井——炼丹、垂钓、烹饪、音律……除刀光剑影外，亦可体验真实的古代市井百态。\n\n【荣誉】\n- 第六届中国游戏创新大赛「最佳创新团队奖」\n- CJGC独立游戏开发大奖赛「最佳叙事情节游戏奖」",
+   "release_notes": "修复已知问题",
+   "file_size_bytes": 1750223872,
+   "min_os": "15.0",
+   "version": "0.0.12",
+   "release_date": "2026-12-31",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E5%89%91%E9%9A%90%E4%BE%A0%E8%B8%AA%E5%BD%95/id6786984812?uo=4",
+   "fetched_at": "2026-12-03T22:28:08+08:00"
+  },
+  "碎片拼出魔幻名场面": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:12+08:00"
+  },
+  "突破极限": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:16+08:00"
+  },
+  "拼图我最行": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:20+08:00"
+  },
+  "口袋苍穹": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:23+08:00"
+  },
+  "老司机花式停车": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:27+08:00"
+  },
+  "模拟经营大亨2": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:31+08:00"
+  },
+  "Hole It 3D": {
+   "matched": true,
+   "match_score": 0.75,
+   "match_name": "Hole It Up",
+   "country": "cn",
+   "track_id": 6745591336,
+   "seller": "Mehmet Fatih Sahin",
+   "genres": [
+    "游戏",
+    "休闲"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/ab/6f/21ab6fbe-1c25-f7d5-4b39-1638b82930de/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/87/4f/be874fc9-1005-6138-8b3b-d41524864450/iphone_6.7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/24/1d/62241d16-e590-e032-0b2e-466456157153/iphone_6.7_9.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/06/a4/2206a4a2-b01c-cb83-5a57-cf4187f59643/iphone_6.7_7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a1/71/a3a17120-aa27-7a3f-c69c-3a7b264e3457/iphone_6.7_11.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/c6/1d/12c61df3-b7f7-faa8-002c-9cbc113a1048/iphone_6.7_5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/c5/0a/d7c50a4a-92d9-4cd0-4742-2c060cca7883/iphone_6.7_10.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/96/3c/83963cad-985d-4476-7654-544105c5bc20/ipad_12.9.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/31/01/da310166-a689-f782-0e55-1c9939acf02b/ipad_12.9_9.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/31/02/bf31021c-be24-fbd1-775a-4db4544a3ee0/ipad_12.9_7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/3b/30/973b30e5-b919-ca21-24db-32702875cba5/ipad_12.9_11.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/be/74/edbe74d5-42c9-7ab8-76bc-f4f52db3be9c/ipad_12.9_5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/4b/72/234b72ee-c8bf-2fea-0f0e-62b01dda5613/ipad_12.9_10.png/626x1112bb.jpg"
+   ],
+   "description": "\"Hole It Up\" is a fun and satisfying physics-based game where you control a hole to collect rope-connected objects and hit your target goal!\n\n\n\nMove the hole to swallow items from the board.\nConnected objects create chain reactions when pulled together.\nThe hole grows as you collect, allowing you to swallow larger objects.\n\n\n\nCollect the right items before time runs out to complete the level.\nPlan your movement and use gravity and tension to your advantage!\n\n\n\nEnjoy.",
+   "release_notes": "",
+   "file_size_bytes": 260481024,
+   "min_os": "12.0",
+   "version": "1.0",
+   "release_date": "2025-07-02",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "免费",
+   "advisory": "9+",
+   "url": "https://apps.apple.com/cn/app/hole-it-up/id6745591336?uo=4",
+   "fetched_at": "2026-12-03T22:28:33+08:00"
+  },
+  "创业高高手": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:37+08:00"
+  },
+  "英雄突围": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:41+08:00"
+  },
+  "ボロ剣勇者": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:45+08:00"
+  },
+  "超级王者": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:49+08:00"
+  },
+  "真趣奔跑吧萌鼠软件1.0": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:53+08:00"
+  },
+  "热血纪元": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:28:57+08:00"
+  },
+  "Word Jam - Screw Puzzle": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Word Jam - Screw Puzzle",
+   "country": "us",
+   "track_id": 6761419783,
+   "seller": "Zego Global Pte Ltd",
+   "genres": [
+    "Games",
+    "Puzzle"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/4d/e8/fb4de887-4fbd-28dd-d6d7-43e8b17378b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/5e/de/885ede41-4963-ef3f-4299-c0f9b23a736b/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/0f/12/1c0f12f3-34c8-7b62-1c0a-bd69fa39722f/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/50/9b/3c509bd6-0a9c-5161-d17b-a9a9258ae53d/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/ea/b6/51eab6fe-9951-4346-f2e3-f02dfc8c1d45/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/8d/1e/dc8d1efc-c963-9b56-ccc3-dbbd1c4f2d69/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/71/93/da71935a-6599-e108-f381-242fc3979b3e/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/70/84/9f70848c-5c08-3692-7601-243e03caba8b/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/bc/49/5ebc4946-f87f-c775-11aa-8af19a6ec91f/4.jpg/626x1112bb.jpg"
+   ],
+   "description": "Get ready to twist, turn, and spell your way to victory in Word Jam – Screw Puzzle! This dynamic new word–physics hybrid challenges your mind with a fresh blend of vocabulary mastery and mechanical strategy.\nHow to Play\nAnalyze: Study the target word and locate the letters hidden across layered mechanical boards. Twist: Tap to remove screws, trigger chain reactions, and use physics to shift panels out of your way. Collect: Gather each letter in the correct order to complete the word and clear the level. Survive: Stay organized! Prevent layers from stacking too high and enjoy the satisfying “Victory Wave” as the boards collapse.\nWhy You’ll Love Word Jam – Screw Puzzle\n\t•\tDynamic Multi-Layer Frames: Begin with two layers and unlock up to four as puzzles grow more complex.\n\t•\tTactile Physics Engine: Feel every movement with realistic board sway, collisions, and high-quality haptic feedback.\n\t•\tVivid 2D Mazes: Navigate through striking, color-coded layers designed to be both visually stunning and strategically deep.\n\t•\tBrain-Boosting Gameplay: Strengthen vocabulary, spatial reasoning, and problem-solving skills—all in one unique puzzle experience.\nDive into Word Jam – Screw Puzzle, where mechanical puzzles meet clever wordplay. Download now and enjoy a visually rich, mentally stimulating adventure!",
+   "release_notes": "What’s New in Word Jam\n• Bug fixes and performance improvements.\n\nLoving Word Jam? Leave us a review – your feedback helps us make the game even better!",
+   "file_size_bytes": 303244288,
+   "min_os": "15.2",
+   "version": "0.5.8",
+   "release_date": "2026-04-07",
+   "rating": 4.75162,
+   "rating_count": 12087,
+   "price": "Free",
+   "advisory": "9+",
+   "url": "https://apps.apple.com/us/app/word-jam-screw-puzzle/id6761419783?uo=4",
+   "fetched_at": "2026-12-03T22:29:00+08:00"
+  },
+  "最后一个勇士": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:29:04+08:00"
+  },
+  "圣翼传说": {
+   "matched": false,
+   "fetched_at": "2026-12-03T22:29:07+08:00"
+  },
+  "Mahjong Clash: Win Real Cash": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Mahjong Clash: Win Real Cash",
+   "country": "us",
+   "track_id": 6760530627,
+   "seller": "Aviagames Inc.",
+   "genres": [
+    "Games",
+    "Casual",
+    "Puzzle",
+    "Entertainment"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/84/a6/d184a665-0b44-3d06-25be-e5ea7520280e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/05/70/9e057017-47ca-dd45-b543-02bbd96beba7/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/53/41/5d534150-cbd5-e6a4-ba12-1f37b8913864/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5b/23/5f5b2358-062b-cb1c-80da-50e8861880bb/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/9c/27/569c2792-2068-5ebd-efaa-27baa29fbec5/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/da/24/08da2493-5d4e-cd8b-bb90-c13fed63bc03/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/2b/37/ee2b37cb-5760-611b-70a8-6b645ca495e9/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/b1/d3/33b1d3c7-3606-1c6a-2a80-8312e6e68359/7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/03/fd/e703fd93-ab8a-e503-1768-ae6860b8320e/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/d5/c4/f1d5c4af-6c79-3bed-521d-3d85f80f9374/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/f7/50/a5f75077-97a5-b345-993e-21bc580a3922/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/80/1f/55801f23-b335-595e-be4f-22fa017b5889/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/c4/29/c1c4299f-d9df-3034-bced-f64c1c25f449/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/60/62/c160627a-c374-f14d-da75-139cd21933dd/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/78/bd/8178bddc-df0a-a049-5026-e8b42e507f25/7.png/626x1112bb.jpg"
+   ],
+   "description": "Mahjong Clash – Play Mahjong & Compete for Real Cash\nMahjong Clash brings classic Mahjong tile matching into exciting skill-based competitions. Play Mahjong against opponents, clear tiles faster, and compete in tournaments for real cash prizes!\nDownload Mahjong Clash for free and enjoy a modern Mahjong game designed for competitive players. Practice your strategy, sharpen your skills, and climb the leaderboards in fast-paced Mahjong matches.\n\nClassic Mahjong Gameplay Meets Competitive Skill\nMahjong Clash is built on the familiar tile-matching Mahjong experience loved by millions of players worldwide.\nMatch identical Mahjong tiles, clear the board efficiently, and score higher than your opponent. Every match rewards smart decisions, quick thinking, and strategic play!\n\nPlayers compete on identical Mahjong boards to ensure fair gameplay where skill determines the outcome.\n\nPlay Mahjong for Free or Enter Cash Matches\nMahjong Clash gives players multiple ways to play:\n- Free Mahjong matches using Gems to practice and improve your skills\n- Skill-based Cash Matches where players compete for real money prizes\n- Mahjong tournaments with larger prize pools and competitive rankings\n\nWhether you're practicing or competing, every game helps you improve your Mahjong strategy!\n\nFair, Skill-Based Mahjong Matches\nMahjong Clash is designed to create a competitive Mahjong experience that rewards skill.\n- Head-to-head Mahjong matches against real players\n- Identical board layouts for fair competition\n- Skill-based scoring system\n- Fast-paced Mahjong rounds perfect for quick play sessions\n \nEvery match tests your Mahjong strategy, speed, and focus.\n\nMahjong Tournaments & Competitive Events\nCompete in exciting Mahjong tournaments and special events! Players from around the world compete to climb the leaderboards and win bigger rewards. Seasonal competitions and limited-time events introduce new challenges while keeping the classic Mahjong gameplay players love!\n\nSafe Platform & Easy Withdrawals\nMahjong Clash provides a secure and reliable gaming platform.\nDeposits and withdrawals are supported through trusted payment partners such as PayPal and other widely used payment methods. Players can withdraw winnings quickly and securely.\n\nFeatures\n- Classic Mahjong tile-matching gameplay\n- Skill-based Mahjong competitions\n- Head-to-head Mahjong gameplay\n- Competitive Mahjong tournaments\n- Smooth controls and clear tile design\n- Secure payment and withdrawal system\n- Leaderboards and seasonal competitions\n\nPerfect For\n- Mahjong players who enjoy competitive gameplay\n- Fans of classic Mahjong tile matching\n- Players looking for skill-based tournaments\n- Puzzle game fans who enjoy strategic challenges\n- Competitive gamers seeking real prize competitions\n\nMahjong Clash transforms classic Mahjong into an exciting competitive skill game where every match matters.\nPlay Mahjong, challenge real players, and see if you have the skill to climb the leaderboard and win.\nDownload Mahjong Clash today and experience a smarter way to play Mahjong.\n\nCash games are not available in the following states of Arkansas, Delaware, Louisiana, Michigan and South Dakota + U.S. territories including Puerto Rico. However, players in these states can still enjoy the fun with free games.\n\nPlayers must be at least 18 years of age. In some jurisdictions where Cash games are not available, players can compete in our free games. See our Terms of Service and Privacy Policy for more information.\n\nPrivacy Policy: https://www.aviagames.com/privacy-policy\nTerms of Service: https://www.aviagames.com/terms-service\nQuestions or concerns? Please contact us at:\n MahjongClash@aviagames.com",
+   "release_notes": "We hope you're having fun playing Mahjong Clash! In this version, we've improved gameplay and overall experience through bug fixes. Play Mahjong Clash and fill your pockets with prize!",
+   "file_size_bytes": 513901568,
+   "min_os": "15.0",
+   "version": "1.2.7",
+   "release_date": "2026-04-08",
+   "rating": 4.88339,
+   "rating_count": 36533,
+   "price": "Free",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/us/app/mahjong-clash-win-real-cash/id6760530627?uo=4",
+   "fetched_at": "2026-12-03T22:29:11+08:00"
   }
  }
 }

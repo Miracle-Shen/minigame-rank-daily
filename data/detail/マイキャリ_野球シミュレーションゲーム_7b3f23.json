@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "name": "マイキャリ|野球シミュレーションゲーム",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Yudai Yodogawa",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6809578554"
+  },
+  "first_seen": "2026-11-30",
+  "appearances": 3,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "写实向 3D 球场 + 卡片式数值 UI，日式体育游戏排版（ドラフト卡、六维评级）",
+  "dims": {
+   "engine": 3,
+   "art": 3,
+   "anim": 3,
+   "physics": 3,
+   "logic": 4,
+   "data": 5,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "单机 3D，无账号无联网，Unity 常规能力够用，不需要自研",
+   "art": "262MB，主要是 3D 球场与球员模型 + 大量卡片式 UI，没有海量长线资产",
+   "physics": "打撃/投球要做出「读球路—对时机—算落点」的手感，是这类游戏最难调的一层，但不需要刚体模拟",
+   "data": "六维属性（ミート/パワー/走力/肩力/守備/精神）+ 生涯通算记录 + 年俸谈判/移籍/海外挑战 + 恋爱结婚等支线，数值与事件双重长线",
+   "server": "官方明确无需注册账号、本编可离线游玩，只有广告与内购走网络",
+   "audio": "仅少量 BGM 与音效，无配音"
+  },
+  "asset_notes": "3D 资产量中等，球员模型可用通用素材 + 换装；大头在 UI 排版与事件文案，这部分是纯人力",
+  "notes": "个人开发者 Yudai Yodogawa 单人作品，日区 4.70 分（1457 条）；免费 + 广告，另有买断「完全版」与打赏型赞助",
+  "cost_score": 3.0,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "以一名球员的身份从少年棒球打到高中、选秀、职业、大联盟：每个阶段决定练什么、去哪支队、要不要为队友让资源；比赛时自己上手打一球定胜负，退役时看到一整条生涯记录。",
+  "highlights": [
+   "选秀那天弹出「ドラフト1位 北海道ファイターズ」的卡片并亮出六维评级，前面几十小时的积累在这一屏结算",
+   "3D 打撃只要对时机与方向，门槛低但结果差异大，打出一支全垒打的即时反馈很直接",
+   "恋爱、结婚、发视频、游戏内 SNS 这些人生支线，让球员不只是一个数值容器，退役回看时有情绪",
+   "通算记录一直累加，越玩越舍不得删档，是天然的长期留存钩子"
+  ],
+  "innovations": [
+   "把体育游戏的「球队经营」换成「单一球员的人生」，视角一换，所有系统都变成个人选择",
+   "把 3D 操作压缩到只剩打撃与投球两个瞬间，其余全交给数值与事件，用极低成本做出了「我在打球」的错觉"
+  ],
+  "target_user": "20-45 岁日本男性，棒球爱好者与《実況パワフルプロ野球》系列老玩家",
+  "monetization": "IAA（少量广告）+ 买断「完全版」（去广告、编辑球团/球场/球员名、跳过学生编、球衣自定义、7 存档位）+ 打赏型スポンサー，不影响数值",
+  "lifecycle": "长线单机，靠版本更新加事件与平衡，无赛季运营"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "生涯模拟 + 关键球操作的组合是成立的，代码量对 2–3 人小组可控，且没有 IP 与联网壁垒。但直接照搬会撞两件事：3D 棒球手感在小游戏里做不出来，六维属性 + 全事件线的内容量也不是小团队能撑的。必须换掉「3D 操作」这一环。",
+  "suggestions": [
+   "把 3D 打撃换成「球路预测 + 时机条」的 2D 判定，保留「读球—对时机」的决策感，砍掉 3D 渲染成本",
+   "六维属性压成三维（攻/守/体能），事件线只做 30 个关键节点，用人生大事推进而不是逐场模拟",
+   "题材换成国内更有认知的项目：乒乓球/羽毛球/电竞选手生涯，或直接做「打工人升职记」这类非体育生涯",
+   "选秀与退役两个节点做成可分享卡片（类似本作的ドラフト1位卡），这是最便宜的传播素材"
+  ],
+  "risks": [
+   "体育生涯模拟在国内是冷门品类，题材认知远不如日本",
+   "3D 操作若保留，手感调优成本会吃掉整个预算",
+   "个人开发者作品没有买量，量来自自然搜索与口碑，这套在国内不成立，需要另配获客"
+  ],
+  "effort": "25–40 人日（1 前端 + 1 美术 + 0.5 策划，2D 判定版）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "「养成一个人从少年到退役」是天然的长线目标，本作日区 4.70 分、1457 条评价，说明单机生涯模拟在手机上留得住人"
+    },
+    {
+     "lens": "用户",
+     "text": "每局只操作一两个关键瞬间，不要求操作水平，碎片时间能玩；去掉 3D 后门槛更低，规则一句话讲得清"
+    },
+    {
+     "lens": "业务",
+     "text": "结构可拆：「属性成长 + 阶段晋级 + 关键节点结算」三段能直接套到已有养成线上，不需要新建一套战斗系统"
+    },
+    {
+     "lens": "业务",
+     "text": "成本可控：单人开发者的量级证明这套东西不需要重资产，我们要改的只是把 3D 换成 2D 判定"
+    }
+   ],
+   "how": [
+    "先做一个 7 天的迷你生涯活动：3 个属性、5 个事件节点、1 张结算卡，入口挂活动位，看完成率与分享率",
+    "把选秀/退役结算卡做成可分享图片接进现有分享链路，用分享带来的新增判断题材是否成立"
+   ],
+   "gain": [
+    "验证一个低成本长线钩子：生涯记录只增不减，天然对抗删档，比每日任务更能拉住老用户",
+    "沉淀「阶段晋级 + 关键节点结算」组件，之后做任何长线养成都能复用这套节奏",
+    "拿到一套可分享的结算卡模板，分享率与拉新成本可以直接量化",
+    "避开 3D 体育这个大坑：明确用 2D 判定替代，省掉整个 3D 美术与手感调优预算"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "个人开发者单人开发与运营，无发行商，理论上存在代理或本地化合作的空间",
+    "唯一可谈的是中文或其他语种的本地化版本，产品体量与买量能力都不足以支撑联运"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "教育机构学习生涯",
+     "how": "把「球员生涯」换成「学生生涯」，属性改成学科能力，关键节点做成考试结算卡"
+    },
+    {
+     "scene": "招聘平台求职成长",
+     "how": "把「选秀」换成「投递→面试→入职」，属性对应岗位能力项，结算卡当简历封面"
+    }
+   ]
+  },
+  "summary": "生涯模拟可拆，3D 换 2D 判定后适配活动位"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/30/b2/5530b2f7-385d-6aae-7f69-c3fd35ddaf2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/6c/32/656c3283-1893-abfb-81c4-0bfe0bfd7919/01-batting.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/1b/ba/1f1bbaab-df88-820e-d0ec-3b5a0a13980e/02-draft.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/af/bf/d3afbf11-d2e4-a2d6-4d63-4f7ea6c667b7/03-major.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/3c/e4/da3ce48c-9328-41f6-868a-35d248b1ca3f/04-school-c.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/20/8c/fd208cda-ce21-8f47-e02d-6f4dd6c2858b/05-life.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/4d/e4/7e4de48b-8390-3254-a1f0-328466511f7d/06-records.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/22/c0/5822c079-3f76-6a63-46ac-5e1dac6a5b6b/01-batting.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/c3/cf/ecc3cf74-0c8a-df29-d956-a359f790a476/02-pro.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/cb/75/c6cb758a-2e54-c859-1666-75c84c914929/03-final.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/db/5b/f9db5b6a-9fc6-21da-9ce8-6a200f2676c4/04-start.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/9c/0b/569c0b52-09ba-f861-ffe9-a71a2e400150/05-sns.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/b4/b6/31b4b6d3-a59d-89f3-c03f-f3c6b71f901d/06-records.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 262.5MB、4.70 分（1457 条）、2026-11-04 上架、v1.0.11、仅日语、12+ 分级",
+   "level": "confirmed"
+  },
+  {
+   "claim": "免费 + 广告，买断「完全版」含去广告/编辑球团球场球员名/跳学生编/7 存档位，另有打赏型スポンサー",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方描述含 3D 打撃与投球操作、无需账号注册、本编可离线游玩",
+   "level": "confirmed"
+  },
+  {
+   "claim": "开发与发行均为个人 Yudai Yodogawa（App Store seller 与 artist 同一个人名）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（单机 3D + 262MB 体量，未见官方明示）",
+   "level": "inferred"
+  },
+  {
+   "claim": "六维评级卡的字段与字母档位（ミートA/パワーS/走力B/肩力C/守備C/精神B）来自商店截图",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6809578554"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "マイキャリ｜野球シミュレーションゲーム",
+  "country": "jp",
+  "track_id": 6809578554,
+  "seller": "Yudai Yodogawa",
+  "genres": [
+   "ゲーム",
+   "シミュレーション",
+   "スポーツ"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/30/b2/5530b2f7-385d-6aae-7f69-c3fd35ddaf2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/6c/32/656c3283-1893-abfb-81c4-0bfe0bfd7919/01-batting.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/1b/ba/1f1bbaab-df88-820e-d0ec-3b5a0a13980e/02-draft.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/af/bf/d3afbf11-d2e4-a2d6-4d63-4f7ea6c667b7/03-major.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/3c/e4/da3ce48c-9328-41f6-868a-35d248b1ca3f/04-school-c.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/20/8c/fd208cda-ce21-8f47-e02d-6f4dd6c2858b/05-life.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/4d/e4/7e4de48b-8390-3254-a1f0-328466511f7d/06-records.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/22/c0/5822c079-3f76-6a63-46ac-5e1dac6a5b6b/01-batting.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/c3/cf/ecc3cf74-0c8a-df29-d956-a359f790a476/02-pro.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/cb/75/c6cb758a-2e54-c859-1666-75c84c914929/03-final.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/db/5b/f9db5b6a-9fc6-21da-9ce8-6a200f2676c4/04-start.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/9c/0b/569c0b52-09ba-f861-ffe9-a71a2e400150/05-sns.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/b4/b6/31b4b6d3-a59d-89f3-c03f-f3c6b71f901d/06-records.png/626x1112bb.jpg"
+  ],
+  "description": "小学生からプロ、そしてメジャーへ。\nひとりの選手として、あなただけの野球人生を歩もう。\n\nマイキャリ（MY BASEBALL CAREER／マイベースボールキャリア）は、選手の成長と暮らしを、小学生から引退まで楽しめる野球シミュレーションゲームです。\n\nどんな練習を重ね、どの進路を選ぶか。\nチームメイトの成長と自分の成長、どちらを優先するか。\nあなたの選択とプレーが、自分だけのキャリアを作ります。\n\n■ 小学生からプロの大舞台まで\n少年野球、中学、高校。仲間と全国大会を目指し、実績を積んでドラフトへ。\nプロではリーグ優勝や個人タイトルに挑戦。活躍を次の契約に繋げ、メジャーへの道を切り開け。\nシーズンの成績も、積み重ねた通算記録も残ります。引退までキャリアを楽しもう。\n\n■ 自由で多様な選択肢\n軟式か硬式か、部活かクラブチームか、名門校か無名校か。プロになったあとは、年俸交渉や移籍、海外挑戦...\nあなたの選択でその後の人生が大きく変わる。\n\n■ 野球だけじゃない、あなただけの人生\n恋愛、結婚、動画投稿、ゲーム内SNS、ゴルフ...\n野球に打ち込む日も、大切な人と過ごす日も、あなたの人生の一部です。\n\n■ 自分のプレーでチャンスをつかむ\n3Dの打撃・投球操作を搭載。相手の狙いを読み、自分の手で試合を決めよう。\n\n■ 小学生から引退まで、基本プレイ無料\n小学生からプロ引退まで無料でプレイできます。\n広告を表示する場合があります。\n\n買い切りの「完全版」では、次の追加機能を利用できます。\n\n・広告非表示\n・球団名、球場名、選手名のエディット\n・学生編をスキップしてドラフト直後から開始\n・ユニフォームのカスタマイズ\n・ドラフトで指名球団を指定\n・セーブ枠を2枠から7枠に拡張\n\n「スポンサー」は、任意で開発を応援するための購入です。ゲーム内の能力・成績・進行には影響しません。\n\nアカウント登録は不要。ゲーム本編はオフラインでも遊べます。\n※購入・購入の復元、広告の利用には通信が必要です。",
+  "release_notes": "【追加】\n・各球団に助っ人外国人が加わりました。\n・試合中の充電の減りを抑えるようにしました。\n・移籍やFAの契約条件提示書に、各球団の近年の順位と戦力が載るようになりました。\n・科学研究所の実験で、獲得できる野手能力を追加しました。\n\n【調整】\n・プロ編の本塁打数などのデータを現実のものに近づけました。\n・二刀流の年俸査定で投打それぞれの活躍が評価されるようになりました。\n・投手のモーションを見直しました。\n\n【不具合の修正】\n・投手が野手としてスタメンに入ることがある不具合を修正しました。\n・エディットで球団名を変えると、試合画面で別の球団名が出ることがある不具合を修正しました。\n・アカデミーの教え子が日本とメジャーの両方に所属してしまう不具合を修正しました。",
+  "file_size_bytes": 275249152,
+  "min_os": "15.0",
+  "version": "1.0.11",
+  "release_date": "2026-11-04",
+  "rating": 4.69937,
+  "rating_count": 1457,
+  "price": "無料",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%AA-%E9%87%8E%E7%90%83%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id6809578554?uo=4",
+  "fetched_at": "2026-12-03T22:33:24+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "マイキャリ_野球シミュレーションゲーム_7b3f23"
+}

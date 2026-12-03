@@ -1,0 +1,299 @@
+{
+ "schema_version": 1,
+ "name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+ "updated_at": "2026-12-03",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Bandai Namco Entertainment Inc.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 1
+  },
+  "platform_app_ids": {
+   "ios": "6761741781"
+  },
+  "first_seen": "2026-12-02",
+  "appearances": 2,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unreal Engine 4",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "赛璐珞动画风 3D，角色严格按动画人设建模，技能演出高饱和",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 4,
+   "server": 5,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "主机/PC 原版是 UE 4.27.2，手机版要把同一套 3D 动作战斗压进 1.72GB 并做触屏适配，纯改造工作量已是重工程",
+   "art": "1.72GB 绝大部分是角色模型、服装与战场场景，官方按赛季持续加角色，是长线资产投入",
+   "anim": "每个角色三套「個性」技能各有独立演出，加上必杀 cut-in、受击与倒地动画，是海量骨骼动画",
+   "server": "24 人 8 队实时对战 + 缩圈同步，手机版还要支持 iOS/安卓 跨端联机与多端登录",
+   "audio": "商店页标注 Powered by CRIWARE，日英双语全语音沿用动画声优阵容，属全定制配乐与语音",
+   "logic": "每角色三套技能 + 场上技能卡升级 + 救助/威胁平民的分支收益，24 人局内平衡是持续的数值工程"
+  },
+  "asset_notes": "角色、服装、场景全是 3D 骨骼资产且必须与动画人设对齐，这一层无法用 AI 生图替代，只能按 IP 监修流程走",
+  "notes": "主机/PC 版《MY HERO ULTRA RUMBLE》（2023-09-28，Byking 研发、万代南梦宫发行，全球 2000 万下载）的手机版；手机版与主机版数据不互通、不支持跨平台联机，仅 iOS 与安卓之间可互通",
+  "cost_score": 4.75,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "3 人一队、8 队共 24 人空降到不断缩小的战场，靠角色各自的「個性」技能对拼；场上捡技能卡强化技能，打不过就去救助或威胁平民换道具，活到最后一队。",
+  "highlights": [
+   "技能命中时 SMASH、Guard Break 的大字与伤害数字直接糊在屏幕上，打击反馈是动画式的夸张",
+   "技能卡捡到就能让同一个技能换外观换效果，一局之内的成长感很直观",
+   "救助平民能换到翻盘道具，让「不杀人」也成为一种赢法",
+   "三人队共享视野与救援窗口，队友倒地后拉着跑的那几秒是最紧张的"
+  ],
+  "innovations": [
+   "把大逃杀和 MOBA 揉在一起：角色固定三技能 + 冷却，靠技能组合而不是枪法分胜负",
+   "用救助/威胁平民给非战斗行为发奖励，给 BR 加了一条不依赖击杀的收益线"
+  ],
+  "target_user": "12-25 岁《我的英雄学院》动画观众与泛二次元动作游戏玩家",
+  "monetization": "F2P + 抽卡（角色/战斗风格）+ 赛季通行证 + 月额 1200 日元的 ULTRAROOKIE PASS，含 loot box",
+  "lifecycle": "长线运营，按赛季加角色与服装，主机版已跑到第 19 赛季"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是三层 IP 授权（堀越耕平／集英社／製作委員会）＋ 万代南梦宫自家发行 ＋ Byking 十年动作游戏积累的产物。24 人实时 BR 的服务端、动画级角色资产、全语音，任何一项都不是小游戏团队能碰的；玩法层也没有能独立拆走的模块。",
+  "suggestions": [
+   "只借「三人队 + 技能卡局内成长」：做成 2D 俯视的 3v3 轻竞技，技能卡三选一，不要碰 24 人同场",
+   "把「救助平民换道具」抽象成局内中立目标：地图刷中立 NPC，谁先服务谁拿增益，做进现有 PVE 关卡",
+   "技能释放的「大字 + 顿帧 + 屏幕震」三件套 1:1 复刻到自有战斗表现层，成本极低",
+   "若要沾体育/竞技题材，用「三人队 + 分工定位」的结构，别用大逃杀"
+  ],
+  "risks": [
+   "《我的英雄学院》在国内的授权与内容合规风险极高，基本不可引进",
+   "24 人实时同步的服务器成本与网络门槛，小游戏形态撑不住",
+   "动作 BR 赛道已被《荒野乱斗》《香肠派对》等锁死，后进者没有位置"
+  ],
+  "effort": "不建议立项；若只借战斗表现层，5–8 人日（1 前端）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家买的是「亲手操作出久或爆豪」——角色、招式名、语音全部来自动画，去掉 IP 这套技能组就没有任何吸引力"
+    },
+    {
+     "lens": "用户",
+     "text": "手机版体验被触屏与网络限制，日区 4.52 分（272 条）里差评集中在手感与掉线，说明原作自己都没把移动端跑顺"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒是三层版权 + 万代自家发行，我们既拿不到授权也没有实时对战基建，接进来只会把产品带向重竞技"
+    },
+    {
+     "lens": "业务",
+     "text": "成本量级完全不对等：1.72GB 包体、24 人同场同步、按赛季加角色，是长线重投入，不是一个活动位能承载的"
+    }
+   ],
+   "how": [
+    "只取战斗表现层：把「技能名大字 + 命中顿帧 + 屏幕震动」做成通用打击组件，挂到已有战斗玩法上做 A/B",
+    "把「局内中立目标」做成一层：关卡刷一个可救助 NPC，救到给一次增益，看单局时长与复玩率变化"
+   ],
+   "gain": [
+    "省掉一次必然失败的 IP 采购讨论：明确这类日漫 IP 在国内的授权与合规路径走不通",
+    "拿到可直接复用的打击表现组件（大字/顿帧/震屏），之后所有战斗类玩法都能挂",
+    "验证了「非击杀收益线」这个方向，可在自家 PVE 里低成本试点",
+    "避开了实时 BR 的技术坑：24 人同步的服务器与反外挂成本被明确排除在规划之外"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "万代南梦宫自研自发、全球自营，IP 授权在集英社与製作委員会手里，没有对外通道",
+    "该系列从未对国内厂商放过代理或联运，不必投入接触成本"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "线下主题乐园排队区",
+     "how": "把「救助平民换道具」改成排队时扫场内 NPC 攒积分，换实体周边折扣"
+    },
+    {
+     "scene": "品牌联名活动位",
+     "how": "把「技能卡三选一」换成「品牌权益三选一」，选中即领券"
+    }
+   ]
+  },
+  "summary": "IP 加实时 BR 双重壁垒，只借打击表现层"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/1b/2f/371b2f2d-6d13-93cf-7fa3-1006a9f4bd40/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_1_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/94/1f/d8941f85-7484-1d6e-3d94-3d5870f767fb/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_2_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/ea/77/c0ea77c0-b7d1-bcb9-9913-fde35db71319/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_3_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/13/28/171328f2-b69d-c16f-28a8-302e71227a4e/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_4_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/6f/e5/266fe51d-a0c6-0a7c-0298-0425fd18285d/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_5_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/92/22/1992224b-6fcd-bec9-19b3-4075550d12f5/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_6_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/07/b2/2507b24b-93e4-5ce4-fc42-1c2e8dba55a9/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_1_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/f6/b2/c4f6b2ec-b225-fbe6-544d-a480ebee1fe0/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_2_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/5f/2e/565f2e2a-e208-f734-0e90-a35597e9b0f8/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_3_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/44/62/6a44624e-20be-e8bb-9aef-55e1e3315219/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_4_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7e/7d/217e7d04-7619-f34a-f034-be41d4de21d5/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_5_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/b3/a1/99b3a1a2-44bc-273e-2f41-01373e67dc71/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_6_261006.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 1720MB、4.52 分（272 条）、2026-11-30 上架、v2.0.4、12+ 分级",
+   "level": "confirmed"
+  },
+  {
+   "claim": "主机/PC 原作为 Byking 研发、万代南梦宫发行，2023-09-28 上线，全球 2000 万下载，引擎 UE 4.27.2",
+   "level": "confirmed"
+  },
+  {
+   "claim": "手机版 12-02 全球上线（App Store 日区 11-30 上架），与主机版不跨平台、不继承数据，iOS 与安卓可互通",
+   "level": "confirmed"
+  },
+  {
+   "claim": "商店页标注 Powered by CRIWARE，月额 1200 日元订阅商品 ULTRAROOKIE PASS",
+   "level": "confirmed"
+  },
+  {
+   "claim": "手机版沿用 UE4（原版已确认，手机端未见官方明示）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6761741781",
+  "https://www.pcgamingwiki.com/wiki/My_Hero%3A_Ultra_Rumble",
+  "https://saiganak.com/news/my-hero-academia-ultra-rumble-mobile-announcement"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+  "country": "jp",
+  "track_id": 6761741781,
+  "seller": "Bandai Namco Entertainment Inc.",
+  "genres": [
+   "ゲーム",
+   "エンターテインメント",
+   "ロールプレイング",
+   "アクション"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/1b/2f/371b2f2d-6d13-93cf-7fa3-1006a9f4bd40/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_1_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/94/1f/d8941f85-7484-1d6e-3d94-3d5870f767fb/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_2_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/ea/77/c0ea77c0-b7d1-bcb9-9913-fde35db71319/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_3_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/13/28/171328f2-b69d-c16f-28a8-302e71227a4e/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_4_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/6f/e5/266fe51d-a0c6-0a7c-0298-0425fd18285d/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_5_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/92/22/1992224b-6fcd-bec9-19b3-4075550d12f5/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iphone_6_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/07/b2/2507b24b-93e4-5ce4-fc42-1c2e8dba55a9/01-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_1_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/f6/b2/c4f6b2ec-b225-fbe6-544d-a480ebee1fe0/02-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_2_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/5f/2e/565f2e2a-e208-f734-0e90-a35597e9b0f8/03-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_3_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/44/62/6a44624e-20be-e8bb-9aef-55e1e3315219/04-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_4_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/7e/7d/217e7d04-7619-f34a-f034-be41d4de21d5/05-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_5_261006.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/b3/a1/99b3a1a2-44bc-273e-2f41-01373e67dc71/06-RUMO__U30b9_U30c8_U30a2_U753b_U50cf__U65e5_iPad_6_261006.png/626x1112bb.jpg"
+  ],
+  "description": "「僕のヒーローアカデミア ULTRA RUMBLE モバイル」が登場！\n\n『僕のヒーローアカデミア』のキャラクターとなって、3人1組、合計8チームで行われるバトルロイヤルを勝ち抜け！\n”個性”を駆使して、オンラインの仲間達と協力しながら最後の1チームを目指そう！\n\n■「僕のヒーローアカデミア ULTRA RUMBLE モバイル」とは？\n『僕のヒーローアカデミア』のキャラクターで24人のバトルロイヤルを勝ち抜く、オンラインマルチ対戦アクションゲーム！\n\n広大なステージの中、キャラクターごとに異なる“個性”を駆使して、オンラインの仲間達と協力しながら、最後の1チームを目指せ！\n\nシーズンごとにキャラクターやコスチュームを中心とした新要素を随時アップデート予定！\n目まぐるしく変化する戦況のさなかへ飛び込もう！\n\n【動作環境、その他お問い合わせ】\n「Appサポート」をご確認ください\n\n※このアプリは、必ず「Appサポート」に記載の動作環境でご利用ください。動作環境でご利用の場合も、お客様のご利用状況やご利用機種特有の要因により、本サービスが正常に動作しないことがあります。\n\n※本アプリケーションは、権利者の正式な許諾を得て配信しています。\n\n■【ウルトラヒーローパス】について\n【ウルトラヒーローパス】は「月額1,200円」で追加機能を開放して楽しむことができる月額商品です。\n\n■お支払い・期間・更新について\n・本サービスの利用料金のお支払はApple IDに紐づき、購入後直ちに発生します。\n・有効期間終了時の24時間前までに本サービスを解約しない限り、有効期間は自動的に更新されます。\n・自動更新は有効期間が終了する前の24時間以内に行われ、更新の度に利用料金が発生します。\n\n■解約について\n・本サービスの解約は、本サービスの有効期間終了時の24時間前までに行う必要があります。\n・解約は以下手順にて行う事が可能です。\n　1.iPhoneの「設定」⇒「Apple ID、iCloud、メディアと購入」⇒「サブスクリプション」をタップ\n　2.購読コンテンツの管理画面から解約したいプランを選択\n　3.「サブスクリプションをキャンセル」で解約を実行\n・アプリを削除しても本サービスは解約されませんので、ご注意ください。\n・解約後も有効期間中は本サービスをお楽しみいただけます。\n\n■その他注意事項\n・本サービスを利用頂くための処理に問題が発生する可能性がございますので、\n　本サービスの購入処理（通信）を行っている際はアプリを中断しないでください。\n\n■利用規約\nhttps://legal.bandainamcoent.co.jp/terms/nejp\n\n■プライバシーポリシー\nhttps://legal.bandainamcoent.co.jp/privacy/jp",
+  "release_notes": "軽微な不具合の修正を行いました。",
+  "file_size_bytes": 1803996160,
+  "min_os": "18.0",
+  "version": "2.0.4",
+  "release_date": "2026-11-30",
+  "rating": 4.625,
+  "rating_count": 272,
+  "price": "無料",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/jp/app/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-ultra-rumble-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB/id6761741781?uo=4",
+  "fetched_at": "2026-12-03T22:33:23+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "僕のヒーローアカデミア_ULTRA_RUMBLE_モバイル_f0c621"
+}

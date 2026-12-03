@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T12:15:45+08:00",
+ "generated_at": "2026-12-03T22:32:42+08:00",
  "source": "today",
- "total": 147,
- "pending": 55,
- "done": 92,
+ "total": 149,
+ "pending": 59,
+ "done": 90,
  "with_icon": 31,
  "entries": [
   {
@@ -17,7 +17,7 @@
    ],
    "ranks": {
     "wx/畅玩榜": 13,
-    "douyin/热门榜": 17
+    "douyin/热门榜": 13
    },
    "platform_app_ids": {
     "wx": "wx461a77cb954413ea",
@@ -27,7 +27,7 @@
    "category_l1": "休闲",
    "category_l2": "消除",
    "first_seen": "2026-10-10",
-   "appearances": 52,
+   "appearances": 54,
    "best_rank": 5,
    "seen_days": 1,
    "profile_value": "",
@@ -50,8 +50,8 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 20,
-    "wx/畅玩榜": 8
+    "wx/人气榜": 17,
+    "wx/畅玩榜": 9
    },
    "platform_app_ids": {
     "wx": "wxa205e09e51b7543c"
@@ -60,7 +60,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-11-24",
-   "appearances": 5,
+   "appearances": 7,
    "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
@@ -74,57 +74,24 @@
    }
   },
   {
-   "name": "消了个球",
-   "slug": "消了个球_ee9ec2",
+   "name": "魔怪幻想",
+   "slug": "魔怪幻想_b1ab04",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
+    "douyin/新游榜"
    ],
    "ranks": {
-    "wx/人气榜": 13,
-    "wx/畅玩榜": 17
+    "douyin/新游榜": 1
    },
    "platform_app_ids": {
-    "wx": "wx86c10c5629b04fc3"
+    "douyin": "tt6e0818b5f06e60a602"
    },
-   "publisher": "广州卓白科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-11-18",
-   "appearances": 3,
-   "best_rank": 13,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "三國志 戦棋版",
-   "slug": "三國志_戦棋版_ae33d8",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 1
-   },
-   "platform_app_ids": {
-    "ios": "6757841977"
-   },
-   "publisher": "Qookka Entertainment Limited",
-   "category_l1": "ゲーム",
+   "publisher": "江西百羽信息技术有限公司",
+   "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
+   "first_seen": "2026-11-28",
+   "appearances": 5,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -138,8 +105,70 @@
    }
   },
   {
-   "name": "涡轮螺旋桨飞行模拟",
-   "slug": "涡轮螺旋桨飞行模拟_781cd2",
+   "name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+   "slug": "僕のヒーローアカデミア_ULTRA_RUMBLE_モバイル_f0c621",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 1
+   },
+   "platform_app_ids": {
+    "ios": "6761741781"
+   },
+   "publisher": "Bandai Namco Entertainment Inc.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "プチプラネット",
+   "slug": "プチプラネット_101efc",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 6
+   },
+   "platform_app_ids": {
+    "ios": "6776621908"
+   },
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "元素穿梭",
+   "slug": "元素穿梭_e9d304",
    "status": "pending",
    "icon_url": "",
    "boards": [
@@ -149,13 +178,13 @@
     "douyin/新游榜": 2
    },
    "platform_app_ids": {
-    "douyin": "tt8e3ff882105aea1f07"
+    "douyin": "tt6c511aecf228200e02"
    },
-   "publisher": "北京安思科技发展有限公司",
+   "publisher": "广州乐辰科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-25",
-   "appearances": 6,
+   "first_seen": "2026-11-28",
+   "appearances": 5,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -169,8 +198,39 @@
    }
   },
   {
-   "name": "休闲大闯关",
-   "slug": "休闲大闯关_fa9f19",
+   "name": "マイキャリ|野球シミュレーションゲーム",
+   "slug": "マイキャリ_野球シミュレーションゲーム_7b3f23",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 2
+   },
+   "platform_app_ids": {
+    "ios": "6809578554"
+   },
+   "publisher": "Yudai Yodogawa",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-30",
+   "appearances": 3,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "俺不是孬种",
+   "slug": "俺不是孬种_caedf0",
    "status": "pending",
    "icon_url": "",
    "boards": [
@@ -180,13 +240,75 @@
     "douyin/热门榜": 3
    },
    "platform_app_ids": {
-    "douyin": "tt4ab33c0ed4d681b202"
+    "douyin": "ttda9cac2144e69d4407"
    },
-   "publisher": "重庆斐爵科技有限公司",
+   "publisher": "重庆宸启互娱科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-03",
    "appearances": 1,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "全民飞车王",
+   "slug": "全民飞车王_d234b4",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 12
+   },
+   "platform_app_ids": {
+    "douyin": "tt0ab67c0b94cc971d07"
+   },
+   "publisher": "个人开发者",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-12",
+   "appearances": 5,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "太初仙劫",
+   "slug": "太初仙劫_7729ea",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 3
+   },
+   "platform_app_ids": {
+    "douyin": "tt466930d4d817370507"
+   },
+   "publisher": "广州伍虎互娱信息技术有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-26",
+   "appearances": 7,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -208,7 +330,7 @@
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 3
+    "douyin/新游榜": 9
    },
    "platform_app_ids": {
     "douyin": "tt53fc2541cd857c7602"
@@ -217,35 +339,6 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-28",
-   "appearances": 3,
-   "best_rank": 3,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "少女前线:蓝蝶契约",
-   "slug": "少女前线_蓝蝶契约_3308db",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 3
-   },
-   "platform_app_ids": {},
-   "publisher": "黑卡蒂工作室",
-   "category_l1": "二次元",
-   "category_l2": "TPS、射击",
-   "first_seen": "2026-07-10",
    "appearances": 5,
    "best_rank": 3,
    "seen_days": 1,
@@ -260,22 +353,24 @@
    }
   },
   {
-   "name": "财富农场",
-   "slug": "财富农场_ab6e9a",
+   "name": "お部屋片付け!",
+   "slug": "お部屋片付け_6f48d6",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "taptap/预约榜"
+    "ios/日区免费榜"
    ],
    "ranks": {
-    "taptap/预约榜": 8
+    "ios/日区免费榜": 3
    },
-   "platform_app_ids": {},
-   "publisher": "良田万顷工作室",
-   "category_l1": "经营",
-   "category_l2": "放置",
-   "first_seen": "2026-11-24",
-   "appearances": 7,
+   "platform_app_ids": {
+    "ios": "6831317859"
+   },
+   "publisher": "Circle Games",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -289,25 +384,25 @@
    }
   },
   {
-   "name": "砸墙模拟器小游戏",
-   "slug": "砸墙模拟器小游戏_cba0d3",
+   "name": "クイズアクションRPG ウィズジェネレーション",
+   "slug": "クイズアクションRPG_ウィズジェネレーション_3a21f1",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "wx/人气榜"
+    "ios/日区免费榜"
    ],
    "ranks": {
-    "wx/人气榜": 6
+    "ios/日区免费榜": 8
    },
    "platform_app_ids": {
-    "wx": "wx34683264b8dac728"
+    "ios": "6761871323"
    },
-   "publisher": "厦门市途华投资有限公司",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-11-22",
-   "appearances": 9,
-   "best_rank": 4,
+   "publisher": "COLOPL, Inc.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -328,7 +423,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 20
+    "wx/畅玩榜": 16
    },
    "platform_app_ids": {
     "wx": "wx954f18dfba43ffed"
@@ -337,7 +432,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-10-29",
-   "appearances": 29,
+   "appearances": 31,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -351,39 +446,8 @@
    }
   },
   {
-   "name": "十万八千里",
-   "slug": "十万八千里_81323d",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 13
-   },
-   "platform_app_ids": {
-    "douyin": "tta061d6dc3f52ded802"
-   },
-   "publisher": "上海阳笙信息技术服务有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-29",
-   "appearances": 2,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "元素穿梭",
-   "slug": "元素穿梭_e9d304",
+   "name": "突击战场逆袭",
+   "slug": "突击战场逆袭_7c9ea7",
    "status": "pending",
    "icon_url": "",
    "boards": [
@@ -393,44 +457,13 @@
     "douyin/新游榜": 4
    },
    "platform_app_ids": {
-    "douyin": "tt6c511aecf228200e02"
+    "douyin": "tt08e37e5e9686bf7c02"
    },
-   "publisher": "广州乐辰科技有限公司",
+   "publisher": "厦门猫咪游网络科技有限公司",
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-28",
-   "appearances": 3,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "魔龙争霸",
-   "slug": "魔龙争霸_329d92",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 17
-   },
-   "platform_app_ids": {
-    "douyin": "tt611817a5ff612cd702"
-   },
-   "publisher": "广州百悦网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-18",
-   "appearances": 13,
+   "appearances": 5,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -459,7 +492,38 @@
    "category_l1": "角色扮演",
    "category_l2": "动作、二次元",
    "first_seen": "2026-07-06",
-   "appearances": 38,
+   "appearances": 40,
+   "best_rank": 4,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "变形金刚:新纪元",
+   "slug": "变形金刚_新纪元_c1184b",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 9
+   },
+   "platform_app_ids": {
+    "ios": "6769632040"
+   },
+   "publisher": "HOOLAI GAME LIMITED",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-08-14",
+   "appearances": 37,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -481,7 +545,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 6
+    "ios/日区免费榜": 10
    },
    "platform_app_ids": {
     "ios": "6747492600"
@@ -490,7 +554,7 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-08-22",
-   "appearances": 37,
+   "appearances": 39,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -504,8 +568,39 @@
    }
   },
   {
-   "name": "挑战赛合辑",
-   "slug": "挑战赛合辑_1a2ae9",
+   "name": "工匠小能手",
+   "slug": "工匠小能手_ab69f1",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "wx/畅销榜"
+   ],
+   "ranks": {
+    "wx/畅销榜": 16
+   },
+   "platform_app_ids": {
+    "wx": "wxefc691ce43c6df7b"
+   },
+   "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-08-22",
+   "appearances": 27,
+   "best_rank": 5,
+   "seen_days": 1,
+   "profile_value": "mid",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "二合",
+    "tags": [],
+    "notes": "",
+    "developer": "动能无限"
+   }
+  },
+  {
+   "name": "停不下来",
+   "slug": "停不下来_bb8e39",
    "status": "pending",
    "icon_url": "",
    "boards": [
@@ -515,13 +610,13 @@
     "douyin/热门榜": 5
    },
    "platform_app_ids": {
-    "douyin": "tt9c04eab90263c01a07"
+    "douyin": "tt4323359edd43ba8b07"
    },
-   "publisher": "成都畅游宇宙科技有限公司",
+   "publisher": "重庆苍玄科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-05",
-   "appearances": 3,
+   "first_seen": "2026-08-10",
+   "appearances": 2,
    "best_rank": 5,
    "seen_days": 1,
    "profile_value": "",
@@ -535,86 +630,24 @@
    }
   },
   {
-   "name": "速通脑洞王",
-   "slug": "速通脑洞王_e11f94",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 18
-   },
-   "platform_app_ids": {
-    "douyin": "tt90b3e60e0ec809c102"
-   },
-   "publisher": "深圳市烽镞互娱科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-24",
-   "appearances": 4,
-   "best_rank": 5,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "怪奇传说",
-   "slug": "怪奇传说_585b95",
+   "name": "激战王者",
+   "slug": "激战王者_9b8830",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 11
+    "douyin/新游榜": 5
    },
    "platform_app_ids": {
-    "douyin": "ttf08c86316ee8959c02"
+    "douyin": "tt7bb00d0de5ca814502"
    },
-   "publisher": "海南千初网络科技有限公司",
+   "publisher": "广州市魔光网络科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-27",
-   "appearances": 4,
-   "best_rank": 5,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "Tank Busters: Cannon Battle",
-   "slug": "Tank_Busters_Cannon_Battle_cab4c2",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/美区免费榜"
-   ],
-   "ranks": {
-    "ios/美区免费榜": 12
-   },
-   "platform_app_ids": {
-    "ios": "6818465459"
-   },
-   "publisher": "SayGames LTD",
-   "category_l1": "Games",
-   "category_l2": "",
-   "first_seen": "2026-10-21",
-   "appearances": 7,
+   "first_seen": "2026-12-03",
+   "appearances": 1,
    "best_rank": 5,
    "seen_days": 1,
    "profile_value": "",
@@ -636,7 +669,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 18
+    "wx/畅玩榜": 19
    },
    "platform_app_ids": {
     "wx": "wxf286f92ac16ca6aa"
@@ -645,100 +678,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-11-12",
-   "appearances": 19,
-   "best_rank": 6,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "突击战场逆袭",
-   "slug": "突击战场逆袭_7c9ea7",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 7
-   },
-   "platform_app_ids": {
-    "douyin": "tt08e37e5e9686bf7c02"
-   },
-   "publisher": "厦门猫咪游网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-28",
-   "appearances": 3,
-   "best_rank": 6,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "危险逃离",
-   "slug": "危险逃离_d24b7f",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 10
-   },
-   "platform_app_ids": {
-    "douyin": "tt59022fbfc767492507"
-   },
-   "publisher": "厦门猫咪游网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-21",
-   "appearances": 10,
-   "best_rank": 6,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "三国志幻想大陆",
-   "slug": "三国志幻想大陆_e98c0c",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 20
-   },
-   "platform_app_ids": {
-    "douyin": "ttb6b8c00528c6521602"
-   },
-   "publisher": "广州龙畅网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-20",
-   "appearances": 11,
+   "appearances": 20,
    "best_rank": 6,
    "seen_days": 1,
    "profile_value": "",
@@ -760,7 +700,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 19
+    "wx/畅玩榜": 15
    },
    "platform_app_ids": {
     "wx": "wx08ca4a979a9dba6c"
@@ -769,7 +709,7 @@
    "category_l1": "休闲",
    "category_l2": "消除",
    "first_seen": "2026-11-05",
-   "appearances": 26,
+   "appearances": 28,
    "best_rank": 7,
    "seen_days": 1,
    "profile_value": "",
@@ -783,24 +723,24 @@
    }
   },
   {
-   "name": "小镇加油站",
-   "slug": "小镇加油站_2b81ba",
+   "name": "荒野牛仔",
+   "slug": "荒野牛仔_219a87",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 15
+    "douyin/新游榜": 7
    },
    "platform_app_ids": {
-    "douyin": "tt263c5081b8596f6a02"
+    "douyin": "ttda33ac8e44575f7007"
    },
-   "publisher": "深圳市灵星网络科技有限公司",
+   "publisher": "厦门真嘟假嘟网络科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-27",
-   "appearances": 4,
+   "first_seen": "2026-12-02",
+   "appearances": 2,
    "best_rank": 7,
    "seen_days": 1,
    "profile_value": "",
@@ -814,24 +754,51 @@
    }
   },
   {
-   "name": "吸管吸干海水",
-   "slug": "吸管吸干海水_9d3d65",
+   "name": "千次初见",
+   "slug": "千次初见_71304c",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "wx/人气榜"
+    "taptap/预约榜"
    ],
    "ranks": {
-    "wx/人气榜": 8
+    "taptap/预约榜": 7
    },
-   "platform_app_ids": {
-    "wx": "wx4c95f48793af4db2"
+   "platform_app_ids": {},
+   "publisher": "苏州沁游网络科技有限公司",
+   "category_l1": "角色扮演",
+   "category_l2": "古风、剧情、换装、恋爱、穿越",
+   "first_seen": "2026-10-30",
+   "appearances": 9,
+   "best_rank": 7,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "愤怒的小鸟:经典归来",
+   "slug": "愤怒的小鸟_经典归来_cc6164",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 8
    },
-   "publisher": "",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-11-28",
-   "appearances": 3,
+   "platform_app_ids": {},
+   "publisher": "萌货研究所",
+   "category_l1": "物理",
+   "category_l2": "益智、冒险、休闲、弹射",
+   "first_seen": "2026-07-31",
+   "appearances": 11,
    "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
@@ -845,24 +812,22 @@
    }
   },
   {
-   "name": "武侠大明星",
-   "slug": "武侠大明星_fd6148",
+   "name": "剑隐侠踪录",
+   "slug": "剑隐侠踪录_fa69b3",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "wx/畅销榜"
+    "taptap/预约榜"
    ],
    "ranks": {
-    "wx/畅销榜": 20
+    "taptap/预约榜": 9
    },
-   "platform_app_ids": {
-    "wx": "wx9c4c2f5f1909e182"
-   },
-   "publisher": "海南盛昌网络科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "塔防",
-   "first_seen": "2026-06-30",
-   "appearances": 82,
+   "platform_app_ids": {},
+   "publisher": "快哉风",
+   "category_l1": "武侠",
+   "category_l2": "剧情、策略、回合制、国风、文字、水墨、角色扮演",
+   "first_seen": "2026-07-06",
+   "appearances": 41,
    "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
@@ -876,25 +841,25 @@
    }
   },
   {
-   "name": "开心咕卡",
-   "slug": "开心咕卡_d4942c",
+   "name": "碎片拼出魔幻名场面",
+   "slug": "碎片拼出魔幻名场面_ab6942",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/热门榜"
    ],
    "ranks": {
-    "douyin/热门榜": 8
+    "douyin/热门榜": 9
    },
    "platform_app_ids": {
-    "douyin": "tte44992f47b7449db02"
+    "douyin": "ttacddda6032a501e402"
    },
-   "publisher": "珠海树帜信息科技有限公司",
+   "publisher": "成都之牧互动网络科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-03",
    "appearances": 1,
-   "best_rank": 8,
+   "best_rank": 9,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -907,118 +872,120 @@
    }
   },
   {
-   "name": "太初仙劫",
-   "slug": "太初仙劫_7729ea",
+   "name": "突破极限",
+   "slug": "突破极限_7be46b",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 18
+   },
+   "platform_app_ids": {
+    "douyin": "tt17f2614f8997e3e507"
+   },
+   "publisher": "重庆虚屿科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-10-16",
+   "appearances": 4,
+   "best_rank": 9,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "不服来通关",
+   "slug": "不服来通关_40b54e",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/畅销榜"
+   ],
+   "ranks": {
+    "douyin/畅销榜": 19
+   },
+   "platform_app_ids": {
+    "douyin": "ttcaa6bc1b55adba2c02"
+   },
+   "publisher": "长沙游品科技有限公司",
+   "category_l1": "塔防",
+   "category_l2": "",
+   "first_seen": "2026-06-30",
+   "appearances": 71,
+   "best_rank": 9,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "打龙",
+    "tags": [
+     "长沙游品"
+    ],
+    "notes": "长沙游品",
+    "developer": "长沙游品"
+   }
+  },
+  {
+   "name": "跳一跳",
+   "slug": "跳一跳_fbef06",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 18
+   },
+   "platform_app_ids": {
+    "wx": "wx7c8d593b2c3a7703"
+   },
+   "publisher": "深圳市腾讯计算机系统有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-06-29",
+   "appearances": 103,
+   "best_rank": 10,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "你消没我快",
+   "slug": "你消没我快_1a0d6b",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 8
+    "douyin/新游榜": 10
    },
    "platform_app_ids": {
-    "douyin": "tt466930d4d817370507"
+    "douyin": "tt5c9a2a27c2e1529207"
    },
-   "publisher": "广州伍虎互娱信息技术有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-26",
-   "appearances": 5,
-   "best_rank": 8,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "マイキャリ|野球シミュレーションゲーム",
-   "slug": "マイキャリ_野球シミュレーションゲーム_7b3f23",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 8
-   },
-   "platform_app_ids": {
-    "ios": "6809578554"
-   },
-   "publisher": "Yudai Yodogawa",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
-   "best_rank": 8,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "魔怪幻想",
-   "slug": "魔怪幻想_b1ab04",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 9
-   },
-   "platform_app_ids": {
-    "douyin": "tt6e0818b5f06e60a602"
-   },
-   "publisher": "江西百羽信息技术有限公司",
+   "publisher": "福州中恒乐游网络科技有限公司",
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-28",
-   "appearances": 3,
-   "best_rank": 9,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "割草解压模拟",
-   "slug": "割草解压模拟_4755df",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 14
-   },
-   "platform_app_ids": {
-    "douyin": "tt704606fbee3d577b07"
-   },
-   "publisher": "厦门弦游科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-26",
-   "appearances": 5,
-   "best_rank": 9,
+   "appearances": 4,
+   "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -1039,7 +1006,7 @@
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 12
+    "douyin/新游榜": 18
    },
    "platform_app_ids": {
     "douyin": "tt061b70a69860a84407"
@@ -1048,7 +1015,7 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-28",
-   "appearances": 3,
+   "appearances": 5,
    "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
@@ -1070,7 +1037,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 18
+    "ios/美区免费榜": 14
    },
    "platform_app_ids": {
     "ios": "6812166638"
@@ -1079,38 +1046,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-11-17",
-   "appearances": 12,
-   "best_rank": 10,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "Cube Smash - Puzzle Game",
-   "slug": "Cube_Smash_Puzzle_Game_ca4b2d",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/美区免费榜"
-   ],
-   "ranks": {
-    "ios/美区免费榜": 20
-   },
-   "platform_app_ids": {
-    "ios": "6786206777"
-   },
-   "publisher": "Combo Games",
-   "category_l1": "Games",
-   "category_l2": "",
-   "first_seen": "2026-11-17",
-   "appearances": 4,
+   "appearances": 14,
    "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
@@ -1132,7 +1068,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 13
+    "ios/国区免费榜": 12
    },
    "platform_app_ids": {
     "ios": "995122577"
@@ -1141,7 +1077,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-11-19",
-   "appearances": 12,
+   "appearances": 14,
    "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
@@ -1155,39 +1091,8 @@
    }
   },
   {
-   "name": "にゃんこ大戦争",
-   "slug": "にゃんこ大戦争_0371e3",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 20
-   },
-   "platform_app_ids": {
-    "ios": "547145938"
-   },
-   "publisher": "ponos corporation",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-09-05",
-   "appearances": 23,
-   "best_rank": 10,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "通关八百关",
-   "slug": "通关八百关_f2f483",
+   "name": "拼图我最行",
+   "slug": "拼图我最行_c81aea",
    "status": "pending",
    "icon_url": "",
    "boards": [
@@ -1197,12 +1102,74 @@
     "wx/人气榜": 11
    },
    "platform_app_ids": {
-    "wx": "wx5869d2e5a6529b11"
+    "wx": "wxc44541015ab45765"
    },
-   "publisher": "",
+   "publisher": "武汉觅趣科技有限公司",
    "category_l1": "休闲",
    "category_l2": "益智",
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 11,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "吃碰大消除",
+   "slug": "吃碰大消除_c518c2",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 16
+   },
+   "platform_app_ids": {
+    "douyin": "ttade3db5e32e9fbae02"
+   },
+   "publisher": "厦门登游科技有限公司",
+   "category_l1": "消除",
+   "category_l2": "",
+   "first_seen": "2026-11-24",
+   "appearances": 6,
+   "best_rank": 11,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "口袋苍穹",
+   "slug": "口袋苍穹_05deeb",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 11
+   },
+   "platform_app_ids": {
+    "douyin": "tt28575eeab62928be02"
+   },
+   "publisher": "广州灵犀电子信息有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-03",
    "appearances": 1,
    "best_rank": 11,
    "seen_days": 1,
@@ -1217,24 +1184,24 @@
    }
   },
   {
-   "name": "烈焰觉醒",
-   "slug": "烈焰觉醒_b7b6ba",
+   "name": "マージバブル (Merge Bubbles):ワードゲーム",
+   "slug": "マージバブル_Merge_Bubbles_ワードゲーム_91e10d",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "douyin/畅销榜"
+    "ios/日区免费榜"
    ],
    "ranks": {
-    "douyin/畅销榜": 13
+    "ios/日区免费榜": 11
    },
    "platform_app_ids": {
-    "douyin": "tt0d317b8c92384c8302"
+    "ios": "6766297786"
    },
-   "publisher": "杭州悦妙网络科技有限公司",
-   "category_l1": "1",
+   "publisher": "Cheer Games",
+   "category_l1": "ゲーム",
    "category_l2": "",
-   "first_seen": "2026-06-30",
-   "appearances": 72,
+   "first_seen": "2026-11-30",
+   "appearances": 3,
    "best_rank": 11,
    "seen_days": 1,
    "profile_value": "",
@@ -1248,55 +1215,24 @@
    }
   },
   {
-   "name": "Tool Toss: Spinning Target",
-   "slug": "Tool_Toss_Spinning_Target_26cc3b",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 11
-   },
-   "platform_app_ids": {
-    "ios": "6822054618"
-   },
-   "publisher": "Zaira Jane Ceballos",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-11-26",
-   "appearances": 5,
-   "best_rank": 11,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "砸墙模拟器手游",
-   "slug": "砸墙模拟器手游_5ac502",
+   "name": "老司机花式停车",
+   "slug": "老司机花式停车_9b6779",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "wx/人气榜"
    ],
    "ranks": {
-    "wx/人气榜": 16
+    "wx/人气榜": 12
    },
    "platform_app_ids": {
-    "wx": "wxd5e2f3fd9758ec82"
+    "wx": "wx5e36bac805f6aa48"
    },
-   "publisher": "个人开发者",
+   "publisher": "长沙指色网络科技有限公司",
    "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-11-24",
-   "appearances": 5,
+   "category_l2": "消除",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
    "best_rank": 12,
    "seen_days": 1,
    "profile_value": "",
@@ -1310,24 +1246,24 @@
    }
   },
   {
-   "name": "Sled Surfers - ファーズ - 坂冒険",
-   "slug": "Sled_Surfers_ファーズ_坂冒険_f79276",
+   "name": "模拟经营大亨2",
+   "slug": "模拟经营大亨2_fd1025",
    "status": "pending",
    "icon_url": "",
    "boards": [
-    "ios/日区免费榜"
+    "douyin/新游榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 14
+    "douyin/新游榜": 12
    },
    "platform_app_ids": {
-    "ios": "6744975195"
+    "douyin": "ttfd378b8a63528a2a07"
    },
-   "publisher": "Crazy Labs",
-   "category_l1": "ゲーム",
+   "publisher": "厦门猫咪游网络科技有限公司",
+   "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 28,
+   "first_seen": "2026-12-03",
+   "appearances": 1,
    "best_rank": 12,
    "seen_days": 1,
    "profile_value": "",
@@ -1349,7 +1285,7 @@
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 19
+    "douyin/新游榜": 13
    },
    "platform_app_ids": {
     "douyin": "tt78230e9ee65a956607"
@@ -1358,8 +1294,8 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-25",
-   "appearances": 4,
-   "best_rank": 13,
+   "appearances": 6,
+   "best_rank": 12,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -1372,24 +1308,55 @@
    }
   },
   {
-   "name": "Paper.io 2",
-   "slug": "Paper_io_2_84980a",
+   "name": "Hole It 3D",
+   "slug": "Hole_It_3D_bca829",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 16
+    "ios/美区免费榜": 12
    },
    "platform_app_ids": {
-    "ios": "1423046460"
+    "ios": "6740699102"
    },
-   "publisher": "Voodoo",
+   "publisher": "SUPERSONIC STUDIOS LTD",
    "category_l1": "Games",
    "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 36,
+   "first_seen": "2026-12-03",
+   "appearances": 1,
+   "best_rank": 12,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "消了个球",
+   "slug": "消了个球_ee9ec2",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/畅玩榜": 18
+   },
+   "platform_app_ids": {
+    "wx": "wx86c10c5629b04fc3"
+   },
+   "publisher": "广州卓白科技有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-11-18",
+   "appearances": 3,
    "best_rank": 13,
    "seen_days": 1,
    "profile_value": "",
@@ -1403,87 +1370,25 @@
    }
   },
   {
-   "name": "不要跌落",
-   "slug": "不要跌落_d39a63",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 15
-   },
-   "platform_app_ids": {
-    "douyin": "tt109466298ef3270507"
-   },
-   "publisher": "广州指游君科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
-   "best_rank": 15,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "极速赛车向前冲",
-   "slug": "极速赛车向前冲_b413bc",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 20
-   },
-   "platform_app_ids": {
-    "douyin": "tt122964948d19da2402"
-   },
-   "publisher": "深圳市引力乐园科技有限公司",
-   "category_l1": "竞速",
-   "category_l2": "",
-   "first_seen": "2026-06-30",
-   "appearances": 70,
-   "best_rank": 15,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "杰杰和麦琪空岛探险",
-   "slug": "杰杰和麦琪空岛探险_07a8f3",
+   "name": "创业高高手",
+   "slug": "创业高高手_3957ab",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 16
+    "douyin/新游榜": 15
    },
    "platform_app_ids": {
-    "douyin": "tt3726419ba95d47d007"
+    "douyin": "tt760200bfe8653e8707"
    },
-   "publisher": "厦门像素光年信息科技有限公司",
+   "publisher": "重庆很开心科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
-   "best_rank": 16,
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 13,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -1496,149 +1401,87 @@
    }
   },
   {
-   "name": "マージバブル (Merge Bubbles):ワードゲーム",
-   "slug": "マージバブル_Merge_Bubbles_ワードゲーム_91e10d",
+   "name": "英雄突围",
+   "slug": "英雄突围_248aaf",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 14
+   },
+   "platform_app_ids": {
+    "douyin": "tt309c4621aee2b00602"
+   },
+   "publisher": "上海睿珠思网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 14,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "英雄联盟手游",
+   "slug": "英雄联盟手游_84e36b",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 16
+   },
+   "platform_app_ids": {
+    "ios": "1455054000"
+   },
+   "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
+   "appearances": 40,
+   "best_rank": 14,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "ボロ剣勇者",
+   "slug": "ボロ剣勇者_3d1d78",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 17
+    "ios/日区免费榜": 18
    },
    "platform_app_ids": {
-    "ios": "6766297786"
+    "ios": "6807299850"
    },
-   "publisher": "Cheer Games",
+   "publisher": "Medusa Media Limited",
    "category_l1": "ゲーム",
    "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
-   "best_rank": 17,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "小人大闯关",
-   "slug": "小人大闯关_4840a4",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 18
-   },
-   "platform_app_ids": {
-    "douyin": "tt0bc67d7b95a3ac6702"
-   },
-   "publisher": "重庆冬野日出文化创意有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 1,
-   "best_rank": 18,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "天天爱消除",
-   "slug": "天天爱消除_522104",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 18
-   },
-   "platform_app_ids": {
-    "ios": "654897098"
-   },
-   "publisher": "Tencent Mobile Games",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-09-02",
-   "appearances": 11,
-   "best_rank": 18,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "穿越火线-枪战王者",
-   "slug": "穿越火线_枪战王者_ad5b27",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 19
-   },
-   "platform_app_ids": {
-    "ios": "1042545880"
-   },
-   "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 27,
-   "best_rank": 18,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "QQ飞车",
-   "slug": "QQ飞车_b53552",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 20
-   },
-   "platform_app_ids": {
-    "ios": "1235504705"
-   },
-   "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 31,
-   "best_rank": 18,
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 14,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -1659,7 +1502,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 18
+    "ios/日区免费榜": 15
    },
    "platform_app_ids": {
     "ios": "6829605223"
@@ -1668,7 +1511,162 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-11-30",
+   "appearances": 3,
+   "best_rank": 15,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "勇者乱斗",
+   "slug": "勇者乱斗_f9e92d",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/畅销榜"
+   ],
+   "ranks": {
+    "douyin/畅销榜": 20
+   },
+   "platform_app_ids": {
+    "douyin": "tt4ffa3947d0f477c207"
+   },
+   "publisher": "杭州电梦网络科技有限公司",
+   "category_l1": "自走棋",
+   "category_l2": "",
+   "first_seen": "2026-06-30",
+   "appearances": 61,
+   "best_rank": 16,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "甜瓜乱斗游乐场",
+   "slug": "甜瓜乱斗游乐场_be83e8",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 16
+   },
+   "platform_app_ids": {
+    "douyin": "ttd18ea7334ff5390207"
+   },
+   "publisher": "厦门哟咯科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-23",
+   "appearances": 5,
+   "best_rank": 16,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "超级王者",
+   "slug": "超级王者_bedb60",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 17
+   },
+   "platform_app_ids": {
+    "douyin": "tt73d90564edbcea9307"
+   },
+   "publisher": "重庆苍玄科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-03",
    "appearances": 1,
+   "best_rank": 17,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "真趣奔跑吧萌鼠软件1.0",
+   "slug": "真趣奔跑吧萌鼠软件1_0_a0689e",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 17
+   },
+   "platform_app_ids": {
+    "douyin": "tt60f81645fe9c47e702"
+   },
+   "publisher": "上海呦鹿网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
+   "best_rank": 17,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "QQ飞车",
+   "slug": "QQ飞车_b53552",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 18
+   },
+   "platform_app_ids": {
+    "ios": "1235504705"
+   },
+   "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
+   "appearances": 33,
    "best_rank": 18,
    "seen_days": 1,
    "profile_value": "",
@@ -1682,25 +1680,149 @@
    }
   },
   {
-   "name": "我不是菜鸟",
-   "slug": "我不是菜鸟_ed19e4",
+   "name": "热血纪元",
+   "slug": "热血纪元_029e86",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 19
+   },
+   "platform_app_ids": {
+    "douyin": "ttf1e3875e6f9f692802"
+   },
+   "publisher": "杭州火之网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
+   "best_rank": 19,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "Word Jam - Screw Puzzle",
+   "slug": "Word_Jam_Screw_Puzzle_10d6e6",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 19
+   },
+   "platform_app_ids": {
+    "ios": "6761419783"
+   },
+   "publisher": "Zego Global Pte Ltd",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 19,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "最后一个勇士",
+   "slug": "最后一个勇士_65a2f4",
    "status": "pending",
    "icon_url": "",
    "boards": [
     "douyin/热门榜"
    ],
    "ranks": {
-    "douyin/热门榜": 19
+    "douyin/热门榜": 20
    },
    "platform_app_ids": {
-    "douyin": "ttc3b1b50c5c84031b07"
+    "douyin": "tt2282543fbd8c048d07"
    },
-   "publisher": "重庆苍玄科技有限公司",
+   "publisher": "邯郸太空船信息科技有限公司",
    "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-03",
    "appearances": 1,
-   "best_rank": 19,
+   "best_rank": 20,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "圣翼传说",
+   "slug": "圣翼传说_4c88f0",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 20
+   },
+   "platform_app_ids": {
+    "douyin": "ttba2acc97244ffd0507"
+   },
+   "publisher": "广州九狐信息科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-28",
+   "appearances": 2,
+   "best_rank": 20,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "Mahjong Clash: Win Real Cash",
+   "slug": "Mahjong_Clash_Win_Real_Cash_afaf38",
+   "status": "pending",
+   "icon_url": "",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 20
+   },
+   "platform_app_ids": {
+    "ios": "6760530627"
+   },
+   "publisher": "Aviagames Inc.",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-08-27",
+   "appearances": 12,
+   "best_rank": 20,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -1725,9 +1847,9 @@
    ],
    "ranks": {
     "wx/人气榜": 7,
-    "wx/畅销榜": 16,
-    "douyin/热门榜": 6,
-    "douyin/畅销榜": 15
+    "wx/畅销榜": 19,
+    "douyin/热门榜": 10,
+    "douyin/畅销榜": 6
    },
    "platform_app_ids": {
     "wx": "wx643f638c904e3ab0",
@@ -1737,7 +1859,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-10-17",
-   "appearances": 17,
+   "appearances": 19,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -1761,7 +1883,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 1,
+    "wx/人气榜": 2,
     "wx/畅玩榜": 1,
     "douyin/热门榜": 1
    },
@@ -1773,7 +1895,7 @@
    "category_l1": "休闲",
    "category_l2": "消除",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -1797,8 +1919,8 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 9,
-    "wx/畅玩榜": 3,
+    "wx/人气榜": 6,
+    "wx/畅玩榜": 6,
     "douyin/热门榜": 2
    },
    "platform_app_ids": {
@@ -1809,7 +1931,7 @@
    "category_l1": "1",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -1833,9 +1955,9 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 18,
+    "wx/人气榜": 19,
     "wx/畅玩榜": 5,
-    "douyin/热门榜": 7
+    "douyin/热门榜": 8
    },
    "platform_app_ids": {
     "wx": "wxbef54be7c625286e",
@@ -1845,7 +1967,7 @@
    "category_l1": "1",
    "category_l2": "塔防",
    "first_seen": "2026-06-29",
-   "appearances": 148,
+   "appearances": 150,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -1864,14 +1986,14 @@
    "status": "done",
    "icon_url": "",
    "boards": [
-    "douyin/新游榜",
+    "douyin/畅销榜",
     "ios/国区免费榜",
     "wx/畅销榜"
    ],
    "ranks": {
     "wx/畅销榜": 8,
-    "douyin/新游榜": 1,
-    "ios/国区免费榜": 9
+    "douyin/畅销榜": 18,
+    "ios/国区免费榜": 15
    },
    "platform_app_ids": {
     "wx": "wxaeb2dc12ad2bc1b0",
@@ -1882,7 +2004,7 @@
    "category_l1": "休闲",
    "category_l2": "模拟经营",
    "first_seen": "2026-11-17",
-   "appearances": 14,
+   "appearances": 16,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -1906,9 +2028,9 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 13,
+    "wx/畅销榜": 12,
     "douyin/热门榜": 4,
-    "douyin/畅销榜": 1
+    "douyin/畅销榜": 3
    },
    "platform_app_ids": {
     "wx": "wx2ea52a972ea18e5e",
@@ -1918,7 +2040,7 @@
    "category_l1": "1",
    "category_l2": "模拟经营",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -1943,8 +2065,8 @@
    ],
    "ranks": {
     "wx/人气榜": 3,
-    "wx/畅销榜": 17,
-    "ios/国区免费榜": 14
+    "wx/畅销榜": 18,
+    "ios/国区免费榜": 10
    },
    "platform_app_ids": {
     "wx": "wxd0e404d795ea6f80",
@@ -1954,7 +2076,7 @@
    "category_l1": "棋牌",
    "category_l2": "牌类",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "abandoned",
@@ -1965,6 +2087,42 @@
     "tags": [],
     "notes": "",
     "developer": "深圳市腾讯计算机系统有限公司"
+   }
+  },
+  {
+   "name": "梦幻消除战",
+   "slug": "梦幻消除战_79869b",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a5f26ba59138ee942befe8a3140e65c8",
+   "boards": [
+    "douyin/热门榜",
+    "douyin/畅销榜",
+    "wx/畅销榜"
+   ],
+   "ranks": {
+    "wx/畅销榜": 6,
+    "douyin/热门榜": 15,
+    "douyin/畅销榜": 9
+   },
+   "platform_app_ids": {
+    "wx": "wxc721a6dc3366ec1f",
+    "douyin": "tt8e13f8ae111a218b07"
+   },
+   "publisher": "广州喜势网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "模拟经营",
+   "first_seen": "2026-06-29",
+   "appearances": 151,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
    }
   },
   {
@@ -1980,7 +2138,7 @@
    "ranks": {
     "wx/畅销榜": 9,
     "douyin/热门榜": 11,
-    "douyin/畅销榜": 16
+    "douyin/畅销榜": 14
    },
    "platform_app_ids": {
     "wx": "wx087d98a0884bbe3b",
@@ -1990,7 +2148,7 @@
    "category_l1": "1",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2004,30 +2162,30 @@
    }
   },
   {
-   "name": "梦幻消除战",
-   "slug": "梦幻消除战_79869b",
+   "name": "向往的生活",
+   "slug": "向往的生活_75ce2b",
    "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a5f26ba59138ee942befe8a3140e65c8",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6a81f2015080659e31f805f5b555ae2e",
    "boards": [
     "douyin/热门榜",
     "douyin/畅销榜",
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 11,
-    "douyin/热门榜": 16,
-    "douyin/畅销榜": 12
+    "wx/畅销榜": 10,
+    "douyin/热门榜": 19,
+    "douyin/畅销榜": 8
    },
    "platform_app_ids": {
-    "wx": "wxc721a6dc3366ec1f",
-    "douyin": "tt8e13f8ae111a218b07"
+    "wx": "wx961a01b2c8096028",
+    "douyin": "ttd54ea3f34a46f34a02"
    },
-   "publisher": "广州喜势网络科技有限公司",
+   "publisher": "深圳市必凡娱乐科技有限公司",
    "category_l1": "1",
    "category_l2": "模拟经营",
    "first_seen": "2026-06-29",
-   "appearances": 149,
-   "best_rank": 2,
+   "appearances": 151,
+   "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2040,30 +2198,27 @@
    }
   },
   {
-   "name": "躺平发育",
-   "slug": "躺平发育_2cfdf7",
+   "name": "捞火锅啊",
+   "slug": "捞火锅啊_942ae2",
    "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5fcd26c17fae8f98cc7324486dac864e",
+   "icon_url": "",
    "boards": [
-    "douyin/热门榜",
     "wx/人气榜",
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 14,
-    "wx/畅玩榜": 16,
-    "douyin/热门榜": 10
+    "wx/人气榜": 1,
+    "wx/畅玩榜": 3
    },
    "platform_app_ids": {
-    "wx": "wx8f54d0cf1faf013f",
-    "douyin": "tt3a9d4c20a5a4387002"
+    "wx": "wx427f355f753d30c9"
    },
-   "publisher": "北京蜜獾工坊娱乐文化有限公司",
-   "category_l1": "1",
-   "category_l2": "塔防",
-   "first_seen": "2026-06-29",
-   "appearances": 148,
-   "best_rank": 3,
+   "publisher": "武汉千勋科技有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-11-25",
+   "appearances": 8,
+   "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2085,8 +2240,8 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/人气榜": 12,
-    "wx/畅销榜": 3
+    "wx/人气榜": 9,
+    "wx/畅销榜": 4
    },
    "platform_app_ids": {
     "wx": "wx6d939b5e0a7dd630"
@@ -2095,7 +2250,7 @@
    "category_l1": "休闲",
    "category_l2": "模拟经营",
    "first_seen": "2026-07-30",
-   "appearances": 118,
+   "appearances": 120,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "low",
@@ -2132,7 +2287,7 @@
    "category_l1": "其他",
    "category_l2": "其他",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2156,7 +2311,7 @@
    ],
    "ranks": {
     "wx/畅销榜": 2,
-    "douyin/畅销榜": 6
+    "douyin/畅销榜": 10
    },
    "platform_app_ids": {
     "wx": "wx31a9c726536cdacc",
@@ -2166,7 +2321,7 @@
    "category_l1": "1",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2189,8 +2344,8 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 6,
-    "douyin/畅销榜": 18
+    "wx/畅销榜": 11,
+    "douyin/畅销榜": 17
    },
    "platform_app_ids": {
     "wx": "wx47e577dc5b3fde6f",
@@ -2200,75 +2355,7 @@
    "category_l1": "休闲",
    "category_l2": "模拟经营",
    "first_seen": "2026-06-29",
-   "appearances": 139,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "跃动小子",
-   "slug": "跃动小子_3ce254",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4313ef6514b9c7eb2f6cb22be1628307",
-   "boards": [
-    "douyin/畅销榜",
-    "wx/畅销榜"
-   ],
-   "ranks": {
-    "wx/畅销榜": 7,
-    "douyin/畅销榜": 7
-   },
-   "platform_app_ids": {
-    "wx": "wx6cce8ac2ea74103e",
-    "douyin": "tt526924d4cd552d9602"
-   },
-   "publisher": "波克科技集团有限公司",
-   "category_l1": "1",
-   "category_l2": "益智",
-   "first_seen": "2026-06-29",
-   "appearances": 135,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "造化仙府",
-   "slug": "造化仙府_d5903e",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0107234bc21f91b8d57cfb07f6489014",
-   "boards": [
-    "douyin/畅销榜",
-    "wx/畅销榜"
-   ],
-   "ranks": {
-    "wx/畅销榜": 12,
-    "douyin/畅销榜": 4
-   },
-   "platform_app_ids": {
-    "wx": "wxc5c6c4e6b4b0075f",
-    "douyin": "tt3a5d4ce0a5504afe02"
-   },
-   "publisher": "上海沛炫网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "模拟经营",
-   "first_seen": "2026-06-30",
-   "appearances": 148,
+   "appearances": 141,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2291,8 +2378,8 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 18,
-    "douyin/畅销榜": 8
+    "wx/畅销榜": 15,
+    "douyin/畅销榜": 1
    },
    "platform_app_ids": {
     "wx": "wxcbc1fc07fb13d667",
@@ -2302,7 +2389,7 @@
    "category_l1": "1",
    "category_l2": "ARPG",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2316,26 +2403,27 @@
    }
   },
   {
-   "name": "Tidy Room!",
-   "slug": "Tidy_Room_64fe96",
+   "name": "跃动小子",
+   "slug": "跃动小子_3ce254",
    "status": "done",
-   "icon_url": "",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4313ef6514b9c7eb2f6cb22be1628307",
    "boards": [
-    "ios/日区免费榜",
-    "ios/美区免费榜"
+    "douyin/畅销榜",
+    "wx/畅销榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 1,
-    "ios/日区免费榜": 5
+    "wx/畅销榜": 17,
+    "douyin/畅销榜": 16
    },
    "platform_app_ids": {
-    "ios": "6831317859"
+    "wx": "wx6cce8ac2ea74103e",
+    "douyin": "tt526924d4cd552d9602"
    },
-   "publisher": "Circle Games",
-   "category_l1": "Games",
-   "category_l2": "",
-   "first_seen": "2026-11-24",
-   "appearances": 7,
+   "publisher": "波克科技集团有限公司",
+   "category_l1": "1",
+   "category_l2": "益智",
+   "first_seen": "2026-06-29",
+   "appearances": 137,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2349,26 +2437,60 @@
    }
   },
   {
-   "name": "Meowdoku!",
-   "slug": "Meowdoku_2fff27",
+   "name": "造化仙府",
+   "slug": "造化仙府_d5903e",
    "status": "done",
-   "icon_url": "",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0107234bc21f91b8d57cfb07f6489014",
    "boards": [
-    "ios/日区免费榜",
-    "ios/美区免费榜"
+    "douyin/畅销榜",
+    "wx/畅销榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 2,
-    "ios/日区免费榜": 4
+    "wx/畅销榜": 20,
+    "douyin/畅销榜": 11
    },
    "platform_app_ids": {
-    "ios": "6761760135"
+    "wx": "wxc5c6c4e6b4b0075f",
+    "douyin": "tt3a5d4ce0a5504afe02"
    },
-   "publisher": "Oakever Games",
-   "category_l1": "Games",
+   "publisher": "上海沛炫网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "模拟经营",
+   "first_seen": "2026-06-30",
+   "appearances": 150,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "梦回甄嬛传",
+   "slug": "梦回甄嬛传_604816",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e1e8a78c7123f2ddd1d46cdddc245bfe",
+   "boards": [
+    "douyin/热门榜",
+    "douyin/畅销榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 14,
+    "douyin/畅销榜": 13
+   },
+   "platform_app_ids": {
+    "douyin": "tt2f6959d4b113069b02"
+   },
+   "publisher": "广州擎迅网络科技有限公司",
+   "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 102,
+   "first_seen": "2026-09-05",
+   "appearances": 43,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2391,8 +2513,8 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 3,
-    "ios/日区免费榜": 10
+    "ios/美区免费榜": 2,
+    "ios/日区免费榜": 12
    },
    "platform_app_ids": {
     "ios": "6752672568"
@@ -2401,7 +2523,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2415,27 +2537,27 @@
    }
   },
   {
-   "name": "捞火锅啊",
-   "slug": "捞火锅啊_942ae2",
+   "name": "Meowdoku!",
+   "slug": "Meowdoku_2fff27",
    "status": "done",
    "icon_url": "",
    "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
+    "ios/日区免费榜",
+    "ios/美区免费榜"
    ],
    "ranks": {
-    "wx/人气榜": 2,
-    "wx/畅玩榜": 9
+    "ios/美区免费榜": 3,
+    "ios/日区免费榜": 7
    },
    "platform_app_ids": {
-    "wx": "wx427f355f753d30c9"
+    "ios": "6761760135"
    },
-   "publisher": "武汉千勋科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-11-25",
-   "appearances": 6,
-   "best_rank": 2,
+   "publisher": "Oakever Games",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
+   "appearances": 104,
+   "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2457,7 +2579,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 4,
+    "wx/人气榜": 5,
     "wx/畅玩榜": 2
    },
    "platform_app_ids": {
@@ -2467,7 +2589,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-10-31",
-   "appearances": 31,
+   "appearances": 33,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2490,8 +2612,8 @@
     "wx/人气榜"
    ],
    "ranks": {
-    "wx/人气榜": 15,
-    "ios/国区免费榜": 7
+    "wx/人气榜": 10,
+    "ios/国区免费榜": 6
    },
    "platform_app_ids": {
     "wx": "wx0647ea28e8169ef5",
@@ -2501,7 +2623,7 @@
    "category_l1": "休闲",
    "category_l2": "消除",
    "first_seen": "2026-06-29",
-   "appearances": 141,
+   "appearances": 143,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2524,8 +2646,8 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 17,
-    "wx/畅玩榜": 6
+    "wx/人气榜": 13,
+    "wx/畅玩榜": 7
    },
    "platform_app_ids": {
     "wx": "wxd1a3a871ddc9ebd2"
@@ -2534,7 +2656,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-10-23",
-   "appearances": 38,
+   "appearances": 40,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2557,7 +2679,7 @@
     "douyin/畅销榜"
    ],
    "ranks": {
-    "douyin/热门榜": 9,
+    "douyin/热门榜": 6,
     "douyin/畅销榜": 5
    },
    "platform_app_ids": {
@@ -2567,7 +2689,7 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-06-30",
-   "appearances": 147,
+   "appearances": 149,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2590,8 +2712,8 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 4,
-    "ios/日区免费榜": 7
+    "ios/美区免费榜": 6,
+    "ios/日区免费榜": 9
    },
    "platform_app_ids": {
     "ios": "6759763476"
@@ -2600,7 +2722,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2623,7 +2745,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 10,
+    "wx/人气榜": 8,
     "wx/畅玩榜": 4
    },
    "platform_app_ids": {
@@ -2633,7 +2755,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -2647,62 +2769,27 @@
    }
   },
   {
-   "name": "贪吃蛇大作战",
-   "slug": "贪吃蛇大作战_7c1f7e",
+   "name": "砖了个砖",
+   "slug": "砖了个砖_4c91f1",
    "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4a56206194cf97be05b32771b213b3e2",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c23699e145c0dc74d0a211136931b622",
    "boards": [
-    "douyin/热门榜",
-    "wx/人气榜"
+    "wx/人气榜",
+    "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/人气榜": 19,
-    "douyin/热门榜": 14
+    "wx/人气榜": 20,
+    "wx/畅玩榜": 11
    },
    "platform_app_ids": {
-    "wx": "wxf4ac0077b6ffb1e7",
-    "douyin": "ttb491c22c2bbb015a"
+    "wx": "wx1650bdeedb17dfea"
    },
-   "publisher": "武汉微派网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "益智",
+   "publisher": "北京简游科技有限公司",
+   "category_l1": "休闲",
+   "category_l2": "消除",
    "first_seen": "2026-06-29",
-   "appearances": 95,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "向往的生活",
-   "slug": "向往的生活_75ce2b",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/6a81f2015080659e31f805f5b555ae2e",
-   "boards": [
-    "douyin/畅销榜",
-    "wx/畅销榜"
-   ],
-   "ranks": {
-    "wx/畅销榜": 10,
-    "douyin/畅销榜": 10
-   },
-   "platform_app_ids": {
-    "wx": "wx961a01b2c8096028",
-    "douyin": "ttd54ea3f34a46f34a02"
-   },
-   "publisher": "深圳市必凡娱乐科技有限公司",
-   "category_l1": "1",
-   "category_l2": "模拟经营",
-   "first_seen": "2026-06-29",
-   "appearances": 149,
-   "best_rank": 4,
+   "appearances": 151,
+   "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2723,7 +2810,7 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 4
+    "wx/畅销榜": 5
    },
    "platform_app_ids": {
     "wx": "wx96d5cd65b58b13b2"
@@ -2754,7 +2841,7 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 5
+    "wx/畅销榜": 7
    },
    "platform_app_ids": {
     "wx": "wxada4175c8b2a9864"
@@ -2763,7 +2850,7 @@
    "category_l1": "竞技",
    "category_l2": "对战",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2785,7 +2872,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 15
+    "wx/畅玩榜": 10
    },
    "platform_app_ids": {
     "wx": "wxe12810fe39ff34db"
@@ -2794,101 +2881,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-09-21",
-   "appearances": 67,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "镇邪人",
-   "slug": "镇邪人_4b40a3",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d0dd13467174a998efeed0bd1da08e19",
-   "boards": [
-    "douyin/畅销榜"
-   ],
-   "ranks": {
-    "douyin/畅销榜": 3
-   },
-   "platform_app_ids": {
-    "douyin": "tt076071dd9904ae7202",
-    "wx": "wxd53170210eef737f"
-   },
-   "publisher": "安徽雷虎网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "ARPG",
-   "first_seen": "2026-07-08",
-   "appearances": 124,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "梦回甄嬛传",
-   "slug": "梦回甄嬛传_604816",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e1e8a78c7123f2ddd1d46cdddc245bfe",
-   "boards": [
-    "douyin/畅销榜"
-   ],
-   "ranks": {
-    "douyin/畅销榜": 9
-   },
-   "platform_app_ids": {
-    "douyin": "tt2f6959d4b113069b02"
-   },
-   "publisher": "广州擎迅网络科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-09-05",
-   "appearances": 41,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "超能下蛋鸭",
-   "slug": "超能下蛋鸭_abd62a",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9e941aca939ee1d7bc6a482185704cc1",
-   "boards": [
-    "douyin/畅销榜"
-   ],
-   "ranks": {
-    "douyin/畅销榜": 11
-   },
-   "platform_app_ids": {
-    "douyin": "tt96fde04009f58bfe07"
-   },
-   "publisher": "世熠网络科技（上海）有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-06-29",
-   "appearances": 122,
+   "appearances": 69,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2910,7 +2903,7 @@
     "douyin/畅销榜"
    ],
    "ranks": {
-    "douyin/畅销榜": 19
+    "douyin/畅销榜": 4
    },
    "platform_app_ids": {
     "douyin": "tt67df1162f8d65ba402"
@@ -2919,7 +2912,39 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-06-30",
-   "appearances": 144,
+   "appearances": 145,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "镇邪人",
+   "slug": "镇邪人_4b40a3",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d0dd13467174a998efeed0bd1da08e19",
+   "boards": [
+    "douyin/畅销榜"
+   ],
+   "ranks": {
+    "douyin/畅销榜": 7
+   },
+   "platform_app_ids": {
+    "douyin": "tt076071dd9904ae7202",
+    "wx": "wxd53170210eef737f"
+   },
+   "publisher": "安徽雷虎网络科技有限公司",
+   "category_l1": "1",
+   "category_l2": "ARPG",
+   "first_seen": "2026-07-08",
+   "appearances": 126,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2941,7 +2966,7 @@
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 13
+    "douyin/新游榜": 6
    },
    "platform_app_ids": {
     "douyin": "ttd5f9a3444b9fe0bf07"
@@ -2964,8 +2989,8 @@
    }
   },
   {
-   "name": "星布谷地",
-   "slug": "星布谷地_cd65c5",
+   "name": "白银之城",
+   "slug": "白银之城_d3194c",
    "status": "done",
    "icon_url": "",
    "boards": [
@@ -2975,11 +3000,11 @@
     "taptap/预约榜": 1
    },
    "platform_app_ids": {},
-   "publisher": "miHoYo",
-   "category_l1": "模拟经营",
-   "category_l2": "3D、休闲、社交、种田、多人联机、角色扮演、建造、治愈、模拟",
+   "publisher": "乐元素",
+   "category_l1": "二次元",
+   "category_l2": "侦探、ARPG、开放世界、动作、角色扮演",
    "first_seen": "2026-07-06",
-   "appearances": 125,
+   "appearances": 147,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -2993,22 +3018,22 @@
    }
   },
   {
-   "name": "白银之城",
-   "slug": "白银之城_d3194c",
+   "name": "异人之下",
+   "slug": "异人之下_4529d9",
    "status": "done",
    "icon_url": "",
    "boards": [
     "taptap/预约榜"
    ],
    "ranks": {
-    "taptap/预约榜": 2
+    "taptap/预约榜": 3
    },
    "platform_app_ids": {},
-   "publisher": "乐元素",
-   "category_l1": "二次元",
-   "category_l2": "侦探、ARPG、开放世界、动作、角色扮演",
+   "publisher": "腾讯",
+   "category_l1": "高画质",
+   "category_l2": "格斗、动作",
    "first_seen": "2026-07-06",
-   "appearances": 145,
+   "appearances": 91,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3037,65 +3062,7 @@
    "category_l1": "冒险",
    "category_l2": "宠物、自走棋、崩坏、策略、3D",
    "first_seen": "2026-07-06",
-   "appearances": 67,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "异人之下",
-   "slug": "异人之下_4529d9",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 6
-   },
-   "platform_app_ids": {},
-   "publisher": "腾讯",
-   "category_l1": "高画质",
-   "category_l2": "格斗、动作",
-   "first_seen": "2026-07-06",
-   "appearances": 89,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "无限大",
-   "slug": "无限大_7ca968",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 7
-   },
-   "platform_app_ids": {},
-   "publisher": "网易游戏",
-   "category_l1": "开放世界",
-   "category_l2": "角色扮演、高自由度、都市、二次元、动作、高画质、3D",
-   "first_seen": "2026-07-06",
-   "appearances": 113,
+   "appearances": 69,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3117,14 +3084,14 @@
     "taptap/预约榜"
    ],
    "ranks": {
-    "taptap/预约榜": 9
+    "taptap/预约榜": 6
    },
    "platform_app_ids": {},
    "publisher": "啊吉游",
    "category_l1": "角色扮演",
    "category_l2": "国漫、像素、动作、冒险、模拟经营、横版、2D、多人联机、APRG、热血",
    "first_seen": "2026-07-06",
-   "appearances": 27,
+   "appearances": 29,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3138,8 +3105,8 @@
    }
   },
   {
-   "name": "雾海之下",
-   "slug": "雾海之下_6c78a2",
+   "name": "无限大",
+   "slug": "无限大_7ca968",
    "status": "done",
    "icon_url": "",
    "boards": [
@@ -3150,13 +3117,44 @@
    },
    "platform_app_ids": {},
    "publisher": "网易游戏",
-   "category_l1": "多人联机",
-   "category_l2": "搜打撤、冒险",
-   "first_seen": "2026-08-05",
-   "appearances": 21,
+   "category_l1": "开放世界",
+   "category_l2": "角色扮演、高自由度、都市、二次元、动作、高画质、3D",
+   "first_seen": "2026-07-06",
+   "appearances": 115,
    "best_rank": 1,
    "seen_days": 1,
-   "profile_value": "low",
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "Tidy Room!",
+   "slug": "Tidy_Room_64fe96",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 1
+   },
+   "platform_app_ids": {
+    "ios": "6831317859"
+   },
+   "publisher": "Circle Games",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-11-24",
+   "appearances": 9,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
    "profile_abandoned": false,
    "profile_abandon_reason": "",
    "seed": {
@@ -3175,7 +3173,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 5
+    "ios/美区免费榜": 4
    },
    "platform_app_ids": {
     "ios": "6499209744"
@@ -3184,7 +3182,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3206,7 +3204,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 9
+    "ios/美区免费榜": 8
    },
    "platform_app_ids": {
     "ios": "431946152"
@@ -3215,7 +3213,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3237,7 +3235,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 15
+    "ios/美区免费榜": 16
    },
    "platform_app_ids": {
     "ios": "6793924927"
@@ -3246,7 +3244,38 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-09-26",
-   "appearances": 63,
+   "appearances": 65,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "星布谷地",
+   "slug": "星布谷地_cd65c5",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 1
+   },
+   "platform_app_ids": {
+    "ios": "6776623426"
+   },
+   "publisher": "miHoYo Games",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-07-06",
+   "appearances": 125,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3268,7 +3297,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 1
+    "ios/国区免费榜": 2
    },
    "platform_app_ids": {
     "ios": "6479747214"
@@ -3299,7 +3328,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 2
+    "ios/国区免费榜": 3
    },
    "platform_app_ids": {
     "ios": "989673964"
@@ -3308,7 +3337,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3330,7 +3359,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 3
+    "ios/国区免费榜": 4
    },
    "platform_app_ids": {
     "ios": "1321803705"
@@ -3339,38 +3368,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "蓝色星原:旅谣",
-   "slug": "蓝色星原_旅谣_204790",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 4
-   },
-   "platform_app_ids": {
-    "ios": "6754017631"
-   },
-   "publisher": "蛮啾游戏",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-07-06",
-   "appearances": 119,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3401,7 +3399,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3415,24 +3413,55 @@
    }
   },
   {
-   "name": "ホロライブ麻雀 -ホロじゃん-",
-   "slug": "ホロライブ麻雀_ホロじゃん_76b4ff",
+   "name": "超级整理师 - 找一找隐藏的物品",
+   "slug": "超级整理师_找一找隐藏的物品_05497d",
    "status": "done",
    "icon_url": "",
    "boards": [
-    "ios/日区免费榜"
+    "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 2
+    "ios/国区免费榜": 17
    },
    "platform_app_ids": {
-    "ios": "6762111285"
+    "ios": "6824357074"
    },
-   "publisher": "Aiming Inc.",
-   "category_l1": "ゲーム",
+   "publisher": "AkerSun Technology Co.,Ltd.",
+   "category_l1": "游戏",
    "category_l2": "",
-   "first_seen": "2026-11-25",
-   "appearances": 6,
+   "first_seen": "2026-11-09",
+   "appearances": 21,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "蓝色星原:旅谣",
+   "slug": "蓝色星原_旅谣_204790",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 20
+   },
+   "platform_app_ids": {
+    "ios": "6754017631"
+   },
+   "publisher": "蛮啾游戏",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-07-06",
+   "appearances": 119,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3454,7 +3483,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 3
+    "ios/日区免费榜": 4
    },
    "platform_app_ids": {
     "ios": "6569243522"
@@ -3463,6 +3492,68 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-11-28",
+   "appearances": 5,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "ホロライブ麻雀 -ホロじゃん-",
+   "slug": "ホロライブ麻雀_ホロじゃん_76b4ff",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 5
+   },
+   "platform_app_ids": {
+    "ios": "6762111285"
+   },
+   "publisher": "Aiming Inc.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-25",
+   "appearances": 8,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "三國志 戦棋版",
+   "slug": "三國志_戦棋版_ae33d8",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 16
+   },
+   "platform_app_ids": {
+    "ios": "6757841977"
+   },
+   "publisher": "Qookka Entertainment Limited",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-30",
    "appearances": 3,
    "best_rank": 1,
    "seen_days": 1,
@@ -3485,7 +3576,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 11
+    "ios/日区免费榜": 17
    },
    "platform_app_ids": {
     "ios": "6444520814"
@@ -3494,7 +3585,7 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-10-28",
-   "appearances": 34,
+   "appearances": 36,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3516,7 +3607,7 @@
     "wx/人气榜"
    ],
    "ranks": {
-    "wx/人气榜": 5
+    "wx/人气榜": 4
    },
    "platform_app_ids": {
     "wx": "wx5306c5978fdb76e4"
@@ -3525,7 +3616,7 @@
    "category_l1": "休闲",
    "category_l2": "模拟经营",
    "first_seen": "2026-06-29",
-   "appearances": 147,
+   "appearances": 149,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3547,7 +3638,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 7
+    "wx/畅玩榜": 8
    },
    "platform_app_ids": {
     "wx": "wx2e170762929d239d"
@@ -3556,7 +3647,7 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3578,7 +3669,7 @@
     "douyin/畅销榜"
    ],
    "ranks": {
-    "douyin/畅销榜": 14
+    "douyin/畅销榜": 15
    },
    "platform_app_ids": {
     "douyin": "tt165560e88957e0f502"
@@ -3587,69 +3678,7 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-06-29",
-   "appearances": 149,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "指尖幻影",
-   "slug": "指尖幻影_b067d7",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "douyin/畅销榜"
-   ],
-   "ranks": {
-    "douyin/畅销榜": 20
-   },
-   "platform_app_ids": {
-    "douyin": "tt50b1260ccf86275602"
-   },
-   "publisher": "海南异界科技有限公司",
-   "category_l1": "放置挂机",
-   "category_l2": "",
-   "first_seen": "2026-06-29",
-   "appearances": 92,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "最强小队",
-   "slug": "最强小队_a9bb8f",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 5
-   },
-   "platform_app_ids": {
-    "douyin": "tt47f93144d981921207"
-   },
-   "publisher": "海南祺曜互动娱乐有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-19",
-   "appearances": 12,
+   "appearances": 151,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3671,7 +3700,7 @@
     "douyin/新游榜"
    ],
    "ranks": {
-    "douyin/新游榜": 6
+    "douyin/新游榜": 8
    },
    "platform_app_ids": {
     "douyin": "tt9d4bebf6032eda9602"
@@ -3680,7 +3709,36 @@
    "category_l1": "1",
    "category_l2": "",
    "first_seen": "2026-11-27",
-   "appearances": 4,
+   "appearances": 6,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "少女前线:蓝蝶契约",
+   "slug": "少女前线_蓝蝶契约_3308db",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 2
+   },
+   "platform_app_ids": {},
+   "publisher": "黑卡蒂工作室",
+   "category_l1": "二次元",
+   "category_l2": "TPS、射击",
+   "first_seen": "2026-07-10",
+   "appearances": 7,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3702,7 +3760,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 8
+    "ios/美区免费榜": 10
    },
    "platform_app_ids": {
     "ios": "6746743297"
@@ -3711,7 +3769,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-09-04",
-   "appearances": 84,
+   "appearances": 86,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3733,7 +3791,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 6
+    "ios/国区免费榜": 7
    },
    "platform_app_ids": {
     "ios": "6535673811"
@@ -3742,7 +3800,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3764,7 +3822,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 9
+    "ios/日区免费榜": 13
    },
    "platform_app_ids": {
     "ios": "6746743297"
@@ -3773,7 +3831,7 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-11-12",
-   "appearances": 19,
+   "appearances": 21,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3795,7 +3853,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 16
+    "ios/日区免费榜": 19
    },
    "platform_app_ids": {
     "ios": "6832461356"
@@ -3804,7 +3862,7 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-11-24",
-   "appearances": 7,
+   "appearances": 9,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -3826,7 +3884,7 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 15
+    "wx/畅销榜": 3
    },
    "platform_app_ids": {
     "wx": "wxcdcbec6bf40d053a"
@@ -3835,7 +3893,70 @@
    "category_l1": "角色",
    "category_l2": "MMO",
    "first_seen": "2026-06-30",
-   "appearances": 107,
+   "appearances": 109,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "永远的蔚蓝星球",
+   "slug": "永远的蔚蓝星球_f94380",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c92ec68871fdf421697d62fddef79c4c",
+   "boards": [
+    "wx/畅销榜"
+   ],
+   "ranks": {
+    "wx/畅销榜": 14
+   },
+   "platform_app_ids": {
+    "wx": "wxd704b6fcc8ba8e9e",
+    "douyin": "ttda92ac2f459a5db307"
+   },
+   "publisher": "广州颂悦信息技术有限公司",
+   "category_l1": "1",
+   "category_l2": "塔防",
+   "first_seen": "2026-06-29",
+   "appearances": 123,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "看谁先上车",
+   "slug": "看谁先上车_7afca9",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/887a15ac0f50bfa3831353fd8c29d543",
+   "boards": [
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/畅玩榜": 20
+   },
+   "platform_app_ids": {
+    "wx": "wx641f825d5dce9ea9"
+   },
+   "publisher": "长沙四五互娱网络科技有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-08-22",
+   "appearances": 81,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -3857,7 +3978,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 7
+    "ios/美区免费榜": 9
    },
    "platform_app_ids": {
     "ios": "6756058501"
@@ -3866,7 +3987,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 29,
+   "appearances": 31,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -3888,7 +4009,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 10
+    "ios/美区免费榜": 13
    },
    "platform_app_ids": {
     "ios": "6483539426"
@@ -3897,7 +4018,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 57,
+   "appearances": 59,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -3919,7 +4040,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 14
+    "ios/美区免费榜": 15
    },
    "platform_app_ids": {
     "ios": "1617391485"
@@ -3974,68 +4095,6 @@
    }
   },
   {
-   "name": "ケロロ軍曹 ぽちっと大出動であります!",
-   "slug": "ケロロ軍曹_ぽちっと大出動であります_8a9bd0",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 15
-   },
-   "platform_app_ids": {
-    "ios": "6805005476"
-   },
-   "publisher": "G HOLDINGS CO., LTD.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-25",
-   "appearances": 6,
-   "best_rank": 3,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "动物搬搬砖",
-   "slug": "动物搬搬砖_62316f",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "wx/畅玩榜"
-   ],
-   "ranks": {
-    "wx/畅玩榜": 10
-   },
-   "platform_app_ids": {
-    "wx": "wx12c960fd5d45dd89"
-   },
-   "publisher": "广州摩摩达科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "消除",
-   "first_seen": "2026-11-25",
-   "appearances": 4,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
    "name": "解压闯一关",
    "slug": "解压闯一关_b767f9",
    "status": "done",
@@ -4053,7 +4112,38 @@
    "category_l1": "休闲",
    "category_l2": "益智",
    "first_seen": "2026-08-02",
-   "appearances": 114,
+   "appearances": 116,
+   "best_rank": 4,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "多乐升级",
+   "slug": "多乐升级_f43140",
+   "status": "done",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8a652b5801031dd1a143e8bdaa05763e",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 7
+   },
+   "platform_app_ids": {
+    "douyin": "tt4b0d3db0d43bd50002"
+   },
+   "publisher": "北京蓝色创想网络科技有限责任公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-06-29",
+   "appearances": 151,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -4075,7 +4165,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 6
+    "ios/美区免费榜": 5
    },
    "platform_app_ids": {
     "ios": "6744975195"
@@ -4084,7 +4174,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 33,
+   "appearances": 35,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -4106,7 +4196,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 11
+    "ios/美区免费榜": 7
    },
    "platform_app_ids": {
     "ios": "329218549"
@@ -4115,7 +4205,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 68,
+   "appearances": 70,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -4137,7 +4227,7 @@
     "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 13
+    "ios/美区免费榜": 11
    },
    "platform_app_ids": {
     "ios": "6468921495"
@@ -4146,7 +4236,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 102,
+   "appearances": 104,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -4168,7 +4258,7 @@
     "ios/日区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 12
+    "ios/日区免费榜": 14
    },
    "platform_app_ids": {
     "ios": "6796547048"
@@ -4177,38 +4267,7 @@
    "category_l1": "ゲーム",
    "category_l2": "",
    "first_seen": "2026-11-13",
-   "appearances": 18,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "アズールプロミリア",
-   "slug": "アズールプロミリア_0ee977",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 13
-   },
-   "platform_app_ids": {
-    "ios": "6787982572"
-   },
-   "publisher": "YOSTAR LIMITED",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-25",
-   "appearances": 6,
+   "appearances": 20,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",
@@ -4230,7 +4289,7 @@
     "wx/畅销榜"
    ],
    "ranks": {
-    "wx/畅销榜": 14
+    "wx/畅销榜": 13
    },
    "platform_app_ids": {
     "wx": "wxd5a7455f2d66f698"
@@ -4239,7 +4298,7 @@
    "category_l1": "竞技",
    "category_l2": "对战",
    "first_seen": "2026-06-29",
-   "appearances": 136,
+   "appearances": 138,
    "best_rank": 5,
    "seen_days": 1,
    "profile_value": "",
@@ -4253,87 +4312,25 @@
    }
   },
   {
-   "name": "多乐升级",
-   "slug": "多乐升级_f43140",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8a652b5801031dd1a143e8bdaa05763e",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 12
-   },
-   "platform_app_ids": {
-    "douyin": "tt4b0d3db0d43bd50002"
-   },
-   "publisher": "北京蓝色创想网络科技有限责任公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-06-29",
-   "appearances": 149,
-   "best_rank": 5,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "手机反恐特别行动",
-   "slug": "手机反恐特别行动_81057c",
-   "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/53eb0e35dc46376453a109f83fa20e04",
-   "boards": [
-    "douyin/畅销榜"
-   ],
-   "ranks": {
-    "douyin/畅销榜": 17
-   },
-   "platform_app_ids": {
-    "douyin": "tt1d496bf48278820a07"
-   },
-   "publisher": "成都疾风劲趣科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-06-30",
-   "appearances": 68,
-   "best_rank": 5,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "ゴシップハーバー:マージ & ストーリー",
-   "slug": "ゴシップハーバー_マージ_ストーリー_b2005e",
+   "name": "Mahjong Blast",
+   "slug": "Mahjong_Blast_c873d0",
    "status": "done",
    "icon_url": "",
    "boards": [
-    "ios/日区免费榜"
+    "ios/美区免费榜"
    ],
    "ranks": {
-    "ios/日区免费榜": 19
+    "ios/美区免费榜": 18
    },
    "platform_app_ids": {
-    "ios": "1623318294"
+    "ios": "6747492600"
    },
-   "publisher": "Microfun Limited",
-   "category_l1": "ゲーム",
+   "publisher": "Nebula Studio",
+   "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 97,
-   "best_rank": 5,
+   "appearances": 56,
+   "best_rank": 6,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -4346,34 +4343,34 @@
    }
   },
   {
-   "name": "保卫向日葵",
-   "slug": "保卫向日葵_3fb55f",
+   "name": "欢乐麻将",
+   "slug": "欢乐麻将_70317d",
    "status": "done",
    "icon_url": "",
    "boards": [
-    "wx/畅销榜"
+    "wx/人气榜"
    ],
    "ranks": {
-    "wx/畅销榜": 19
+    "wx/人气榜": 14
    },
    "platform_app_ids": {
-    "wx": "wx4557e6fdca0cc576"
+    "wx": "wx375c80123d32f83f"
    },
-   "publisher": "深圳市一起梦游科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "塔防",
-   "first_seen": "2026-06-30",
-   "appearances": 84,
+   "publisher": "深圳市腾讯计算机系统有限公司",
+   "category_l1": "棋牌",
+   "category_l2": "牌类",
+   "first_seen": "2026-06-29",
+   "appearances": 105,
    "best_rank": 7,
    "seen_days": 1,
-   "profile_value": "mid",
-   "profile_abandoned": false,
+   "profile_value": "abandoned",
+   "profile_abandoned": true,
    "profile_abandon_reason": "",
    "seed": {
     "gameplay_desc": "",
     "tags": [],
     "notes": "",
-    "developer": ""
+    "developer": "深圳市腾讯计算机系统有限公司"
    }
   },
   {
@@ -4394,38 +4391,7 @@
    "category_l1": "Games",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 96,
-   "best_rank": 7,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "我的世界:移动版",
-   "slug": "我的世界_移动版_bd25c7",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 12
-   },
-   "platform_app_ids": {
-    "ios": "1243986797"
-   },
-   "publisher": "网易移动游戏(MC)",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 100,
+   "appearances": 98,
    "best_rank": 7,
    "seen_days": 1,
    "profile_value": "",
@@ -4447,7 +4413,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 15
+    "ios/国区免费榜": 11
    },
    "platform_app_ids": {
     "ios": "1478101301"
@@ -4456,8 +4422,70 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
+   "appearances": 104,
+   "best_rank": 7,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "我的世界:移动版",
+   "slug": "我的世界_移动版_bd25c7",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 14
+   },
+   "platform_app_ids": {
+    "ios": "1243986797"
+   },
+   "publisher": "网易移动游戏(MC)",
+   "category_l1": "游戏",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
    "appearances": 102,
    "best_rank": 7,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "天天斗地主真人版",
+   "slug": "天天斗地主真人版_f48509",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 15
+   },
+   "platform_app_ids": {
+    "wx": "wxb52b11c4dd14b6fc"
+   },
+   "publisher": "深圳市禅游科技股份有限公司",
+   "category_l1": "棋牌",
+   "category_l2": "牌类",
+   "first_seen": "2026-06-29",
+   "appearances": 125,
+   "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -4478,7 +4506,7 @@
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 11
+    "wx/畅玩榜": 14
    },
    "platform_app_ids": {
     "wx": "wx2bd39bc6b432744f"
@@ -4487,7 +4515,7 @@
    "category_l1": "动作",
    "category_l2": "益智",
    "first_seen": "2026-06-29",
-   "appearances": 149,
+   "appearances": 151,
    "best_rank": 8,
    "seen_days": 1,
    "profile_value": "",
@@ -4501,55 +4529,55 @@
    }
   },
   {
-   "name": "砖了个砖",
-   "slug": "砖了个砖_4c91f1",
+   "name": "掼蛋",
+   "slug": "掼蛋_83b2c6",
    "status": "done",
-   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c23699e145c0dc74d0a211136931b622",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/7a7b7f31466e9000a9459d579611ac5e",
    "boards": [
     "wx/畅玩榜"
    ],
    "ranks": {
-    "wx/畅玩榜": 14
+    "wx/畅玩榜": 17
    },
    "platform_app_ids": {
-    "wx": "wx1650bdeedb17dfea"
+    "wx": "wxb7d9498283885fb2"
    },
-   "publisher": "北京简游科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "消除",
+   "publisher": "杭州边锋网络技术有限公司",
+   "category_l1": "棋牌",
+   "category_l2": "牌类",
    "first_seen": "2026-06-29",
-   "appearances": 149,
-   "best_rank": 8,
+   "appearances": 150,
+   "best_rank": 9,
    "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
+   "profile_value": "abandoned",
+   "profile_abandoned": true,
    "profile_abandon_reason": "",
    "seed": {
     "gameplay_desc": "",
     "tags": [],
     "notes": "",
-    "developer": ""
+    "developer": "杭州边锋网络技术有限公司"
    }
   },
   {
-   "name": "Colorever: Gem Art Puzzle",
-   "slug": "Colorever_Gem_Art_Puzzle_c939ea",
+   "name": "四季合合",
+   "slug": "四季合合_9823ff",
    "status": "done",
-   "icon_url": "",
+   "icon_url": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1de4248829d73a4cd9fbaf2858f28abc",
    "boards": [
-    "ios/美区免费榜"
+    "douyin/畅销榜"
    ],
    "ranks": {
-    "ios/美区免费榜": 19
+    "douyin/畅销榜": 12
    },
    "platform_app_ids": {
-    "ios": "6761757565"
+    "douyin": "tt210457b9be35faff07"
    },
-   "publisher": "Oakever Games",
-   "category_l1": "Games",
+   "publisher": "青岛蓝飞互娱科技股份有限公司",
+   "category_l1": "1",
    "category_l2": "",
-   "first_seen": "2026-09-01",
-   "appearances": 45,
+   "first_seen": "2026-06-29",
+   "appearances": 105,
    "best_rank": 9,
    "seen_days": 1,
    "profile_value": "",
@@ -4571,7 +4599,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 10
+    "ios/国区免费榜": 13
    },
    "platform_app_ids": {
     "ios": "955396648"
@@ -4580,8 +4608,70 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 70,
+   "appearances": 72,
    "best_rank": 9,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "グルメ・ジャーニー",
+   "slug": "グルメ_ジャーニー_89bd8a",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 20
+   },
+   "platform_app_ids": {
+    "ios": "6471045672"
+   },
+   "publisher": "Century Games Pte. Ltd.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-08-21",
+   "appearances": 92,
+   "best_rank": 9,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "天天象棋",
+   "slug": "天天象棋_c99892",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 16
+   },
+   "platform_app_ids": {
+    "wx": "wx9e44d62c7ab75740"
+   },
+   "publisher": "深圳市腾讯天游科技有限公司",
+   "category_l1": "棋牌",
+   "category_l2": "棋类",
+   "first_seen": "2026-06-29",
+   "appearances": 100,
+   "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -4602,7 +4692,7 @@
     "ios/国区免费榜"
    ],
    "ranks": {
-    "ios/国区免费榜": 16
+    "ios/国区免费榜": 19
    },
    "platform_app_ids": {
     "ios": "1170455562"
@@ -4611,38 +4701,7 @@
    "category_l1": "游戏",
    "category_l2": "",
    "first_seen": "2026-08-21",
-   "appearances": 68,
-   "best_rank": 10,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "贪吃蛇大作战®",
-   "slug": "贪吃蛇大作战_6007b2",
-   "status": "done",
-   "icon_url": "",
-   "boards": [
-    "ios/国区免费榜"
-   ],
-   "ranks": {
-    "ios/国区免费榜": 17
-   },
-   "platform_app_ids": {
-    "ios": "1120536875"
-   },
-   "publisher": "Wuhan Weipai Network Technology Co., Ltd.",
-   "category_l1": "游戏",
-   "category_l2": "",
-   "first_seen": "2026-08-21",
-   "appearances": 94,
+   "appearances": 70,
    "best_rank": 10,
    "seen_days": 1,
    "profile_value": "",
