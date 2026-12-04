@@ -1,0 +1,278 @@
+{
+ "schema_version": 1,
+ "name": "お部屋片付け!",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Circle Games",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 3
+  },
+  "platform_app_ids": {
+   "ios": "6831317859"
+  },
+  "first_seen": "2026-12-03",
+  "appearances": 1,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（等距手绘插画）",
+  "art_style": "手绘等距房间，物品为独立贴图切片",
+  "dims": {
+   "engine": 2,
+   "art": 5,
+   "anim": 2,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "分类寻物没有现成小游戏模板，要自建「篮子匹配 + 托盘溢出 + 遮挡层级」三套判定，但都是轻逻辑",
+   "art": "465MB 全是手绘房间与物品切片，一关一张大图加数十件可点物，美术是唯一硬成本",
+   "logic": "三篮同步收货加 7 格托盘，难度靠物品堆叠密度与遮挡顺序设计，关卡即内容",
+   "physics": "只有点击与遮挡层级，无刚体与拖拽手感",
+   "server": "纯单机，无排行榜与云存档",
+   "audio": "轻量 BGM 与拾取音效"
+  },
+  "asset_notes": "素材是 2D 手绘房间大图加物品切片，AI 生图可出房间底图，但物品的遮挡关系与可点区域仍需人工摆放；465MB 说明单关素材精度不低",
+  "notes": "与已建档的 Tidy Room!（com.CircleGames.TidyRoom）为同一产品的日区版本，仅语言与商店区不同，按同一产品给分；日区 2026-11-18 上线、v1.1、465MB",
+  "cost_score": 2.38,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "顶部三个篮子各写明品类与目标数（花束 0/6、一輪の花 0/6、帽子 0/5），在塞满鲜花与杂物的房间里点出对应物品，装满即换新篮；点错进下方 7 格托盘，托盘满即失败，没有倒计时。",
+  "highlights": [
+   "三个篮子同时收货，玩家要在一屏里做「先拿哪个」的排序题，顺序错了托盘就爆",
+   "点击即消失、房间肉眼可见变干净，清洁感本身就是奖励，不需要额外特效",
+   "篮子目标数写在头上（0/6），进度全程可见，差一件时的补刀欲很强",
+   "没有倒计时，失败只来自托盘溢出，压力完全由玩家自己控制"
+  ],
+  "innovations": "把 water sort 的「容量约束」搬进房间寻物：托盘 7 格是临时缓冲区，三个篮子是需要同时喂的目标队列，遮挡层级决定可解性，比传统寻物多了一层排序思考",
+  "target_user": "25-45 岁泛休闲用户，通勤与睡前碎片时间",
+  "monetization": "IAA 为主（托盘扩容、提示、复活看广告），辅以去广告内购；日区版本同样是插屏加激励视频",
+  "lifecycle": "短中期，靠关卡包更新；日区上线两周冲进免费榜前三"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "机制是「分类 + 容量约束」的通用件，代码量小、逻辑轻；465MB 全是美术，换题材本质上就是换一整套房间插画。日区上线两周进前三，说明这套在海外市场也成立，瓶颈只在素材成本。",
+  "suggestions": [
+   "题材换成「中药铺抓药」：三个药柜格子写方子，抓错进戥子托盘，天然带知识感",
+   "房间改成一室一主题的连续场景（出租屋→咖啡馆→医院），用场景推进替代关卡编号",
+   "托盘 7 格做成可升级（5→7→9），把失败点后移到第 5 关之后，压住首日流失"
+  ],
+  "risks": [
+   "同类寻物国内已有疯狂收杂物、不停找找找、指尖快消，题材必须换",
+   "465MB 级美术投入，AI 只能出草图，遮挡关系仍需人工摆，产能是瓶颈",
+   "广告过载会快速做坏口碑，美区版本已有玩家集中抱怨这点"
+  ],
+  "effort": "25–40 人日（1 前端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "点击即变干净的即时反馈比三消更直接；日区 11-18 上线两周拿到 2099 条评分、4.35 分，说明量不是靠买量硬撑"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（篮子里要什么就点什么），存量用户不需要教学，首日不会因为看不懂而流失"
+    },
+    {
+     "lens": "业务",
+     "text": "篮子、托盘、遮挡三件套与题材完全解耦，可整块搬进活动位，前端一周能出可玩版本"
+    },
+    {
+     "lens": "业务",
+     "text": "不做的话仍缺一个「不用推送、玩家自己会回来」的每日理由，现成活动位正缺这类低门槛内容"
+    }
+   ],
+   "how": [
+    "用「三个篮子 + 7 格托盘」做一版 20 关活动副本，挂一号位灰度一周，看次日留存与广告渗透",
+    "按它的触发点复刻「托盘扩容 / 提示 / 复活」三个激励视频位，A/B 校准自有点位价值"
+   ],
+   "gain": [
+    "拿到一套可复用的「分类 + 容量约束」组件，之后每个主题换皮即可，边际成本递减",
+    "广告位定价标尺：一次托盘扩容折算一次激励视频，可直接校准自有点位",
+    "不占主玩法排期，验证失败也不影响主线",
+    "明确「美术是唯一成本」，立项时不会被误判成技术项目"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Circle Games 自研自发（土耳其），2026-09 拿过腾讯领投的 A 轮，短期没有放代理的动机",
+    "唯一可谈点是区域化题材包，但他们自己已经在做日区版本，议价空间很小"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商大促凑单",
+     "how": "篮子目标改成「同品类 N 件」，托盘当购物车容量，装满结算满减"
+    },
+    {
+     "scene": "品牌私域签到",
+     "how": "每日重置一间房，清空给积分，接进会员任务体系"
+    }
+   ]
+  },
+  "summary": "与 Tidy Room! 同款，机制可整块搬，美术是唯一成本"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/76/41/c8764132-a27f-fcb9-1570-231ab07dd60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/1d/23/921d2384-a290-ba4f-b5bc-f46568d5b156/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/65/62/3965629b-8359-514d-1353-40797d4e4a80/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/07/f6/1507f688-a528-5f04-3ca4-9657d125f9a5/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/60/de/7e60de27-6a1f-127e-b9e8-39467302a761/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/73/4d/6e734d49-48a6-4f29-4915-35fe5ece92bb/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/f5/d7/11f5d7de-2dbf-47c8-a977-ce86bed8b50d/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/3e/4a/7e3e4ad7-60b3-0b1d-ee5e-d5f90e4a5dfb/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/5a/dd/cd5add3f-8f6a-55dd-72eb-acc537263b19/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/ef/57/d1ef572f-ef49-b7b6-c00d-7807e9ebd8f0/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/28/46/9b2846db-4268-2314-6e44-18848fd7bbd8/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "日区 2026-11-18 上线、v1.1、465MB、4.35 分 2099 条评分，12-03 日区免费榜第 3",
+   "level": "confirmed"
+  },
+  {
+   "claim": "与 Tidy Room! 为同一产品（同一 bundleId com.CircleGames.TidyRoom），仅语言与商店区不同",
+   "level": "confirmed"
+  },
+  {
+   "claim": "三个篮子各带品类与目标数、下方 7 格托盘、无倒计时，由商店描述与截图确认",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity，未找到官方说明",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6831317859",
+  "https://apps.apple.com/us/app/tidy-room/id6831317859",
+  "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（等距手绘插画）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "お部屋片付け！",
+  "country": "jp",
+  "track_id": 6831317859,
+  "seller": "Circle Games Teknoloji Anonim Sirketi",
+  "genres": [
+   "ゲーム",
+   "パズル",
+   "カジュアル"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/76/41/c8764132-a27f-fcb9-1570-231ab07dd60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/1d/23/921d2384-a290-ba4f-b5bc-f46568d5b156/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/65/62/3965629b-8359-514d-1353-40797d4e4a80/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/07/f6/1507f688-a528-5f04-3ca4-9657d125f9a5/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/60/de/7e60de27-6a1f-127e-b9e8-39467302a761/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/73/4d/6e734d49-48a6-4f29-4915-35fe5ece92bb/6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/f5/d7/11f5d7de-2dbf-47c8-a977-ce86bed8b50d/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/3e/4a/7e3e4ad7-60b3-0b1d-ee5e-d5f90e4a5dfb/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/5a/dd/cd5add3f-8f6a-55dd-72eb-acc537263b19/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/ef/57/d1ef572f-ef49-b7b6-c00d-7807e9ebd8f0/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/28/46/9b2846db-4268-2314-6e44-18848fd7bbd8/6.jpg/626x1112bb.jpg"
+  ],
+  "description": "物が散らばった寝室の床。マグカップに埋もれたキッチンカウンター。何ひとつ棚に戻っていない書斎。「お部屋片付け！」は、散らかった部屋といくつかのカゴをあなたに渡して、元通りにしてほしいとお願いします。\n\nカゴにはそれぞれ欲しいものが書かれています。部屋の中を探して、正しいアイテムをタップすれば、散らかりが消えていきます。アイテムは他のアイテムの下に隠れているので、どれから拾うかの順番が楽しさのカギです。\n\n自分のペースで遊べます。制限時間はありません。カゴが求めるものを見つけるたびに、部屋がどんどんきれいになっていきます。\n\nゲームの内容\n• 静かな書斎からにぎやかなキッチンまで、イラストの部屋を探索\n• カゴが求めるアイテムを見つけて詰めよう\n• 山の中を掘り進めて、下に隠れたアイテムを見つけよう\n• トレイがあふれないようにタップを計画しよう\n• レベルをクリアして次へ進もう\n\n一部屋ずつ、家がまた心地よい我が家になるまで。",
+  "release_notes": "- ほっこり新しいデザインに\n- さらに多くの言語でおかたづけ\n- 進行状況はどこでも安心",
+  "file_size_bytes": 488184832,
+  "min_os": "15.0",
+  "version": "1.1",
+  "release_date": "2026-11-18",
+  "rating": 4.35791,
+  "rating_count": 2238,
+  "price": "無料",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/jp/app/%E3%81%8A%E9%83%A8%E5%B1%8B%E7%89%87%E4%BB%98%E3%81%91/id6831317859?uo=4",
+  "fetched_at": "2026-12-04T12:12:11+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "お部屋片付け_6f48d6"
+}

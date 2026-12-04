@@ -1,0 +1,112 @@
+{
+ "batch": 34,
+ "total_batches": 34,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_34.json",
+ "games": [
+  {
+   "name": "元素穿梭",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "广州乐辰科技有限公司",
+   "first_seen": "2026-11-28",
+   "appearances": 5,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-30T12:12:49+08:00"
+   }
+  },
+  {
+   "name": "お部屋片付け!",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 3
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Circle Games",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-03T22:27:49+08:00"
+   }
+  },
+  {
+   "name": "クイズアクションRPG ウィズジェネレーション",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 8
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "COLOPL, Inc.",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-03T22:27:52+08:00"
+   }
+  },
+  {
+   "name": "俺不是孬种",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆宸启互娱科技有限公司",
+   "first_seen": "2026-12-03",
+   "appearances": 1,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-03T22:27:45+08:00"
+   }
+  }
+ ]
+}

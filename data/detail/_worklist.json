@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T22:32:42+08:00",
+ "generated_at": "2026-12-04T12:13:34+08:00",
  "source": "today",
  "total": 149,
- "pending": 59,
- "done": 90,
+ "pending": 55,
+ "done": 94,
  "with_icon": 31,
  "entries": [
   {
@@ -74,99 +74,6 @@
    }
   },
   {
-   "name": "魔怪幻想",
-   "slug": "魔怪幻想_b1ab04",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 1
-   },
-   "platform_app_ids": {
-    "douyin": "tt6e0818b5f06e60a602"
-   },
-   "publisher": "江西百羽信息技术有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-28",
-   "appearances": 5,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-   "slug": "僕のヒーローアカデミア_ULTRA_RUMBLE_モバイル_f0c621",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 1
-   },
-   "platform_app_ids": {
-    "ios": "6761741781"
-   },
-   "publisher": "Bandai Namco Entertainment Inc.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-12-02",
-   "appearances": 2,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "プチプラネット",
-   "slug": "プチプラネット_101efc",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 6
-   },
-   "platform_app_ids": {
-    "ios": "6776621908"
-   },
-   "publisher": "COGNOSPHERE PTE. LTD.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-12-02",
-   "appearances": 2,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
    "name": "元素穿梭",
    "slug": "元素穿梭_e9d304",
    "status": "pending",
@@ -185,37 +92,6 @@
    "category_l2": "",
    "first_seen": "2026-11-28",
    "appearances": 5,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "マイキャリ|野球シミュレーションゲーム",
-   "slug": "マイキャリ_野球シミュレーションゲーム_7b3f23",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 2
-   },
-   "platform_app_ids": {
-    "ios": "6809578554"
-   },
-   "publisher": "Yudai Yodogawa",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 3,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2958,6 +2834,37 @@
    }
   },
   {
+   "name": "魔怪幻想",
+   "slug": "魔怪幻想_b1ab04",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 1
+   },
+   "platform_app_ids": {
+    "douyin": "tt6e0818b5f06e60a602"
+   },
+   "publisher": "江西百羽信息技术有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-28",
+   "appearances": 5,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "闪耀吧!噜咪",
    "slug": "闪耀吧_噜咪_d3822b",
    "status": "done",
@@ -3475,6 +3382,37 @@
    }
   },
   {
+   "name": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+   "slug": "僕のヒーローアカデミア_ULTRA_RUMBLE_モバイル_f0c621",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 1
+   },
+   "platform_app_ids": {
+    "ios": "6761741781"
+   },
+   "publisher": "Bandai Namco Entertainment Inc.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "シノビNEXUS ―閃乱カグラ― (シノネク)",
    "slug": "シノビNEXUS_閃乱カグラ_シノネク_18a9cf",
    "status": "done",
@@ -3524,6 +3462,37 @@
    "category_l2": "",
    "first_seen": "2026-11-25",
    "appearances": 8,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "プチプラネット",
+   "slug": "プチプラネット_101efc",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 6
+   },
+   "platform_app_ids": {
+    "ios": "6776621908"
+   },
+   "publisher": "COGNOSPHERE PTE. LTD.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-02",
+   "appearances": 2,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3801,6 +3770,37 @@
    "category_l2": "",
    "first_seen": "2026-08-21",
    "appearances": 104,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "マイキャリ|野球シミュレーションゲーム",
+   "slug": "マイキャリ_野球シミュレーションゲーム_7b3f23",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 2
+   },
+   "platform_app_ids": {
+    "ios": "6809578554"
+   },
+   "publisher": "Yudai Yodogawa",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-30",
+   "appearances": 3,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T22:29:12+08:00",
+ "updated_at": "2026-12-04T12:11:08+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -9620,12 +9620,93 @@
    "fetched_at": "2026-12-03T22:27:45+08:00"
   },
   "お部屋片付け!": {
-   "matched": false,
-   "fetched_at": "2026-12-03T22:27:49+08:00"
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "お部屋片付け！",
+   "country": "jp",
+   "track_id": 6831317859,
+   "seller": "Circle Games Teknoloji Anonim Sirketi",
+   "genres": [
+    "ゲーム",
+    "パズル",
+    "カジュアル"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/76/41/c8764132-a27f-fcb9-1570-231ab07dd60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/1d/23/921d2384-a290-ba4f-b5bc-f46568d5b156/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/65/62/3965629b-8359-514d-1353-40797d4e4a80/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/07/f6/1507f688-a528-5f04-3ca4-9657d125f9a5/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/60/de/7e60de27-6a1f-127e-b9e8-39467302a761/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/73/4d/6e734d49-48a6-4f29-4915-35fe5ece92bb/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/f5/d7/11f5d7de-2dbf-47c8-a977-ce86bed8b50d/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/3e/4a/7e3e4ad7-60b3-0b1d-ee5e-d5f90e4a5dfb/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/5a/dd/cd5add3f-8f6a-55dd-72eb-acc537263b19/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/ef/57/d1ef572f-ef49-b7b6-c00d-7807e9ebd8f0/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/28/46/9b2846db-4268-2314-6e44-18848fd7bbd8/6.jpg/626x1112bb.jpg"
+   ],
+   "description": "物が散らばった寝室の床。マグカップに埋もれたキッチンカウンター。何ひとつ棚に戻っていない書斎。「お部屋片付け！」は、散らかった部屋といくつかのカゴをあなたに渡して、元通りにしてほしいとお願いします。\n\nカゴにはそれぞれ欲しいものが書かれています。部屋の中を探して、正しいアイテムをタップすれば、散らかりが消えていきます。アイテムは他のアイテムの下に隠れているので、どれから拾うかの順番が楽しさのカギです。\n\n自分のペースで遊べます。制限時間はありません。カゴが求めるものを見つけるたびに、部屋がどんどんきれいになっていきます。\n\nゲームの内容\n• 静かな書斎からにぎやかなキッチンまで、イラストの部屋を探索\n• カゴが求めるアイテムを見つけて詰めよう\n• 山の中を掘り進めて、下に隠れたアイテムを見つけよう\n• トレイがあふれないようにタップを計画しよう\n• レベルをクリアして次へ進もう\n\n一部屋ずつ、家がまた心地よい我が家になるまで。",
+   "release_notes": "- ほっこり新しいデザインに\n- さらに多くの言語でおかたづけ\n- 進行状況はどこでも安心",
+   "file_size_bytes": 488184832,
+   "min_os": "15.0",
+   "version": "1.1",
+   "release_date": "2026-11-18",
+   "rating": 4.35791,
+   "rating_count": 2238,
+   "price": "無料",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/jp/app/%E3%81%8A%E9%83%A8%E5%B1%8B%E7%89%87%E4%BB%98%E3%81%91/id6831317859?uo=4",
+   "fetched_at": "2026-12-04T12:12:11+08:00",
+   "source": "manual-itunes-lookup"
   },
   "クイズアクションRPG ウィズジェネレーション": {
-   "matched": false,
-   "fetched_at": "2026-12-03T22:27:52+08:00"
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "クイズアクションRPG ウィズジェネレーション",
+   "country": "jp",
+   "track_id": 6761871323,
+   "seller": "COLOPL, Inc.",
+   "genres": [
+    "ゲーム",
+    "ロールプレイング",
+    "教育",
+    "トリビア"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/74/b3/d574b3b1-2166-bfaf-906c-97f9b31f0277/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/dc/d9/98dcd96b-6126-9637-64d8-819daec7604a/1320_2868_01.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7b/4d/6b7b4d16-7d75-aa72-a203-8643b54a15fe/1320_2868_02.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/b8/55/e7b8557a-dd04-3f0f-9387-f66aef1a40ca/1320_2868_04.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/6e/7b/2b6e7b4d-3226-30a6-27f2-67a63383a902/1320_2868_10.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/81/d2/7881d269-65b7-3fd5-7c5e-3381ceb122d3/1320_2868_08.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/5b/6b/9a5b6b7d-4c5a-9fd5-25be-389a323078df/1320_2868_03.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a3/28/a8a32801-5f5a-08de-b19d-4e7f31b0374d/1320_2868_06.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/a0/61/3ca061c2-23a4-397b-6c16-03d305b0b978/1320_2868_05.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c9/c2/d0c9c2b9-0413-655f-6111-a901ad09d722/1320_2868_09.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/28/09/602809a9-c67b-fb8b-69b7-c47d95d3f2d4/2064_2752_01.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/1f/58/1f1f58a4-fee6-a8fc-56e0-f5784bed9aad/2064_2752_02.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3a/9f/f23a9fa5-970f-964b-8aa7-10c0c33444dc/2064_2752_04.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/11/3e/2c113ee0-3a22-cc4b-395c-c402d72bf15d/2064_2752_10.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3e/68/4d3e6887-55b6-bce9-0137-fed0af19c56a/2064_2752_08.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/16/b3/0416b34e-e1ae-541c-7dfc-774ee191f37d/2064_2752_03.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/56/e0/d056e099-8a8e-15c3-89a4-7a7bbba18820/2064_2752_06.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/78/8d/8d788d43-50bc-358c-f3ed-22e5006e4c9b/2064_2752_05.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/0b/3a/b50b3ae6-a294-a36e-ae9f-93272357df34/2064_2752_09.png/626x1112bb.jpg"
+   ],
+   "description": "≪こんな方にオススメ！≫\n・自分の知識を駆使して、ゲームで「無双」してみたい方\n・クイズ番組を観るのが好きで、ついつい自分も答えてしまう方\n・周回や複雑なアクション操作は苦手だけど、すっきり爽快なバトルを味わいたい方\n・友達や全国の仲間と、オンラインで知恵を出し合ってお祭り騒ぎを楽しみたい方\n・魅力的なキャラクターたちと王道ファンタジーの世界を大冒険したい方\n\n≪本作の特徴≫\n①あなたの知識がド派手な一撃に変わる！新バトル！\n本作のバトルは、プレイヤーの「知識」が必殺のアクションそのものとなる、「リアルタイム・クイズアクションバトル」です。タップで攻撃を与えると「スキルゲージ」が充填され、ゲージが最大になると「クイズ」が発動します。表示された問題に素早く正確に解答することで、超ド派手な必殺アクションで敵の群れをなぎ倒します。「アクションゲームは苦手だけどクイズは得意」というクイズファンの方にも爽快にプレイしていただける、絶妙なゲームバランスを実現しています。\n\n② 直感操作で答えやすい！出題される問題数は驚異の「10万問」以上！\n出題されるクイズには「雑学」「エンタメ」「スポーツ」「ライフスタイル」など全8ジャンル、出題形式も「4択」「○×」といった王道のものから「並び替え」「穴埋め」といったものまで、飽きのこない多彩なクイズ形式を用意。その数なんと10万問以上！ あらゆる角度からプレイヤーの知的好奇心を刺激し続けます。\n\n③ 全国のライバルと\"クイズ力\"を競い合うトーナメント「魔塔杯」\n知力の限界に挑むトーナメントイベント「魔塔杯（まとうはい）」を定期開催。全国のプレイヤーとクイズの解答速度・正確性を競い合い上位を目指す、手に汗握るランキング戦が楽しめます。\n\n④ クイズ番組さながらの臨場感！「生配信ライブクイズ」\n本作では、最新鋭のライブ配信テクノロジーによるプレイヤー同時参加型の生配信クイズコンテンツを定期開催。テレビのクイズ番組の解答者になったかのような\"ライブクイズ体験\"が味わえます。\n\n≪あらすじ≫\n魔導学園で学ぶ学生魔導士・ウィロウ。\n彼女の憧れは、学園教師にして大陸屈指の天才魔導士――姉・ウィズ。\nやがて姉であるウィズは、制覇すればどんな願いでも叶えるという《魔塔》の挑戦者に選ばれるが、\nその旅立ちを阻むように２人の前に謎の魔女が襲来。\n妹を守った代償に、ウィズは猫の姿へと変えられてしまう――。\n\n姉を人間の姿に戻すため、ウィロウは姉の代わりとなり仲間と共に魔塔へ挑む。\n彼女たちを待つ真実とは。\n\n願いと魂を懸けた、魔塔攻略の大冒険が幕を開ける！\n\n≪出演声優≫\n加隈 亜衣\n黒沢 ともよ\n榎木 淳弥\n諏訪 彩花\n花守 ゆみり\n田中 沙耶\n宮本 侑芽\n田邊 幸輔\n須藤 叶希\n山口 愛\n一宮 麗\n木村 良平\n松田 利冴\n生田 輝\n\n-順不同-\n\n≪音楽≫\nKOHTA YAMAMOTO\n\n≪開発≫\nSTAR STUDIOS\n\n◆ 公式サイト： http://wiz-generation.com/\n◆ 公式X： https://x.com/wizgeneration\n◆ 公式LINE：https://lin.ee/QllgP0n\n\n©COLOPL, Inc. STAR STUDIOS",
+   "release_notes": "不具合を修正しました。",
+   "file_size_bytes": 546491392,
+   "min_os": "17.0",
+   "version": "1.0.3",
+   "release_date": "2026-11-30",
+   "rating": 3.78571,
+   "rating_count": 280,
+   "price": "無料",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/jp/app/%E3%82%AF%E3%82%A4%E3%82%BA%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3rpg-%E3%82%A6%E3%82%A3%E3%82%BA%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/id6761871323?uo=4",
+   "fetched_at": "2026-12-04T12:12:13+08:00",
+   "source": "manual-itunes-lookup"
   },
   "停不下来": {
    "matched": false,

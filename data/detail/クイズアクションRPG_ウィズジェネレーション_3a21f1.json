@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "name": "クイズアクションRPG ウィズジェネレーション",
+ "updated_at": "2026-12-04",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "COLOPL, Inc.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 8
+  },
+  "platform_app_ids": {
+   "ios": "6761871323"
+  },
+  "first_seen": "2026-12-02",
+  "appearances": 2,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（赛璐珞渲染）",
+  "art_style": "赛璐珞 3D 角色 + 手绘风技能特效",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 5,
+   "physics": 2,
+   "logic": 4,
+   "data": 4,
+   "server": 4,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "3D 实时战斗、技能槽、答题弹层与直播答题四套系统要拼在一起，需自建战斗框架",
+   "art": "521MB，全 3D 角色与场景，卡池角色逐个建模，立绘与模型两套资产",
+   "anim": "必杀演出、受击顿帧、全屏特效与震屏，动作表现是主要工作量",
+   "logic": "10 万题库、8 大类、4 种题型（四选一/○×/排序/填空），题库本身就是内容工程",
+   "data": "角色养成、卡池与排位分段三条线",
+   "server": "魔塔杯全国排位赛与 Live Quiz 多人同场，强联网",
+   "audio": "主线全语音加定制配乐，521MB 里有相当比例是语音"
+  },
+  "asset_notes": "521MB 里 3D 角色与语音占大头；10 万条题库是远超美术的内容资产，不是一次外包能补齐的，也是这款产品最难复制的部分",
+  "notes": "COLOPL 旗下 STAR STUDIOS 开发、COLOPL 发行，与《魔法使いと黒猫のウィズ》同一世界观（维兹变猫、妹妹维洛接棒攻略魔塔）；2026-12-01 上线，日区 3.83 分 214 条评分",
+  "cost_score": 4.12,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "点屏幕普攻积攒技能槽，槽满弹出限时问答（○×、四选一、排序、填空），答对即放必杀清场；答得越快越准，伤害与连击越高。",
+  "highlights": [
+   "答对的瞬间不是加一个伤害数字，而是整段必杀演出，知识直接兑换成画面，这是它和普通答题游戏的分水岭",
+   "连续正解有额外加成（截图显示「3 連続正解」），把答题从单题对错变成连击节奏",
+   "动作被压到「点一下」的强度，不擅长动作的答题玩家也能打出高伤害，门槛被刻意放低",
+   "魔塔杯按答题速度与正确率排名，把单机答题接上全国比较，答题有了社交货币"
+  ],
+  "innovations": "把技能槽当作答题的触发器而不是资源条：输出上限由知识决定，动作只负责攒槽。这条耦合在答题品类里少见，也是它敢叫「问答动作 RPG」的底气",
+  "target_user": "日本 20-40 岁答题节目受众，加黑猫维兹系列老玩家",
+  "monetization": "免费下载 + IAP（角色卡池、体力、复活），典型日系抽卡结构",
+  "lifecycle": "长线运营，靠题库更新、卡池轮换与魔塔杯赛季"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "3D 动作、全语音、10 万题库，任意一项都不是小游戏团队能补的；IP 与题库都在 COLOPL 手里，除了机制层几乎没有可带走的资产。首周 214 条评分 3.83 分，说明连原作的动作与答题耦合都还在磨合。",
+  "suggestions": [
+   "只取「攻击积槽→限时答题→答对放大招」的耦合，做 2D 单局：答对一次放一次技能，答错扣血",
+   "题库换成自有垂类（业务知识、行业题库），把十万题压到 2000 题以内做活动副本",
+   "必杀演出用 2D 立绘 cut-in 替代 3D 动画，成本直接降一个量级"
+  ],
+  "risks": [
+   "题库是内容资产，量不够会被玩家立刻感知（重复题），补题成本被低估",
+   "黑猫维兹的角色与设定不可用，题材必须自建",
+   "答题加动作的双重要求会筛掉一部分纯休闲用户"
+  ],
+  "effort": "不建议投入（若只做 2D 答题战斗壳，25–35 人日）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "答题的「我会」快感是零学习成本的，看到题就知道自己会不会，答对瞬间直接被奖励，不需要练操作"
+    },
+    {
+     "lens": "用户",
+     "text": "把知识换成伤害，让「懂行」这件事在游戏里有价格；换成我们的业务知识，老用户会有额外的优越感"
+    },
+    {
+     "lens": "业务",
+     "text": "机制层可拆：技能槽、限时答题、必杀演出三件套不依赖 IP 与 3D，2D 就能成立"
+    },
+    {
+     "lens": "业务",
+     "text": "我们手里有现成的题库型内容（业务知识、活动问答），缺的正是把答题变成「有反馈的战斗」的那一层"
+    }
+   ],
+   "how": [
+    "做一版 2D 答题战斗副本：普攻积槽、槽满出题、答对放技能，先上 50 题灰度，看单局时长与重玩率",
+    "把题库接成可配置后台（题干/选项/答案/难度），用一周验证出题成本与玩家正确率分布"
+   ],
+   "gain": [
+    "把现有题库内容变成可玩的战斗，内容复用率直接提升",
+    "拿到「答题即输出」的组件，可挂到任意有知识属性的活动里",
+    "明确不碰 3D 动作与全语音，省掉一个量级的预算",
+    "用连击正解验证「答得越准伤害越高」，为其他玩法提供正反馈节奏参考"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "COLOPL 自研自发，STAR STUDIOS 是自家工作室，没有代理或联运入口",
+    "核心资产是 10 万题库与黑猫维兹 IP，都不对外授权"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "企业培训答题",
+     "how": "把「答对放必杀」改成「答对推进剧情关卡」，错题自动进复习队列"
+    },
+    {
+     "scene": "品牌知识竞赛",
+     "how": "魔塔杯改成本品牌用户的限时排位，题目换成产品知识"
+    }
+   ]
+  },
+  "summary": "十万题库加 3D 动作，只可取「答对才出伤害」"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/74/b3/d574b3b1-2166-bfaf-906c-97f9b31f0277/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/dc/d9/98dcd96b-6126-9637-64d8-819daec7604a/1320_2868_01.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7b/4d/6b7b4d16-7d75-aa72-a203-8643b54a15fe/1320_2868_02.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/b8/55/e7b8557a-dd04-3f0f-9387-f66aef1a40ca/1320_2868_04.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/6e/7b/2b6e7b4d-3226-30a6-27f2-67a63383a902/1320_2868_10.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/81/d2/7881d269-65b7-3fd5-7c5e-3381ceb122d3/1320_2868_08.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/5b/6b/9a5b6b7d-4c5a-9fd5-25be-389a323078df/1320_2868_03.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a3/28/a8a32801-5f5a-08de-b19d-4e7f31b0374d/1320_2868_06.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/a0/61/3ca061c2-23a4-397b-6c16-03d305b0b978/1320_2868_05.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c9/c2/d0c9c2b9-0413-655f-6111-a901ad09d722/1320_2868_09.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/28/09/602809a9-c67b-fb8b-69b7-c47d95d3f2d4/2064_2752_01.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/1f/58/1f1f58a4-fee6-a8fc-56e0-f5784bed9aad/2064_2752_02.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3a/9f/f23a9fa5-970f-964b-8aa7-10c0c33444dc/2064_2752_04.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/11/3e/2c113ee0-3a22-cc4b-395c-c402d72bf15d/2064_2752_10.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3e/68/4d3e6887-55b6-bce9-0137-fed0af19c56a/2064_2752_08.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 14"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/16/b3/0416b34e-e1ae-541c-7dfc-774ee191f37d/2064_2752_03.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 15"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/56/e0/d056e099-8a8e-15c3-89a4-7a7bbba18820/2064_2752_06.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 16"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/78/8d/8d788d43-50bc-358c-f3ed-22e5006e4c9b/2064_2752_05.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 17"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/0b/3a/b50b3ae6-a294-a36e-ae9f-93272357df34/2064_2752_09.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 18"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "2026-12-01 日区上线、v1.0.3、521MB、3.83 分 214 条评分，12-04 免费榜第 8（最高第 3）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "战斗为实时问答动作：点按攻击积攒技能槽，槽满触发答题，答对放必杀；题库超 10 万、8 大类、4 种题型",
+   "level": "confirmed"
+  },
+  {
+   "claim": "魔塔杯为定期排位赛，另有直播形式的多人在线答题",
+   "level": "confirmed"
+  },
+  {
+   "claim": "与黑猫维兹同一世界观，由 COLOPL 旗下 STAR STUDIOS 开发",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity，未找到官方说明",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6761871323",
+  "https://wiz-generation.com/",
+  "https://gnn.gamer.com.tw/detail.php?sn=310466",
+  "https://www.gameapps.hk/news/70854"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（赛璐珞渲染）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "クイズアクションRPG ウィズジェネレーション",
+  "country": "jp",
+  "track_id": 6761871323,
+  "seller": "COLOPL, Inc.",
+  "genres": [
+   "ゲーム",
+   "ロールプレイング",
+   "教育",
+   "トリビア"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/74/b3/d574b3b1-2166-bfaf-906c-97f9b31f0277/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/dc/d9/98dcd96b-6126-9637-64d8-819daec7604a/1320_2868_01.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/7b/4d/6b7b4d16-7d75-aa72-a203-8643b54a15fe/1320_2868_02.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/b8/55/e7b8557a-dd04-3f0f-9387-f66aef1a40ca/1320_2868_04.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/6e/7b/2b6e7b4d-3226-30a6-27f2-67a63383a902/1320_2868_10.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/81/d2/7881d269-65b7-3fd5-7c5e-3381ceb122d3/1320_2868_08.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/5b/6b/9a5b6b7d-4c5a-9fd5-25be-389a323078df/1320_2868_03.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/a3/28/a8a32801-5f5a-08de-b19d-4e7f31b0374d/1320_2868_06.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/a0/61/3ca061c2-23a4-397b-6c16-03d305b0b978/1320_2868_05.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c9/c2/d0c9c2b9-0413-655f-6111-a901ad09d722/1320_2868_09.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/28/09/602809a9-c67b-fb8b-69b7-c47d95d3f2d4/2064_2752_01.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/1f/58/1f1f58a4-fee6-a8fc-56e0-f5784bed9aad/2064_2752_02.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3a/9f/f23a9fa5-970f-964b-8aa7-10c0c33444dc/2064_2752_04.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/11/3e/2c113ee0-3a22-cc4b-395c-c402d72bf15d/2064_2752_10.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3e/68/4d3e6887-55b6-bce9-0137-fed0af19c56a/2064_2752_08.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/16/b3/0416b34e-e1ae-541c-7dfc-774ee191f37d/2064_2752_03.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/56/e0/d056e099-8a8e-15c3-89a4-7a7bbba18820/2064_2752_06.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/78/8d/8d788d43-50bc-358c-f3ed-22e5006e4c9b/2064_2752_05.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/0b/3a/b50b3ae6-a294-a36e-ae9f-93272357df34/2064_2752_09.png/626x1112bb.jpg"
+  ],
+  "description": "≪こんな方にオススメ！≫\n・自分の知識を駆使して、ゲームで「無双」してみたい方\n・クイズ番組を観るのが好きで、ついつい自分も答えてしまう方\n・周回や複雑なアクション操作は苦手だけど、すっきり爽快なバトルを味わいたい方\n・友達や全国の仲間と、オンラインで知恵を出し合ってお祭り騒ぎを楽しみたい方\n・魅力的なキャラクターたちと王道ファンタジーの世界を大冒険したい方\n\n≪本作の特徴≫\n①あなたの知識がド派手な一撃に変わる！新バトル！\n本作のバトルは、プレイヤーの「知識」が必殺のアクションそのものとなる、「リアルタイム・クイズアクションバトル」です。タップで攻撃を与えると「スキルゲージ」が充填され、ゲージが最大になると「クイズ」が発動します。表示された問題に素早く正確に解答することで、超ド派手な必殺アクションで敵の群れをなぎ倒します。「アクションゲームは苦手だけどクイズは得意」というクイズファンの方にも爽快にプレイしていただける、絶妙なゲームバランスを実現しています。\n\n② 直感操作で答えやすい！出題される問題数は驚異の「10万問」以上！\n出題されるクイズには「雑学」「エンタメ」「スポーツ」「ライフスタイル」など全8ジャンル、出題形式も「4択」「○×」といった王道のものから「並び替え」「穴埋め」といったものまで、飽きのこない多彩なクイズ形式を用意。その数なんと10万問以上！ あらゆる角度からプレイヤーの知的好奇心を刺激し続けます。\n\n③ 全国のライバルと\"クイズ力\"を競い合うトーナメント「魔塔杯」\n知力の限界に挑むトーナメントイベント「魔塔杯（まとうはい）」を定期開催。全国のプレイヤーとクイズの解答速度・正確性を競い合い上位を目指す、手に汗握るランキング戦が楽しめます。\n\n④ クイズ番組さながらの臨場感！「生配信ライブクイズ」\n本作では、最新鋭のライブ配信テクノロジーによるプレイヤー同時参加型の生配信クイズコンテンツを定期開催。テレビのクイズ番組の解答者になったかのような\"ライブクイズ体験\"が味わえます。\n\n≪あらすじ≫\n魔導学園で学ぶ学生魔導士・ウィロウ。\n彼女の憧れは、学園教師にして大陸屈指の天才魔導士――姉・ウィズ。\nやがて姉であるウィズは、制覇すればどんな願いでも叶えるという《魔塔》の挑戦者に選ばれるが、\nその旅立ちを阻むように２人の前に謎の魔女が襲来。\n妹を守った代償に、ウィズは猫の姿へと変えられてしまう――。\n\n姉を人間の姿に戻すため、ウィロウは姉の代わりとなり仲間と共に魔塔へ挑む。\n彼女たちを待つ真実とは。\n\n願いと魂を懸けた、魔塔攻略の大冒険が幕を開ける！\n\n≪出演声優≫\n加隈 亜衣\n黒沢 ともよ\n榎木 淳弥\n諏訪 彩花\n花守 ゆみり\n田中 沙耶\n宮本 侑芽\n田邊 幸輔\n須藤 叶希\n山口 愛\n一宮 麗\n木村 良平\n松田 利冴\n生田 輝\n\n-順不同-\n\n≪音楽≫\nKOHTA YAMAMOTO\n\n≪開発≫\nSTAR STUDIOS\n\n◆ 公式サイト： http://wiz-generation.com/\n◆ 公式X： https://x.com/wizgeneration\n◆ 公式LINE：https://lin.ee/QllgP0n\n\n©COLOPL, Inc. STAR STUDIOS",
+  "release_notes": "不具合を修正しました。",
+  "file_size_bytes": 546491392,
+  "min_os": "17.0",
+  "version": "1.0.3",
+  "release_date": "2026-11-30",
+  "rating": 3.78571,
+  "rating_count": 280,
+  "price": "無料",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/jp/app/%E3%82%AF%E3%82%A4%E3%82%BA%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3rpg-%E3%82%A6%E3%82%A3%E3%82%BA%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/id6761871323?uo=4",
+  "fetched_at": "2026-12-04T12:12:13+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "クイズアクションRPG_ウィズジェネレーション_3a21f1"
+}
