@@ -1,0 +1,768 @@
+{
+  "date": "2026-12-04",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 3,
+          "name": "沉浸式清洁达人",
+          "category": "其他",
+          "category_rank": 1,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "深圳市时间坊贸易有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx58e7a262b5afa0af",
+          "publisher_id": 20192362
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "沉浸式清洁达人",
+          "category": "其他",
+          "category_rank": 1,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "深圳市时间坊贸易有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx58e7a262b5afa0af",
+          "publisher_id": 20192362
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [
+        {
+          "rank": 5,
+          "name": "镇魂街：破晓",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "回合",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxccc0521829fdcecb",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "武侠大明星",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "海南盛昌网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx9c4c2f5f1909e182",
+          "publisher_id": 20182323
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 5,
+          "name": "镇魂街：破晓",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "回合",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxccc0521829fdcecb",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 15,
+          "name": "老司机花式停车",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx5e36bac805f6aa48",
+          "publisher_id": 20002391
+        }
+      ],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "老司机花式停车",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx5e36bac805f6aa48",
+          "publisher_id": 20002391
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "下局要起飞",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2a395c84b45c2b2707",
+          "publisher_id": 20192350
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 2,
+          "name": "脑洞叠叠乐解谜",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte8b49e0976d0c3bc02",
+          "publisher_id": 20302300
+        }
+      ],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "百变魔方益智",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt07d9716498e19fb3",
+          "publisher_id": 20242611
+        },
+        {
+          "rank": 18,
+          "name": "象棋达人",
+          "category": "象棋",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市一锋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt8ae7fc5a15ddafbd",
+          "publisher_id": 20242356
+        },
+        {
+          "rank": 19,
+          "name": "天天台球",
+          "category": "体育竞技",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京喜云网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta3fdd5403cf7dc6f02",
+          "publisher_id": 20242352
+        },
+        {
+          "rank": 20,
+          "name": "奔奔王国",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "福州点点松禾科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda07acba4509937007",
+          "publisher_id": 20243810
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "脑洞叠叠乐解谜",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte8b49e0976d0c3bc02",
+          "publisher_id": 20302300
+        },
+        {
+          "rank": 6,
+          "name": "下局要起飞",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2a395c84b45c2b2707",
+          "publisher_id": 20192350
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "欢乐战三国",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南哎呦互娱网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttacb7da0a33bf499507",
+          "publisher_id": 20243428
+        },
+        {
+          "rank": 20,
+          "name": "次神光之觉醒",
+          "category": "放置挂机",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京雪境科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf50b83b66a377fc402",
+          "publisher_id": 20242348
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "九州凡仙录",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt1e5068ed8028951b07",
+          "publisher_id": 20192379
+        },
+        {
+          "rank": 12,
+          "name": "鸡蛋工厂",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门年年有游信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt447532c8da10da7202",
+          "publisher_id": 20302638
+        },
+        {
+          "rank": 14,
+          "name": "神泣大陆",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海趣侬网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfe4b88f660360f1e02",
+          "publisher_id": 20242364
+        },
+        {
+          "rank": 19,
+          "name": "神箭逃脱",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市青澜舟行网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt56f92044c882d9d102",
+          "publisher_id": 20302540
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 3,
+          "name": "九霄仙府",
+          "category": "1",
+          "category_rank": 3,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海灵梧科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt411537a8df6c88b807",
+          "publisher_id": 20302740
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 3,
+          "name": "九霄仙府",
+          "category": "1",
+          "category_rank": 3,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海灵梧科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt411537a8df6c88b807",
+          "publisher_id": 20302740
+        },
+        {
+          "rank": 12,
+          "name": "鸡蛋工厂",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门年年有游信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt447532c8da10da7202",
+          "publisher_id": 20302638
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 0,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "九霄仙府",
+          "category": "1",
+          "category_rank": 3,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海灵梧科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt411537a8df6c88b807",
+          "publisher_id": 20302740
+        },
+        {
+          "rank": 4,
+          "name": "九州凡仙录",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt1e5068ed8028951b07",
+          "publisher_id": 20192379
+        },
+        {
+          "rank": 12,
+          "name": "鸡蛋工厂",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门年年有游信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt447532c8da10da7202",
+          "publisher_id": 20302638
+        },
+        {
+          "rank": 14,
+          "name": "神泣大陆",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海趣侬网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfe4b88f660360f1e02",
+          "publisher_id": 20242364
+        },
+        {
+          "rank": 19,
+          "name": "神箭逃脱",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市青澜舟行网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt56f92044c882d9d102",
+          "publisher_id": 20302540
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 1,
+          "name": "不完全燃烧",
+          "publisher": "库洛游戏",
+          "category": "二次元",
+          "subcategory": "ARPG、多人联机、动作"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "芙娅之魂",
+          "publisher": "方尖碑",
+          "category": "魂系",
+          "subcategory": "硬核、开放世界、角色扮演"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 1,
+          "name": "不完全燃烧",
+          "publisher": "库洛游戏",
+          "category": "二次元",
+          "subcategory": "ARPG、多人联机、动作"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 1,
+          "name": "不完全燃烧",
+          "publisher": "库洛游戏",
+          "category": "二次元",
+          "subcategory": "ARPG、多人联机、动作"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 17,
+          "name": "BALL x PIT",
+          "publisher": "Devolver",
+          "category": "Games",
+          "app_id": "6738703497",
+          "url": "https://apps.apple.com/us/app/ball-x-pit/id6738703497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite. B"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "Word Tiles - Relaxing Puzzle",
+          "publisher": "Agave Games",
+          "category": "Games",
+          "app_id": "6783815362",
+          "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/30/bb/2e30bbc3-c7bd-ff6f-5fd2-9a7b12f18b4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Word Tiles is a relaxing word game designed for everyone!\n\nConnect the letter ti"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 17,
+          "name": "BALL x PIT",
+          "publisher": "Devolver",
+          "category": "Games",
+          "app_id": "6738703497",
+          "url": "https://apps.apple.com/us/app/ball-x-pit/id6738703497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite. B"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 17,
+          "name": "BALL x PIT",
+          "publisher": "Devolver",
+          "category": "Games",
+          "app_id": "6738703497",
+          "url": "https://apps.apple.com/us/app/ball-x-pit/id6738703497?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite. B"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "拾全拾美-匣间拾趣",
+          "publisher": "铂川 鲁",
+          "category": "游戏",
+          "app_id": "6839106390",
+          "url": "https://apps.apple.com/cn/app/%E6%8B%BE%E5%85%A8%E6%8B%BE%E7%BE%8E-%E5%8C%A3%E9%97%B4%E6%8B%BE%E8%B6%A3/id6839106390?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/15/a5/3e15a5b6-8716-9c9f-75cc-09e86dfe543b/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇角落藏着一间快要打烊的旧物小铺，店主收集了许许多多细碎美好的小物件：鎏金碎光、轻盈羽毛、剔透宝石、旧书签与花瓣。每一件小东西都藏着一段温柔时光，只是近日一阵"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 13,
+          "name": "Dream Road: Online",
+          "publisher": "Bellum Games LLC",
+          "category": "游戏",
+          "app_id": "6741928115",
+          "url": "https://apps.apple.com/cn/app/dream-road-online/id6741928115?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/21/22/0c2122a8-c275-01a0-3d9d-ad6131895d60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "在《Dream Road：Online》游戏中，你将沉浸在一个超写实的世界中，体验真正的街头赛车手的感觉，尽享自由与肾上腺素飙升的快感。与好友一起在城市街道和高"
+        },
+        {
+          "rank": 17,
+          "name": "贪吃蛇大作战®",
+          "publisher": "Wuhan Weipai Network Technology Co., Ltd.",
+          "category": "游戏",
+          "app_id": "1120536875",
+          "url": "https://apps.apple.com/cn/app/%E8%B4%AA%E5%90%83%E8%9B%87%E5%A4%A7%E4%BD%9C%E6%88%98/id1120536875?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/a4/6d/aea46db9-b6b1-c6b4-c9a6-243472c22147/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "这是一款超好玩的休闲竞技游戏，不仅比拼手速，更考验你的策略！在贪吃蛇大作战的世界中，每个人在初始都化身为一条小蛇，通过不断努力变得越来越长，最终制霸一方！\n\n游"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 16,
+          "name": "拾全拾美-匣间拾趣",
+          "publisher": "铂川 鲁",
+          "category": "游戏",
+          "app_id": "6839106390",
+          "url": "https://apps.apple.com/cn/app/%E6%8B%BE%E5%85%A8%E6%8B%BE%E7%BE%8E-%E5%8C%A3%E9%97%B4%E6%8B%BE%E8%B6%A3/id6839106390?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/15/a5/3e15a5b6-8716-9c9f-75cc-09e86dfe543b/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇角落藏着一间快要打烊的旧物小铺，店主收集了许许多多细碎美好的小物件：鎏金碎光、轻盈羽毛、剔透宝石、旧书签与花瓣。每一件小东西都藏着一段温柔时光，只是近日一阵"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "拾全拾美-匣间拾趣",
+          "publisher": "铂川 鲁",
+          "category": "游戏",
+          "app_id": "6839106390",
+          "url": "https://apps.apple.com/cn/app/%E6%8B%BE%E5%85%A8%E6%8B%BE%E7%BE%8E-%E5%8C%A3%E9%97%B4%E6%8B%BE%E8%B6%A3/id6839106390?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/15/a5/3e15a5b6-8716-9c9f-75cc-09e86dfe543b/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇角落藏着一间快要打烊的旧物小铺，店主收集了许许多多细碎美好的小物件：鎏金碎光、轻盈羽毛、剔透宝石、旧书签与花瓣。每一件小东西都藏着一段温柔时光，只是近日一阵"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "コールサイン - KEDR",
+          "publisher": "GENMUGAME CO., LTD.",
+          "category": "ゲーム",
+          "app_id": "6804906573",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%B3-kedr/id6804906573?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/b1/3d/2eb13dff-39cc-86c5-8c86-884758263374/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「ミレニアム」時代へようこそ。人類が宇宙へ踏み出して50周年――我らは今、ケモ耳の民が暮らす異星へと旅立つ。\n\n地球は黄金時代のまどろみの中にあった。それでも夜"
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 19,
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD",
+          "category": "ゲーム",
+          "app_id": "6740699102",
+          "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 14,
+          "name": "eFootball™",
+          "publisher": "KONAMI",
+          "category": "ゲーム",
+          "app_id": "1117270703",
+          "url": "https://apps.apple.com/jp/app/efootball/id1117270703?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/cc/aa/97ccaaa3-07e6-e386-482a-d50dd4f5a6bd/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "精細なグラフィックとリアルな操作性の本格サッカーアクションゲーム。\n世界中のクラブ・代表チームの現役選手やレジェンドを獲得・育成し、自由に編成したあなただけのチ"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "コールサイン - KEDR",
+          "publisher": "GENMUGAME CO., LTD.",
+          "category": "ゲーム",
+          "app_id": "6804906573",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%B3-kedr/id6804906573?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/b1/3d/2eb13dff-39cc-86c5-8c86-884758263374/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「ミレニアム」時代へようこそ。人類が宇宙へ踏み出して50周年――我らは今、ケモ耳の民が暮らす異星へと旅立つ。\n\n地球は黄金時代のまどろみの中にあった。それでも夜"
+        },
+        {
+          "rank": 19,
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD",
+          "category": "ゲーム",
+          "app_id": "6740699102",
+          "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "コールサイン - KEDR",
+          "publisher": "GENMUGAME CO., LTD.",
+          "category": "ゲーム",
+          "app_id": "6804906573",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%B3-kedr/id6804906573?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/b1/3d/2eb13dff-39cc-86c5-8c86-884758263374/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「ミレニアム」時代へようこそ。人類が宇宙へ踏み出して50周年――我らは今、ケモ耳の民が暮らす異星へと旅立つ。\n\n地球は黄金時代のまどろみの中にあった。それでも夜"
+        },
+        {
+          "rank": 19,
+          "name": "Hole It 3D",
+          "publisher": "SUPERSONIC STUDIOS LTD",
+          "category": "ゲーム",
+          "app_id": "6740699102",
+          "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
