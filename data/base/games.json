@@ -17,27 +17,27 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 125,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 126,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
@@ -70,27 +70,27 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 3,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 29,
-          "appearances": 141,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 142,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 12,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -134,11 +134,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 5,
-          "appearances": 150,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 151,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
@@ -164,27 +164,27 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 6,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 4,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
@@ -292,11 +292,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 9,
-          "appearances": 144,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 145,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
@@ -324,11 +324,11 @@
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 8,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -363,11 +363,11 @@
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-02",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 12,
-          "appearances": 149,
-          "_last_day_counted": "2026-12-02"
+          "appearances": 150,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -469,27 +469,27 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 18,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 7,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 9,
           "first_rank": 28,
-          "appearances": 123,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 124,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -561,11 +561,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 17,
-          "appearances": 126,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 127,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-06-30",
@@ -591,11 +591,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 18,
-          "appearances": 101,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 102,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
@@ -657,11 +657,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 20,
-          "appearances": 106,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 107,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
@@ -717,27 +717,27 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 3,
-          "appearances": 150,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 151,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 16,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 13,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -808,7 +808,8 @@
       "first_seen_anywhere": "2026-06-29",
       "categories": [
         "休闲",
-        "1"
+        "1",
+        "塔防"
       ],
       "publishers": [
         "广州颂悦信息技术有限公司"
@@ -816,11 +817,11 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 5,
-          "appearances": 124,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 125,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -840,11 +841,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-02",
-          "best_rank": 7,
+          "last_seen": "2026-12-05",
+          "best_rank": 5,
           "first_rank": 24,
-          "appearances": 72,
-          "_last_day_counted": "2026-12-02"
+          "appearances": 73,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -862,19 +863,19 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 6,
-          "appearances": 149,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 150,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 4,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
@@ -908,11 +909,11 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 7,
-          "appearances": 139,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 140,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
@@ -957,19 +958,19 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 8,
-          "appearances": 125,
-          "_last_day_counted": "2026-12-03"
+          "appearances": 126,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 9,
-          "appearances": 138,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 139,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1011,11 +1012,11 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 9,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
@@ -1056,19 +1057,19 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 10,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 5,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1112,11 +1113,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 128,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 129,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1192,11 +1193,11 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 13,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
@@ -1390,27 +1391,27 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 3,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
@@ -1470,11 +1471,11 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 7,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1498,11 +1499,11 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 9,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1707,19 +1708,19 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 15,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 73,
-          "appearances": 146,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 147,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -1737,11 +1738,11 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 16,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1820,11 +1821,11 @@
       "board_history": {
         "wx/畅玩榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 18,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -1966,11 +1967,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 10,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -2031,19 +2032,19 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 8,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 8,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -2055,11 +2056,11 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 22,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -2116,19 +2117,19 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 11,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 14,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-06-30",
@@ -2140,11 +2141,11 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 26,
-          "appearances": 150,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 151,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -2219,11 +2220,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 15,
-          "appearances": 136,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 137,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -2304,11 +2305,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 19,
-          "appearances": 152,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 153,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
@@ -2491,11 +2492,11 @@
       "board_history": {
         "douyin/畅销榜": {
           "first_seen": "2026-06-29",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 17,
-          "appearances": 108,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 109,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
@@ -3036,11 +3037,11 @@
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-11-29",
+          "last_seen": "2026-12-05",
           "best_rank": 11,
           "first_rank": 34,
-          "appearances": 102,
-          "_last_day_counted": "2026-11-29"
+          "appearances": 103,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
@@ -3587,11 +3588,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-09-07",
-          "best_rank": 31,
+          "last_seen": "2026-12-05",
+          "best_rank": 20,
           "first_rank": 39,
-          "appearances": 54,
-          "_last_day_counted": "2026-09-07"
+          "appearances": 55,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -4319,27 +4320,27 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-11-08",
+          "last_seen": "2026-12-05",
           "best_rank": 17,
           "first_rank": 45,
-          "appearances": 61,
-          "_last_day_counted": "2026-11-08"
+          "appearances": 62,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 32,
-          "appearances": 149,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 150,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 28,
-          "appearances": 150,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 151,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
@@ -4716,11 +4717,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 23,
-          "appearances": 151,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 152,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-07-26",
@@ -4754,19 +4755,19 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-10-10",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 31,
-          "appearances": 62,
-          "_last_day_counted": "2026-10-10"
+          "appearances": 63,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 9,
           "first_rank": 94,
-          "appearances": 63,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 64,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-07-19",
@@ -7473,11 +7474,11 @@
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 5,
-          "appearances": 64,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 65,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -8186,11 +8187,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 29,
-          "appearances": 146,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 147,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-07-01",
@@ -8823,11 +8824,11 @@
       "board_history": {
         "douyin/畅销榜": {
           "first_seen": "2026-06-30",
-          "last_seen": "2026-12-02",
+          "last_seen": "2026-12-05",
           "best_rank": 11,
           "first_rank": 50,
-          "appearances": 73,
-          "_last_day_counted": "2026-12-02"
+          "appearances": 74,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-09-03",
@@ -15973,11 +15974,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 6,
-          "appearances": 148,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 149,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -16062,11 +16063,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 10,
-          "appearances": 70,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 71,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -16429,11 +16430,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 27,
-          "appearances": 41,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 42,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -16449,11 +16450,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 28,
-          "appearances": 42,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 43,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -16777,11 +16778,11 @@
         },
         "ios/国区免费榜": {
           "first_seen": "2026-11-24",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 10,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 11,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -16877,11 +16878,11 @@
         },
         "ios/国区免费榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -17535,11 +17536,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 80,
-          "appearances": 30,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 31,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -17702,11 +17703,11 @@
         },
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 15,
-          "appearances": 6,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 7,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -17860,11 +17861,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 92,
-          "appearances": 92,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 93,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -18036,7 +18037,8 @@
       "name": "代号：Lovania",
       "first_seen_anywhere": "2026-07-06",
       "categories": [
-        "治愈"
+        "治愈",
+        "模拟经营"
       ],
       "publishers": [
         "沐瞳"
@@ -18044,11 +18046,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-06",
-          "last_seen": "2026-08-20",
-          "best_rank": 61,
+          "last_seen": "2026-12-05",
+          "best_rank": 7,
           "first_rank": 100,
-          "appearances": 11,
-          "_last_day_counted": "2026-08-20"
+          "appearances": 12,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -19371,11 +19373,11 @@
         },
         "douyin/畅销榜": {
           "first_seen": "2026-07-23",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 88,
-          "appearances": 127,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 128,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/热门榜": {
           "first_seen": "2026-08-10",
@@ -20896,11 +20898,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-07-10",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 96,
-          "appearances": 8,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 9,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -24790,11 +24792,13 @@
       "first_seen_anywhere": "2026-07-16",
       "categories": [
         "宠物",
-        "游戏"
+        "游戏",
+        "1"
       ],
       "publishers": [
         "莉莉丝游戏",
-        "上海莉莉丝计算机"
+        "上海莉莉丝计算机",
+        "上海莉莉丝计算机技术有限公司"
       ],
       "board_history": {
         "taptap/预约榜": {
@@ -24812,6 +24816,13 @@
           "first_rank": 5,
           "appearances": 19,
           "_last_day_counted": "2026-09-23"
+        },
+        "douyin/新游榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 2,
+          "first_rank": 2,
+          "appearances": 1
         }
       }
     },
@@ -32604,19 +32615,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-07-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 96,
-          "appearances": 121,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 122,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-08-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 37,
-          "appearances": 118,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 119,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
@@ -34358,11 +34369,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-08-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 14,
-          "appearances": 117,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 118,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -39246,11 +39257,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-08-10",
-          "last_seen": "2026-11-18",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 54,
-          "appearances": 3,
-          "_last_day_counted": "2026-11-18"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -41755,19 +41766,19 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 6,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -41813,19 +41824,19 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 3,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -41841,11 +41852,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 4,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -41870,19 +41881,19 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 5,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 2,
-          "appearances": 62,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 63,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -41907,11 +41918,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 6,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -41935,11 +41946,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 7,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -41964,11 +41975,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 8,
-          "appearances": 60,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 61,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -42086,11 +42097,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 12,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -42106,11 +42117,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 13,
-          "appearances": 99,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 100,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -42394,11 +42405,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 14,
           "first_rank": 23,
-          "appearances": 57,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 58,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -42693,11 +42704,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 34,
-          "appearances": 36,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 37,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -43457,11 +43468,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
-          "best_rank": 4,
+          "last_seen": "2026-12-05",
+          "best_rank": 3,
           "first_rank": 63,
-          "appearances": 71,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 72,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44411,11 +44422,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44431,11 +44442,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 3,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44451,11 +44462,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 4,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44471,11 +44482,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 6,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44511,11 +44522,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 9,
-          "appearances": 103,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 104,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44551,11 +44562,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 11,
-          "appearances": 70,
-          "_last_day_counted": "2026-12-03"
+          "appearances": 71,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44571,11 +44582,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 13,
-          "appearances": 105,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 106,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44611,11 +44622,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 15,
-          "appearances": 96,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 97,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44751,11 +44762,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 9,
           "first_rank": 23,
-          "appearances": 73,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 74,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -44931,11 +44942,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-11-30",
+          "last_seen": "2026-12-05",
           "best_rank": 18,
           "first_rank": 33,
-          "appearances": 27,
-          "_last_day_counted": "2026-11-30"
+          "appearances": 28,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -46561,11 +46572,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-12-04",
-          "best_rank": 14,
+          "last_seen": "2026-12-05",
+          "best_rank": 11,
           "first_rank": 39,
-          "appearances": 25,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 26,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-08-21",
@@ -46829,11 +46840,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-08-21",
-          "last_seen": "2026-11-30",
+          "last_seen": "2026-12-05",
           "best_rank": 12,
           "first_rank": 53,
-          "appearances": 28,
-          "_last_day_counted": "2026-11-30"
+          "appearances": 29,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -49072,11 +49083,11 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-08-22",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 15,
           "first_rank": 91,
-          "appearances": 28,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 29,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/新游榜": {
           "first_seen": "2026-10-23",
@@ -51032,11 +51043,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-08-22",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 95,
-          "appearances": 40,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 41,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -55712,11 +55723,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-08-27",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 77,
-          "appearances": 69,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 70,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -56549,11 +56560,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-08-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 77,
-          "appearances": 34,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 35,
+          "_last_day_counted": "2026-12-05"
         },
         "android/美区免费榜": {
           "first_seen": "2026-10-19",
@@ -58949,11 +58960,11 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-11-25",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 7,
-          "appearances": 9,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 10,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -61001,11 +61012,11 @@
         },
         "ios/美区免费榜": {
           "first_seen": "2026-09-08",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 21,
-          "appearances": 87,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 88,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-09-08",
@@ -61457,10 +61468,11 @@
         },
         "douyin/新游榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 3,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -61514,19 +61526,19 @@
         },
         "douyin/热门榜": {
           "first_seen": "2026-09-09",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 18,
-          "appearances": 40,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 41,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-10-01",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 9,
           "first_rank": 20,
-          "appearances": 44,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 45,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -66420,19 +66432,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-09-21",
-          "last_seen": "2026-10-06",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 15,
-          "appearances": 16,
-          "_last_day_counted": "2026-10-06"
+          "appearances": 17,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-09-25",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 18,
-          "appearances": 70,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 71,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -69403,11 +69415,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-10-10",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 15,
-          "appearances": 55,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 56,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-10-16",
@@ -69427,11 +69439,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-10-20",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 18,
-          "appearances": 45,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 46,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -70672,35 +70684,35 @@
         },
         "douyin/热门榜": {
           "first_seen": "2026-11-11",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 15,
-          "appearances": 20,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 21,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/人气榜": {
           "first_seen": "2026-11-17",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 19,
-          "appearances": 15,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 16,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-11-18",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 18,
-          "appearances": 12,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 13,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅销榜": {
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-04",
-          "best_rank": 12,
+          "last_seen": "2026-12-05",
+          "best_rank": 11,
           "first_rank": 19,
-          "appearances": 13,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 14,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -71761,19 +71773,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-10-23",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 5,
-          "appearances": 37,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 38,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-10-24",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 8,
-          "appearances": 41,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 42,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -72835,11 +72847,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 13,
           "first_rank": 18,
-          "appearances": 32,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 33,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -73153,11 +73165,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-10-30",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 10,
-          "appearances": 9,
-          "_last_day_counted": "2026-12-03"
+          "appearances": 10,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -73174,19 +73186,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-10-31",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 9,
-          "appearances": 34,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 35,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-01",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 8,
-          "appearances": 33,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 34,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -73942,11 +73954,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-05",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 8,
-          "appearances": 29,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 30,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -73982,11 +73994,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-11-05",
-          "last_seen": "2026-11-30",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 17,
-          "appearances": 3,
-          "_last_day_counted": "2026-11-30"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -74823,11 +74835,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 13,
-          "appearances": 22,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 23,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -75362,11 +75374,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 4,
-          "appearances": 22,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 23,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -75561,11 +75573,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 5,
-          "appearances": 21,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 22,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -76154,11 +76166,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-11-17",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 16,
-          "appearances": 15,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 16,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -76192,19 +76204,19 @@
         },
         "wx/畅销榜": {
           "first_seen": "2026-11-27",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 6,
           "first_rank": 17,
-          "appearances": 6,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 7,
+          "_last_day_counted": "2026-12-05"
         },
         "douyin/畅销榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 18,
           "first_rank": 18,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -76509,11 +76521,11 @@
       "board_history": {
         "ios/国区免费榜": {
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 11,
-          "appearances": 15,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 16,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -77255,11 +77267,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-26",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 19,
-          "appearances": 8,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 9,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -77295,11 +77307,11 @@
       "board_history": {
         "douyin/热门榜": {
           "first_seen": "2026-11-24",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 11,
           "first_rank": 12,
-          "appearances": 7,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 8,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -77395,11 +77407,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-11-24",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 7,
-          "appearances": 10,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 11,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-11-24",
@@ -77470,11 +77482,11 @@
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-27",
-          "last_seen": "2026-12-02",
+          "last_seen": "2026-12-05",
           "best_rank": 9,
           "first_rank": 14,
-          "appearances": 5,
-          "_last_day_counted": "2026-12-02"
+          "appearances": 6,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -77491,19 +77503,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-11-25",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 8,
-          "appearances": 9,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 10,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-04",
-          "best_rank": 3,
+          "last_seen": "2026-12-05",
+          "best_rank": 2,
           "first_rank": 19,
-          "appearances": 5,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 6,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -77697,11 +77709,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-25",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 9,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 10,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78067,15 +78079,17 @@
       "categories": [
         "休闲"
       ],
-      "publishers": [],
+      "publishers": [
+        "北京易趣互娱科技有限公司"
+      ],
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-11-30",
+          "last_seen": "2026-12-05",
           "best_rank": 8,
           "first_rank": 16,
-          "appearances": 3,
-          "_last_day_counted": "2026-11-30"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78110,11 +78124,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-03",
+          "last_seen": "2026-12-05",
           "best_rank": 10,
           "first_rank": 10,
-          "appearances": 5,
-          "_last_day_counted": "2026-12-03"
+          "appearances": 6,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78150,11 +78164,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 12,
-          "appearances": 6,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 7,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78170,11 +78184,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
-          "best_rank": 9,
+          "last_seen": "2026-12-05",
+          "best_rank": 8,
           "first_rank": 13,
-          "appearances": 5,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 6,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78210,11 +78224,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 19,
-          "appearances": 6,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 7,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78230,11 +78244,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 7,
           "first_rank": 20,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78250,11 +78264,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-28",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 6,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 7,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78497,11 +78511,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 2,
           "first_rank": 8,
-          "appearances": 4,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 5,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78517,11 +78531,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-04",
-          "best_rank": 10,
+          "last_seen": "2026-12-05",
+          "best_rank": 9,
           "first_rank": 17,
-          "appearances": 4,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 5,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78537,11 +78551,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-04",
-          "best_rank": 13,
+          "last_seen": "2026-12-05",
+          "best_rank": 3,
           "first_rank": 18,
-          "appearances": 4,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 5,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78596,11 +78610,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 13,
           "first_rank": 13,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78655,11 +78669,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 14,
           "first_rank": 19,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78675,10 +78689,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-02",
+          "last_seen": "2026-12-05",
           "best_rank": 11,
           "first_rank": 11,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78714,11 +78729,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78734,11 +78749,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 2,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78754,11 +78769,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-12-02",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 3,
-          "appearances": 3,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 4,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78794,18 +78809,19 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
-          "best_rank": 10,
+          "last_seen": "2026-12-05",
+          "best_rank": 4,
           "first_rank": 12,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         },
         "wx/畅玩榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
-          "best_rank": 15,
+          "last_seen": "2026-12-05",
+          "best_rank": 9,
           "first_rank": 15,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78898,11 +78914,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 5,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78918,11 +78934,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 11,
           "first_rank": 11,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78957,11 +78973,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
-          "best_rank": 16,
+          "last_seen": "2026-12-05",
+          "best_rank": 10,
           "first_rank": 17,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -78998,18 +79014,19 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
-          "best_rank": 9,
+          "last_seen": "2026-12-05",
+          "best_rank": 8,
           "first_rank": 12,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         },
         "ios/日区免费榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
-          "best_rank": 19,
+          "last_seen": "2026-12-05",
+          "best_rank": 10,
           "first_rank": 19,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79025,11 +79042,11 @@
       "board_history": {
         "ios/日区免费榜": {
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-04",
-          "best_rank": 2,
+          "last_seen": "2026-12-05",
+          "best_rank": 1,
           "first_rank": 3,
-          "appearances": 2,
-          "_last_day_counted": "2026-12-04"
+          "appearances": 3,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79045,10 +79062,11 @@
       "board_history": {
         "wx/人气榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 3,
           "first_rank": 3,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79062,10 +79080,11 @@
       "board_history": {
         "wx/畅销榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 5,
           "first_rank": 5,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79100,10 +79119,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 4,
           "first_rank": 4,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79119,10 +79139,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
-          "best_rank": 12,
+          "last_seen": "2026-12-05",
+          "best_rank": 11,
           "first_rank": 12,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79138,10 +79159,11 @@
       "board_history": {
         "douyin/新游榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 14,
           "first_rank": 14,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79176,10 +79198,11 @@
       "board_history": {
         "taptap/预约榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 1,
           "first_rank": 1,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79195,10 +79218,11 @@
       "board_history": {
         "ios/美区免费榜": {
           "first_seen": "2026-12-04",
-          "last_seen": "2026-12-04",
+          "last_seen": "2026-12-05",
           "best_rank": 17,
           "first_rank": 17,
-          "appearances": 1
+          "appearances": 2,
+          "_last_day_counted": "2026-12-05"
         }
       }
     },
@@ -79239,7 +79263,233 @@
           "appearances": 1
         }
       }
+    },
+    "最强解环王": {
+      "name": "最强解环王",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "休闲"
+      ],
+      "publishers": [],
+      "board_history": {
+        "wx/人气榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 15,
+          "first_rank": 15,
+          "appearances": 1
+        }
+      }
+    },
+    "探宝高手": {
+      "name": "探宝高手",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "厦门市晨曦光年科技有限公司"
+      ],
+      "board_history": {
+        "douyin/热门榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 4,
+          "first_rank": 4,
+          "appearances": 1
+        }
+      }
+    },
+    "追逐冒险": {
+      "name": "追逐冒险",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "厦门市玩转地球科技有限公司"
+      ],
+      "board_history": {
+        "douyin/热门榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 6,
+          "first_rank": 6,
+          "appearances": 1
+        }
+      }
+    },
+    "火线精英：突围": {
+      "name": "火线精英：突围",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "厦门游戏之家科技有限公司"
+      ],
+      "board_history": {
+        "douyin/新游榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 1,
+          "first_rank": 1,
+          "appearances": 1
+        }
+      }
+    },
+    "让小人上车": {
+      "name": "让小人上车",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "重庆云威科技有限公司"
+      ],
+      "board_history": {
+        "douyin/新游榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 13,
+          "first_rank": 13,
+          "appearances": 1
+        }
+      }
+    },
+    "寂灭剑诀": {
+      "name": "寂灭剑诀",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "广州麦游网络科技有限公司"
+      ],
+      "board_history": {
+        "douyin/新游榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 16,
+          "first_rank": 16,
+          "appearances": 1
+        }
+      }
+    },
+    "贪吃蛇双人对决": {
+      "name": "贪吃蛇双人对决",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "1"
+      ],
+      "publishers": [
+        "厦门龙果互娱网络科技有限公司"
+      ],
+      "board_history": {
+        "douyin/新游榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 18,
+          "first_rank": 18,
+          "appearances": 1
+        }
+      }
+    },
+    "Tidy House: Clean Room Sort": {
+      "name": "Tidy House: Clean Room Sort",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "Games"
+      ],
+      "publishers": [
+        "Shycheese"
+      ],
+      "board_history": {
+        "ios/美区免费榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 7,
+          "first_rank": 7,
+          "appearances": 1
+        }
+      }
+    },
+    "发财日常": {
+      "name": "发财日常",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "游戏"
+      ],
+      "publishers": [
+        "书豪 马"
+      ],
+      "board_history": {
+        "ios/国区免费榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 10,
+          "first_rank": 10,
+          "appearances": 1
+        }
+      }
+    },
+    "旅行青蛙·中国之旅": {
+      "name": "旅行青蛙·中国之旅",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "游戏"
+      ],
+      "publishers": [
+        "Lingxi Games Inc."
+      ],
+      "board_history": {
+        "ios/国区免费榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 12,
+          "first_rank": 12,
+          "appearances": 1
+        }
+      }
+    },
+    "Sandy Bus: Masterpiece": {
+      "name": "Sandy Bus: Masterpiece",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "ゲーム"
+      ],
+      "publishers": [
+        "Hyper Surfer Games"
+      ],
+      "board_history": {
+        "ios/日区免费榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 18,
+          "first_rank": 18,
+          "appearances": 1
+        }
+      }
+    },
+    "EGINQUEST エギンクエスト": {
+      "name": "EGINQUEST エギンクエスト",
+      "first_seen_anywhere": "2026-12-05",
+      "categories": [
+        "ゲーム"
+      ],
+      "publishers": [
+        "SOVIE, K.K."
+      ],
+      "board_history": {
+        "ios/日区免费榜": {
+          "first_seen": "2026-12-05",
+          "last_seen": "2026-12-05",
+          "best_rank": 20,
+          "first_rank": 20,
+          "appearances": 1
+        }
+      }
     }
   },
-  "updated_at": "2026-12-04T04:42:43Z"
+  "updated_at": "2026-12-05T10:59:44Z"
 }

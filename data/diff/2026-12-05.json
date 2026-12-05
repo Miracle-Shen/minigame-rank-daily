@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-05",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 15,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0f5b77674d65d73a",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "上个了车",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州指望科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxe12810fe39ff34db",
+          "publisher_id": 20002383
+        },
+        {
+          "rank": 20,
+          "name": "吸管吸干海水",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "北京易趣互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx4c95f48793af4db2",
+          "publisher_id": 20244640
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "最强解环王",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0f5b77674d65d73a",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 14,
+          "name": "跃动小子",
+          "category": "休闲",
+          "category_rank": 10,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "波克科技集团有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx6cce8ac2ea74103e",
+          "publisher_id": 20052324
+        },
+        {
+          "rank": 18,
+          "name": "欢乐战三国",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "深圳市奥创互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxfea7e3014cf95068",
+          "publisher_id": 20142312
+        },
+        {
+          "rank": 20,
+          "name": "肥鹅美食街",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd2901d992defc4a9",
+          "publisher_id": 20002337
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "动物搬搬砖",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "广州摩摩达科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx12c960fd5d45dd89",
+          "publisher_id": 20302488
+        },
+        {
+          "rank": 20,
+          "name": "大掼蛋（腾讯）",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx2f60a7b40f3828a9",
+          "publisher_id": 20002309
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "探宝高手",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta930df8d37576ce107",
+          "publisher_id": 20244613
+        },
+        {
+          "rank": 6,
+          "name": "追逐冒险",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市玩转地球科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0f1e79a39178ff5707",
+          "publisher_id": 20292383
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 13,
+          "name": "彩蛋涂墙",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉爆鸣互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt9049e6f40e2e9ff107",
+          "publisher_id": 20262386
+        },
+        {
+          "rank": 15,
+          "name": "挑战赛合辑",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt9c04eab90263c01a07",
+          "publisher_id": 20244681
+        },
+        {
+          "rank": 16,
+          "name": "躺平发育",
+          "category": "塔防",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt3a9d4c20a5a4387002",
+          "publisher_id": 20192384
+        },
+        {
+          "rank": 17,
+          "name": "猛鬼宿舍",
+          "category": "塔防",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt00e576589fdceaa202",
+          "publisher_id": 20192384
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "探宝高手",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta930df8d37576ce107",
+          "publisher_id": 20244613
+        },
+        {
+          "rank": 6,
+          "name": "追逐冒险",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市玩转地球科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0f1e79a39178ff5707",
+          "publisher_id": 20292383
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "永远的蔚蓝星球",
+          "category": "塔防",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州颂悦信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda92ac2f459a5db307",
+          "publisher_id": 20192374
+        },
+        {
+          "rank": 16,
+          "name": "烈焰觉醒",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州悦妙网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0d317b8c92384c8302",
+          "publisher_id": 20243443
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 1,
+          "name": "火线精英：突围",
+          "category": "1",
+          "category_rank": 1,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt530e25b3cd76d38807",
+          "publisher_id": 20292320
+        },
+        {
+          "rank": 13,
+          "name": "让小人上车",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt339e4523adfa607b02",
+          "publisher_id": 20152341
+        },
+        {
+          "rank": 16,
+          "name": "寂灭剑诀",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麦游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt134b65f68d30060207",
+          "publisher_id": 20243860
+        },
+        {
+          "rank": 18,
+          "name": "贪吃蛇双人对决",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门龙果互娱网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt6cd31a6ef2a8136007",
+          "publisher_id": 20302571
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 2,
+          "name": "塔塔冒险队",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海莉莉丝计算机技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte522939f7b5c214707",
+          "publisher_id": 20192378
+        }
+      ],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "无限冒险挑战",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州易游互玩科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt061b70a69860a84407",
+          "publisher_id": 20192447
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 1,
+          "name": "火线精英：突围",
+          "category": "1",
+          "category_rank": 1,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt530e25b3cd76d38807",
+          "publisher_id": 20292320
+        },
+        {
+          "rank": 2,
+          "name": "塔塔冒险队",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海莉莉丝计算机技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte522939f7b5c214707",
+          "publisher_id": 20192378
+        },
+        {
+          "rank": 16,
+          "name": "寂灭剑诀",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麦游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt134b65f68d30060207",
+          "publisher_id": 20243860
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 1,
+        "new_publishers": 3
+      },
+      "new_to_board": [
+        {
+          "rank": 1,
+          "name": "火线精英：突围",
+          "category": "1",
+          "category_rank": 1,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt530e25b3cd76d38807",
+          "publisher_id": 20292320
+        },
+        {
+          "rank": 2,
+          "name": "塔塔冒险队",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海莉莉丝计算机技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte522939f7b5c214707",
+          "publisher_id": 20192378
+        },
+        {
+          "rank": 13,
+          "name": "让小人上车",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt339e4523adfa607b02",
+          "publisher_id": 20152341
+        },
+        {
+          "rank": 16,
+          "name": "寂灭剑诀",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麦游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt134b65f68d30060207",
+          "publisher_id": 20243860
+        },
+        {
+          "rank": 18,
+          "name": "贪吃蛇双人对决",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门龙果互娱网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt6cd31a6ef2a8136007",
+          "publisher_id": 20302571
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 7,
+          "name": "代号：Lovania",
+          "publisher": "沐瞳",
+          "category": "模拟经营",
+          "subcategory": "治愈、社交、唯美、种田、高画质、3D、多人联机、养成、模拟、角色扮演"
+        },
+        {
+          "rank": 9,
+          "name": "千次初见",
+          "publisher": "苏州沁游网络科技有限公司",
+          "category": "角色扮演",
+          "subcategory": "古风、剧情、换装、恋爱、穿越"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 7,
+          "name": "Tidy House: Clean Room Sort",
+          "publisher": "Shycheese",
+          "category": "Games",
+          "app_id": "6829605223",
+          "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain t"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 13,
+          "name": "Petit Planet",
+          "publisher": "COGNOSPHERE PTE. LTD.",
+          "category": "Games",
+          "app_id": "6776621908",
+          "url": "https://apps.apple.com/us/app/petit-planet/id6776621908?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Your Little Planet. Your Own Universe.\n\nPetit Planet is HoYoverse's cozy galacti"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 7,
+          "name": "Tidy House: Clean Room Sort",
+          "publisher": "Shycheese",
+          "category": "Games",
+          "app_id": "6829605223",
+          "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain t"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "发财日常",
+          "publisher": "书豪 马",
+          "category": "游戏",
+          "app_id": "6837179262",
+          "url": "https://apps.apple.com/cn/app/%E5%8F%91%E8%B4%A2%E6%97%A5%E5%B8%B8/id6837179262?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/d5/a4/15d5a4e5-283d-99ad-0356-9a7d78fe6213/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "老街巷里的老式麻将工坊，叮叮当当的机械声响从未停歇。\n阿发，一枚怀揣扳手与护目镜的发财麻将小人，守着这间满是齿轮与暖光的维修铺。街坊邻里的麻将机频频出故障，卡牌"
+        },
+        {
+          "rank": 12,
+          "name": "旅行青蛙·中国之旅",
+          "publisher": "Lingxi Games Inc.",
+          "category": "游戏",
+          "app_id": "1406239931",
+          "url": "https://apps.apple.com/cn/app/%E6%97%85%E8%A1%8C%E9%9D%92%E8%9B%99-%E4%B8%AD%E5%9B%BD%E4%B9%8B%E6%97%85/id1406239931?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/b2/ad/2fb2ad3e-5e36-1cad-f7f3-abbe6ada3025/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "《旅行青蛙·中国之旅》是一款日系原画型养成经营类游戏\n\n小青蛙在田园小屋生活、学习，有时会出门旅行。\n食物等道具通过自己在旅途中收集获得，或者用种植的三叶草进行"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "迷你世界",
+          "publisher": "Miniwan Tech",
+          "category": "游戏",
+          "app_id": "1170455562",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E4%B8%96%E7%95%8C/id1170455562?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/9d/73/1b9d7336-1d1f-22c3-d5a4-688c9dabb0af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【游戏介绍】\r\n《迷你世界》是一款高自由的精美3D沙盒游戏。\r\n这里没有规则限制，也没有特定的玩法，只有破坏和创造、生存与冒险的乐趣。\r\n可以通过双手和智慧完成"
+        },
+        {
+          "rank": 20,
+          "name": "穿越火线-枪战王者",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1042545880",
+          "url": "https://apps.apple.com/cn/app/%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF-%E6%9E%AA%E6%88%98%E7%8E%8B%E8%80%85/id1042545880?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "三亿手机枪战梦想。\n《穿越火线：枪战王者》是腾讯游戏出品的CF正版第一人称射击手游，作为一款国民级竞技手游，游戏完美传承了PC端的品质和玩法，同时还针对手机端的"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 10,
+          "name": "发财日常",
+          "publisher": "书豪 马",
+          "category": "游戏",
+          "app_id": "6837179262",
+          "url": "https://apps.apple.com/cn/app/%E5%8F%91%E8%B4%A2%E6%97%A5%E5%B8%B8/id6837179262?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/d5/a4/15d5a4e5-283d-99ad-0356-9a7d78fe6213/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "老街巷里的老式麻将工坊，叮叮当当的机械声响从未停歇。\n阿发，一枚怀揣扳手与护目镜的发财麻将小人，守着这间满是齿轮与暖光的维修铺。街坊邻里的麻将机频频出故障，卡牌"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "发财日常",
+          "publisher": "书豪 马",
+          "category": "游戏",
+          "app_id": "6837179262",
+          "url": "https://apps.apple.com/cn/app/%E5%8F%91%E8%B4%A2%E6%97%A5%E5%B8%B8/id6837179262?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/d5/a4/15d5a4e5-283d-99ad-0356-9a7d78fe6213/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "老街巷里的老式麻将工坊，叮叮当当的机械声响从未停歇。\n阿发，一枚怀揣扳手与护目镜的发财麻将小人，守着这间满是齿轮与暖光的维修铺。街坊邻里的麻将机频频出故障，卡牌"
+        },
+        {
+          "rank": 12,
+          "name": "旅行青蛙·中国之旅",
+          "publisher": "Lingxi Games Inc.",
+          "category": "游戏",
+          "app_id": "1406239931",
+          "url": "https://apps.apple.com/cn/app/%E6%97%85%E8%A1%8C%E9%9D%92%E8%9B%99-%E4%B8%AD%E5%9B%BD%E4%B9%8B%E6%97%85/id1406239931?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/b2/ad/2fb2ad3e-5e36-1cad-f7f3-abbe6ada3025/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "《旅行青蛙·中国之旅》是一款日系原画型养成经营类游戏\n\n小青蛙在田园小屋生活、学习，有时会出门旅行。\n食物等道具通过自己在旅途中收集获得，或者用种植的三叶草进行"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "Sandy Bus: Masterpiece",
+          "publisher": "Hyper Surfer Games",
+          "category": "ゲーム",
+          "app_id": "6807326174",
+          "url": "https://apps.apple.com/jp/app/sandy-bus-masterpiece/id6807326174?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/7e/13/ff7e131d-7963-331f-5f53-6e0071d75217/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Sandy Bus: Masterpieceへようこそ！バスの渋滞を解く戦略と、同じ色の砂を集める爽快感がひとつになった、カラフルなバスパズルゲームです。動かす"
+        },
+        {
+          "rank": 20,
+          "name": "EGINQUEST エギンクエスト",
+          "publisher": "SOVIE, K.K.",
+          "category": "ゲーム",
+          "app_id": "6838561498",
+          "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/78/93/92789333-1c85-7f12-a904-6ebe61bbc0bc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "Sled Surfers - ファーズ - 坂冒険",
+          "publisher": "Crazy Labs",
+          "category": "ゲーム",
+          "app_id": "6744975195",
+          "url": "https://apps.apple.com/jp/app/sled-surfers-%E3%83%95%E3%82%A1%E3%83%BC%E3%82%BA-%E5%9D%82%E5%86%92%E9%99%BA/id6744975195?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "『スレッドサーファーズ』は、雪に覆われた斜面を駆け下り、障害物を避け、フリップを決め、新しいソリやキャラクターをアンロックするスピード感あふれる冬のソリゲームで"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "EGINQUEST エギンクエスト",
+          "publisher": "SOVIE, K.K.",
+          "category": "ゲーム",
+          "app_id": "6838561498",
+          "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/78/93/92789333-1c85-7f12-a904-6ebe61bbc0bc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "Sandy Bus: Masterpiece",
+          "publisher": "Hyper Surfer Games",
+          "category": "ゲーム",
+          "app_id": "6807326174",
+          "url": "https://apps.apple.com/jp/app/sandy-bus-masterpiece/id6807326174?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/7e/13/ff7e131d-7963-331f-5f53-6e0071d75217/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Sandy Bus: Masterpieceへようこそ！バスの渋滞を解く戦略と、同じ色の砂を集める爽快感がひとつになった、カラフルなバスパズルゲームです。動かす"
+        },
+        {
+          "rank": 20,
+          "name": "EGINQUEST エギンクエスト",
+          "publisher": "SOVIE, K.K.",
+          "category": "ゲーム",
+          "app_id": "6838561498",
+          "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/78/93/92789333-1c85-7f12-a904-6ebe61bbc0bc/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+          "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
