@@ -1,0 +1,147 @@
+{
+ "batch": 35,
+ "total_batches": 35,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_35.json",
+ "games": [
+  {
+   "name": "不完全燃烧",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 3
+   },
+   "category_l1": "二次元",
+   "category_l2": "ARPG、多人联机、动作",
+   "publisher": "库洛游戏",
+   "first_seen": "2026-12-04",
+   "appearances": 4,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:56:39+08:00"
+   }
+  },
+  {
+   "name": "火线精英:突围",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 1
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "厦门游戏之家科技有限公司",
+   "first_seen": "2026-12-05",
+   "appearances": 3,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:56:35+08:00"
+   }
+  },
+  {
+   "name": "Tidy House - 収納アイテム探しゲーム",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 2
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Shycheese",
+   "first_seen": "2026-11-30",
+   "appearances": 7,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-01T12:12:49+08:00"
+   }
+  },
+  {
+   "name": "Tidy House: Clean Room Sort",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 2
+   },
+   "category_l1": "Games",
+   "category_l2": "",
+   "publisher": "Shycheese",
+   "first_seen": "2026-12-05",
+   "appearances": 3,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "Tidy House: Clean Room Sort",
+    "country": "us",
+    "track_id": 6829605223,
+    "seller": "SUPLIFE PTE. LTD.",
+    "genres": [
+     "Games",
+     "Casual",
+     "Puzzle"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/aa/8d/baaa8d12-6bc8-7bfa-48ae-71355724c916/5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/e0/24/5ae024a2-d16e-6372-d3c8-a8c89462bb1a/4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/a6/f7/2ba6f76e-9c22-3e9e-f81b-041372325d00/1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ef/15/7def1540-a4fc-0df2-407d-009062311ce9/2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/1c/b7/191cb7cc-d4b6-f100-9e25-74c0a8bb12cc/3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a3/60/c4a36071-a753-e378-0444-4978857ed9ad/ipad5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/82/a9/4382a960-c2f5-2f3b-965b-51a5ae57385e/ipad4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/51/47/705147a6-3dba-7cef-8f3c-69f3564afba7/ipad1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/54/97/d754972c-010b-f07a-e690-49e5110c8945/ipad2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/dc/2c/1bdc2c0f-ae93-f216-43b0-d8c8b8677caf/ipad3.png/626x1112bb.jpg"
+    ],
+    "description": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain that clean feeling and sense of accomplishment.\n\nWhen items are scattered around the room, just tap to collect them into the item bar above, sort them according to the target categories shown above—shirts, phones, snack bags, etc.—and gather the required quantities. Finish and you'll get the satisfying feeling of clearing the level. But if the temporary storage fills up and you can't place more items, the challenge ends early. You'll appreciate these details:\n- Intuitive controls: tap-to-collect gives immediate visual feedback, so every tidy has a rhythmic feel;\n- Limited temporary slots create strategic choices: when to clear first and when to leave space open—testing both observation and judgment;\n- Short, punchy rounds fit fragmented playtimes—one quick game completes a small goal.\nThis is a relaxed yet slightly challenging fingertip-tidying experience: observe, tap, decide, complete. Levels move at a brisk pace, ideal for anyone looking to relax and feel accomplished during spare moments. Ready to tidy up and make both what you see and how you feel neater?",
+    "release_notes": "Added new levels. Come take on the challenge.",
+    "file_size_bytes": 395719680,
+    "min_os": "15.0",
+    "version": "1.3",
+    "release_date": "2026-11-18",
+    "rating": 4.82458,
+    "rating_count": 838,
+    "price": "Free",
+    "advisory": "4+",
+    "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=4",
+    "fetched_at": "2026-12-07T19:56:53+08:00"
+   }
+  }
+ ]
+}

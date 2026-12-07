@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:11:08+08:00",
+ "updated_at": "2026-12-07T19:58:21+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -9521,8 +9521,44 @@
    "fetched_at": "2026-12-01T12:12:44+08:00"
   },
   "Tidy House - 収納アイテム探しゲーム": {
-   "matched": false,
-   "fetched_at": "2026-12-01T12:12:49+08:00"
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Tidy House - 収納アイテム探しゲーム",
+   "country": "jp",
+   "track_id": 6829605223,
+   "seller": "SUPLIFE PTE. LTD.",
+   "genres": [
+    "ゲーム",
+    "カジュアル",
+    "パズル"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/aa/8d/baaa8d12-6bc8-7bfa-48ae-71355724c916/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/e0/24/5ae024a2-d16e-6372-d3c8-a8c89462bb1a/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/a6/f7/2ba6f76e-9c22-3e9e-f81b-041372325d00/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ef/15/7def1540-a4fc-0df2-407d-009062311ce9/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/1c/b7/191cb7cc-d4b6-f100-9e25-74c0a8bb12cc/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a3/60/c4a36071-a753-e378-0444-4978857ed9ad/ipad5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/82/a9/4382a960-c2f5-2f3b-965b-51a5ae57385e/ipad4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/51/47/705147a6-3dba-7cef-8f3c-69f3564afba7/ipad1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/54/97/d754972c-010b-f07a-e690-49e5110c8945/ipad2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/dc/2c/1bdc2c0f-ae93-f216-43b0-d8c8b8677caf/ipad3.png/626x1112bb.jpg"
+   ],
+   "description": "デスクの上が散らかっていますか？ 指先で10分間片付けて、すっきりした気分と達成感を取り戻しましょう。\n\n部屋中にアイテムが散らばっていたら、タップして上部のアイテムバーに集め、上に表示される対象カテゴリ――シャツ、スマートフォン、お菓子の袋など――に従って仕分けし、必要な数を集めましょう。完了すれば、ステージをクリアする満足感を得られます。ただし、一時保管場所がいっぱいになってこれ以上アイテムを置けなくなると、チャレンジは途中で終了します。こんなポイントをお楽しみください：\n- 直感的な操作：タップで集めるとすぐに視覚的なフィードバックが得られ、片付けるたびにリズムを感じられます；\n- 限られた一時スロットが戦略的な選択を生み出します：先に何を片付けるか、いつスペースを空けておくか――観察力と判断力の両方が試されます；\n- 短くテンポのよいラウンドは、細切れのプレイ時間にぴったり――1回の手軽なゲームで小さな目標を達成できます。\nこれは、リラックスしながら少しだけ挑戦できる、指先での片付け体験です：観察し、タップし、判断し、完了する。ステージは軽快なテンポで進むため、すき間時間にリラックスして達成感を味わいたい方に最適です。片付けを始めて、目に映るものも気分もすっきり整えませんか？",
+   "release_notes": "新しいレベルを追加しました。ぜひ挑戦してみてください！",
+   "file_size_bytes": 395719680,
+   "min_os": "15.0",
+   "version": "1.3",
+   "release_date": "2026-11-18",
+   "rating": 4.7054,
+   "rating_count": 370,
+   "price": "無料",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/jp/app/tidy-house-%E5%8F%8E%E7%B4%8D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E6%8E%A2%E3%81%97%E3%82%B2%E3%83%BC%E3%83%A0/id6829605223?uo=4",
+   "fetched_at": "2026-12-07T20:00:59+08:00",
+   "source": "manual-itunes-lookup"
   },
   "我不是菜鸟": {
    "matched": false,
@@ -9974,6 +10010,529 @@
    "advisory": "17+",
    "url": "https://apps.apple.com/us/app/mahjong-clash-win-real-cash/id6760530627?uo=4",
    "fetched_at": "2026-12-03T22:29:11+08:00"
+  },
+  "我要去修行": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:56:30+08:00"
+  },
+  "火线精英:突围": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:56:35+08:00"
+  },
+  "不完全燃烧": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:56:39+08:00"
+  },
+  "沉浸式清洁达人": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:56:45+08:00"
+  },
+  "诡秘之主:愚者": {
+   "matched": true,
+   "match_score": 0.92,
+   "match_name": "诡秘之主",
+   "country": "cn",
+   "track_id": 6756961871,
+   "seller": "Hangzhou Sparknexa Network Co. Ltd.",
+   "genres": [
+    "游戏",
+    "冒险",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/3f/9a/193f9afd-75c4-b277-e2f5-6b1e51f816f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/49/bc/d849bc73-d25d-8ebe-df35-0373dc00f74b/00_U9996_U56fe.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/1c/d5/6b1cd593-f181-3134-5417-efbb7eacaa1f/1-_U5965_U9edb_U4e3d.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/64/10/706410fe-e19b-017c-32ee-ed8a412e29b6/2-_U514b_U83b1_U6069.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/43/3d/3b433d72-51b7-c033-b60a-4b8946f5d7ff/3-_U963f_U5c14_U6770.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/5b/3e/c65b3e2a-4074-6d2e-51c6-7099d39b8aeb/4-_U4f26_U7eb3_U5fb7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/bf/03/acbf032d-4516-dd2a-c93e-9ce9cf5541e2/5-_U6234_U8389.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/77/5f/e9775fde-827c-1990-e887-a6ca067f2257/6-_U8001_U5c3c_U5c14.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/33/07/e4330717-5a3d-35ae-07d8-7c0ca4b7ab95/7-_U79d1_U6797.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/22/2a/95222a46-575b-39ce-f855-ee26974e9d3c/8-_U4f5b_U5c14_U601d.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/41/35/2041359f-fc7c-237d-15e5-fe656fa6afae/9-_U6d1b_U8587_U4e9a.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/59/66/2d596680-7ede-585d-a862-5cf41cdae68f/0-_U9996_U56fe.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/f9/b1/b5f9b12f-0dd9-297b-ff57-18f6fdb8a166/01-_U6b21_U4f4d_U9996_U56fe.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/50/fb/9450fb0e-f69c-348b-7f78-0f08424d35fa/1-_U5965_U9edb_U4e3d.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/0e/aa/5a0eaaf4-2272-abff-f1d4-697b9991992b/2-_U514b_U83b1_U6069.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/d6/90/60d690ea-73ad-c65c-3062-3c30554b5394/3-_U963f_U5c14_U6770.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/49/6e/bd496e07-bcfd-30f6-4fa0-fbdc14333b85/4-_U4f26_U7eb3_U5fb7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/e2/d6/16e2d6b1-edd2-3bce-d29c-5f8e1f005acc/5-_U6234_U8389.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/d4/ae/0cd4ae99-9d44-9839-23d8-8edda9a354ec/6-_U8001_U5c3c_U5c14.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/3f/0e/3a3f0efe-78d9-e067-e79b-e5d4cfde1521/7-_U79d1_U6797.jpeg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/6a/cc/ed6accbb-f869-996a-a03c-c34f413d645b/9-_U6d1b_U8587_U4e9a.jpg/626x1112bb.jpg"
+   ],
+   "description": "《诡秘之主》是国内首款由UE5引擎打造的欧式古风神秘学MMO游戏，改编自风靡全球的同名殿堂级白金网文。MMO赛道全精英班底潜心开发，以极致想象力与技术力改写诸多陈规，是你在2026年的网游全新选择。\n\n血月临空，邪神窥视。而你——一个穿越到西方神秘学圈子的中国人，将在老乡“愚者”先生的庇护下，从22条成神途径中做出选择。勇者即将出发，在非凡之路上，你能恪守人性，记得当初为何出发吗？\n\n《诡秘之主》的开发团队是一群传统游戏大厂的“反叛者”。我们的目标不是颠覆谁，而是试试UE5引擎与《诡秘之主》的结合，能把MMORPG的天花板推到多高。我们攻克了曾被视为“不可能在多端支持多人在线”的UE5引擎，新引擎带来极致画面、新机制、新规则。非凡之路，本该如此极致。 \n\n【极致 视界】UE5构筑高清世界，一眼坠入非凡\nUE5引擎加持，不遗余力呈现极致真实感。从晨光里扬起的第一粒灰，到血月下皮肤毛孔的每一次收缩；从教堂石砖上数百年前的刻痕，到街角面包房穿透屏幕的麦香黄油味，再到角色脸上清晰可辨的情绪纹路——你将身临其境般进入那个疯狂与理智交界的时代。\n\n【极致 途径】22条神之途径，让MMO回归扮演\n原著中最富想象力的设定：22条神之途径，每条途径拥有10个晋升序列。从“占卜家”到“诡法师”直至真神“愚者”；从“战士”到“猎魔者”直至真神“黄昏巨人”。感受非凡力量在体内苏醒，感受魔药消化完成那一刻的震颤。序列包罗万象，堪称一部古代神秘学百科全书。\n在《诡秘之主》中，不再有职业、门派，取而代之的是途径、序列、魔药、扮演法与消化进度。但非凡力量从不轻易赠予：若不践行扮演法而强行服药晋升，你极有可能失控为怪物。力量背后永远站着代价。这才是真实的非凡世界——刺激吗？\n\n【极致 疯狂】SAN值警告，理智与疯狂一线之隔\n让SAN值狂掉的，不止是那些肉身畸变的邪门怪物，还有你自己。当你凝视深渊，当疯狂从肉体侵蚀，失控的倒计时便已开始。身体变异只是开胃菜，一旦理智归零彻底崩坏，你将成为昔日战友枪口下最不想面对的那只怪物。在这场疯狂的盛宴里，理智是你维持人性的最后堡垒。\n\n【极致 探索】极致沉浸感，探索欧式古风神秘学都市\n哥特尖顶刺破阴云，巴洛克穹顶画满诡谲。别说教堂剧院，连路边的公共座椅和盥洗室马桶，都带着那股正宗的“欧式古风”气息。\n《诡秘之主》的城市是一张等待被撬开的巨大秘仪地图。墙角那只猫可能比你还擅长讲冷笑话，墙面图腾背后藏着通往隐秘的钥匙，被灵体之线操控的狒狒正在上演荒诞舞蹈。每一个角落都在低声密谋，真相静待发现。\n\n【极致 奇遇】跑团冒险，比努力更重要的是骰子点数\n非凡探索的乐趣是什么？是未知的变数。当奇遇触发，命运的骰子将裁定你的运气。厄运缠身，探索任务难上加难；如果命运眷顾，“不劳而获”的惊喜随时降临。\n\n【极致 经典】重温原著，双线剧情叙事\n原著向剧情线与个人主线双轨并行，互不干扰。在“愚者”先生的默许下，你将翻阅他的历史——重温他初临异世后经历的温馨、友情与危机，回溯那些载入非凡史册的经典战役。但请记住，那是属于克莱恩的传说。\n而在庞大的原著剧情之外，你的非凡故事，仍将由自己书写。\n\n【极致 战斗】四方混战，千人决战非凡之巅\n这是UE5引擎首次在多端实现千人规模对战。猎龙之城上空，四皇战旗撕裂狂风。千人同屏，四方混战，没有永远的朋友，只有随机分配的阵营和必须拿下的中央王城。蒸汽火车的汽笛与攻城车的巨石是冲锋的号角。你能否在这片绞肉机般的战场上稳住阵脚、步步推进，最终成为占领王城之巅的最后赢家？\n\n成为非凡，或者，变成非凡的代价。",
+   "release_notes": "UE5欧式古风神秘学MMO",
+   "file_size_bytes": 2220538880,
+   "min_os": "15.0",
+   "version": "1.1.2",
+   "release_date": "2026-08-18",
+   "rating": 4.4871,
+   "rating_count": 30850,
+   "price": "免费",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB/id6756961871?uo=4",
+   "fetched_at": "2026-12-07T19:56:48+08:00"
+  },
+  "Tidy House: Clean Room Sort": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Tidy House: Clean Room Sort",
+   "country": "us",
+   "track_id": 6829605223,
+   "seller": "SUPLIFE PTE. LTD.",
+   "genres": [
+    "Games",
+    "Casual",
+    "Puzzle"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/aa/8d/baaa8d12-6bc8-7bfa-48ae-71355724c916/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/e0/24/5ae024a2-d16e-6372-d3c8-a8c89462bb1a/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/a6/f7/2ba6f76e-9c22-3e9e-f81b-041372325d00/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ef/15/7def1540-a4fc-0df2-407d-009062311ce9/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/1c/b7/191cb7cc-d4b6-f100-9e25-74c0a8bb12cc/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a3/60/c4a36071-a753-e378-0444-4978857ed9ad/ipad5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/82/a9/4382a960-c2f5-2f3b-965b-51a5ae57385e/ipad4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/51/47/705147a6-3dba-7cef-8f3c-69f3564afba7/ipad1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/54/97/d754972c-010b-f07a-e690-49e5110c8945/ipad2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/dc/2c/1bdc2c0f-ae93-f216-43b0-d8c8b8677caf/ipad3.png/626x1112bb.jpg"
+   ],
+   "description": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain that clean feeling and sense of accomplishment.\n\nWhen items are scattered around the room, just tap to collect them into the item bar above, sort them according to the target categories shown above—shirts, phones, snack bags, etc.—and gather the required quantities. Finish and you'll get the satisfying feeling of clearing the level. But if the temporary storage fills up and you can't place more items, the challenge ends early. You'll appreciate these details:\n- Intuitive controls: tap-to-collect gives immediate visual feedback, so every tidy has a rhythmic feel;\n- Limited temporary slots create strategic choices: when to clear first and when to leave space open—testing both observation and judgment;\n- Short, punchy rounds fit fragmented playtimes—one quick game completes a small goal.\nThis is a relaxed yet slightly challenging fingertip-tidying experience: observe, tap, decide, complete. Levels move at a brisk pace, ideal for anyone looking to relax and feel accomplished during spare moments. Ready to tidy up and make both what you see and how you feel neater?",
+   "release_notes": "Added new levels. Come take on the challenge.",
+   "file_size_bytes": 395719680,
+   "min_os": "15.0",
+   "version": "1.3",
+   "release_date": "2026-11-18",
+   "rating": 4.82458,
+   "rating_count": 838,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=4",
+   "fetched_at": "2026-12-07T19:56:53+08:00"
+  },
+  "解开你的结": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:56:57+08:00"
+  },
+  "世界建造者": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:01+08:00"
+  },
+  "九州凡仙录": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:06+08:00"
+  },
+  "无限速": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:10+08:00"
+  },
+  "群星征途2117": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "群星征途2117",
+   "country": "cn",
+   "track_id": 6772119689,
+   "seller": "Guangzhou Fenglan Network Technology Co., Ltd.",
+   "genres": [
+    "游戏",
+    "策略"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/0c/b1/4c0cb155-f066-65d1-b8b0-8132b0dbc8e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/64/69/d56469fd-41d9-631a-91c8-ad48431c0728/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/af/15/beaf156a-bf74-e174-9a64-f8ab06356ebd/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/c8/a0/acc8a0d4-7ad9-ae2f-88a2-eafe42bdc61c/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/d0/57/2ed0570e-b492-1fc6-1104-681b49878884/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/b9/5f/7cb95ff3-8ddc-91bd-19d4-950b9680eca5/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/dd/c3/ffddc32e-d988-63eb-869d-b35399399e09/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/8a/d5/d98ad55e-52f1-037c-7d19-84cd26b8b337/1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/2a/16/252a1690-986e-db09-db07-853c112e690a/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/c1/a9/a2c1a989-79ae-7357-449e-fd423d6a7547/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/89/66/298966d8-acc0-2e91-c959-89f7418256ee/5.jpg/626x1112bb.jpg"
+   ],
+   "description": "2117年，人类足迹已遍布太阳系。东部阵线、新大陆联合会、钢铁联邦与阿达尼贸易组织四大势力，共同支撑起前所未有的太空繁荣。\n\n然而，地外文明信息传来、人类内部暗潮涌动，催生了降临救赎团。他们伪造信号，种下猜疑链，最终制造了地月事变，太阳系和平不再。\n\n作为一名指挥官，你将从太阳系外围起步，建设基地、发展舰队，通过争夺据点壮大力量。最终，你要在危机中作出选择：是为人类文明延续火种，夺回地球家园？还是追随降临救赎团，融入“高等文明”的秩序？\n\n【巨舰列阵，大国重器由你调遣】\n你将看到驱逐舰穿梭敌阵，迅捷出击；百万吨航母连放载机，持续火力掌控战局。你还会看到庄严正义的东部阵线战列舰，与坚实可靠的钢铁联邦航母并肩作战，共克强敌。\n近百艘风格各异的太空战舰，等你逐一收集！\n\n【全景感受，宇宙级工业奇观】\n以真实太阳系地图为基础，你可以操控舰队，从木星附近的巨型望远镜之城阿拉斯加，途经印刷着中文标语的超级船坞集群朝天门，再回到水星上空的戴森云光伏阵列...\n3D视界穿梭太阳系，感受深空工业奇迹！\n\n【策略配舰，依托真实军武逻辑】\n大船猛：大型战列舰可装配三种攻击型武器，以重火力压制战场；\n小船灵：小型驱逐舰具有闪避后必定暴击的舰种特性，再配备机制型武器提升闪避值，最大化闪避收益，打出攻防一体节奏；\n站位、射程、舰种特性、武器特性、模块装配...丰富策略维度，才是2117的太空战场！\n\n【万人同屏，太空沙盘谋制胜】\n四大参谋系统：你可以为联盟搜集情报、隐身作战、布署哨戒炮，甚至趁敌不备空降奇袭，大战场上人人都是主角！\n强力联盟科技：与盟友同心协力，使用黑洞发生器、无人船坞等联盟尖端科技，一路挺进地月核心战区！\n加入万人同屏大战场，将战线铺展至浩瀚星域！\n\n【大船人人有，主力巨舰连领三日】\n无需等待，懂你的大船执念：预约后上线即领超新星战列舰、烽火驱逐舰，次日领取王权战列舰。第三日完成剧情任务还能领全属性DIY战列舰，自主改装，输出、承伤、辅助定位由你选择！",
+   "release_notes": "",
+   "file_size_bytes": 3221159936,
+   "min_os": "13.0",
+   "version": "1.0",
+   "release_date": "2027-03-31",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E7%BE%A4%E6%98%9F%E5%BE%81%E9%80%942117/id6772119689?uo=4",
+   "fetched_at": "2026-12-07T19:57:12+08:00"
+  },
+  "代号:Lovania": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:16+08:00"
+  },
+  "这局我能行": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:20+08:00"
+  },
+  "收纳达人大作战": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:25+08:00"
+  },
+  "最强解环王": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:30+08:00"
+  },
+  "滑雪大冒险": {
+   "matched": true,
+   "match_score": 0.95,
+   "match_name": "滑雪大冒险2",
+   "country": "cn",
+   "track_id": 1006605215,
+   "seller": "Yodo1, LTD",
+   "genres": [
+    "游戏",
+    "休闲",
+    "家庭聚会"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/07/84/b0078420-ea91-4869-a5ef-6ec2e088a425/AppIcon-1x_U007emarketing-0-9-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/e0/71/08e0714c-2751-dc30-13a2-ef6c59519d2c/ca7e4d89-bd49-4db4-8807-55185a85c5db_2208x1242-01.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/91/b1/c591b170-8124-61a7-bd10-2b6cc01e34ea/a43bd68c-6cf6-4a23-8e2d-20f956301256_2208x1242-02.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/41/f3/cf41f32b-d611-2573-cf1b-8f4772e77b37/cf3f9ea8-136d-48e1-a64f-2a28328ef291_2208x1242-03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/55/cd/8655cd7c-d7d6-b594-3bbd-7fa6cd1587b0/59bf8b50-7cfd-4036-b81c-fb26996aa650_2208x1242-04.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/e8/bc/bbe8bc39-cbba-9870-2db3-28427d21d414/4615e2a5-ea4d-4046-b0a9-d1ae4e54863d_2208x1242-05.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/83/f0/b683f0f0-b352-d083-7170-7c77165710fe/8c5c3fe0-be6e-4650-a380-0fb25fe5396f_2732x2048-01.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/08/47/c8084750-e49b-975e-1d5d-929d8fee5f99/5f7e6fe8-a77f-4339-88fe-8a17d8cecdc3_2732x2048-02.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/62/7e/ee627e1a-1c4d-aacb-13b4-adbf2bf119dd/49074407-b518-4408-9149-324ecb355ad6_2732x2048-03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/18/e2/0718e295-c01d-2ab2-9fe9-db075c4ee0fc/e745fc75-108e-479e-9e82-fa554a418153_2732x2048-04.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/aa/2c/c8aa2c82-846c-eae9-e698-5e3e263b7da5/a3905901-6ff9-42ac-b583-c0b0f66f491f_2732x2048-05.jpg/626x1112bb.jpg"
+   ],
+   "description": "超好玩的3D滑雪跑酷游戏，多次荣获App Store官方推荐！\n全球3亿玩家都在玩，《滑雪大冒险》的完美续篇！\n经典与创新的完美结合，全新多人对战模式，感受滑雪新热潮！\n【游戏特点】\n3D场景：经典企鹅峰，神秘侏罗纪，月球探险；绝妙场景肆意滑行！\n多人对战：同Wi-Fi或蓝牙下，2-4人现场对战，虐友绝不手软！\n花式微操：上下左右指尖微操，肆意翻滚滑行，花式炫技挑战高难度！\n顶级装备：骑上猛犸象，换上忍者装，单板双板全驾驭，装备随心选！\n拍照定格：随麋鹿雪怪飞驰，360度无死角旋转自拍，各种炫酷你来定！\n\n【经典与创新】\n除了延续前作的经典模式，各式创新突破更让你眼前一亮！\n超华丽3D特效场景，全新手势微操玩法，操纵小摔哥做出各种意想不到的“高难度”动作，嗨爆全场！同一局域网下，与好友面对面PK竞技，互扔雪球屏幕翻转，各种互虐的多人模式，更是让你大呼过瘾！让你随时随地体验这场豪华极速新冒险！\n\n【加入滑雪伐木累】\n滑雪微信账号：滑雪大冒险\n滑雪QQ群：221873373\n\n更多精彩游戏，敬请关注游道易！  \n游道易官方微信：yodo1-games\n游道易官方微博：http://e.weibo.com/yodo1\n公司网址：www.yodo1.cn\n客服邮箱：KF@yodo1.com\n截图和游戏描述中提到的部分内容，需要通过游戏内付费购买获取哦。",
+   "release_notes": "修复 BUG，优化游戏体验",
+   "file_size_bytes": 447466496,
+   "min_os": "13.0",
+   "version": "1.6.6",
+   "release_date": "2015-08-27",
+   "rating": 4.66373,
+   "rating_count": 91204,
+   "price": "免费",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/cn/app/%E6%BB%91%E9%9B%AA%E5%A4%A7%E5%86%92%E9%99%A92/id1006605215?uo=4",
+   "fetched_at": "2026-12-07T19:57:32+08:00"
+  },
+  "eFootballTM": {
+   "matched": true,
+   "match_score": 0.947,
+   "match_name": "eFootball™",
+   "country": "us",
+   "track_id": 1117270703,
+   "seller": "Konami Digital Entertainment Co., Ltd.",
+   "genres": [
+    "Games",
+    "Sports",
+    "Action",
+    "Entertainment"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/cc/aa/97ccaaa3-07e6-e386-482a-d50dd4f5a6bd/PesMobile-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/a4/08/82a408c7-c998-9307-5960-08f9f86d6669/2868x1320_USA_01.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/4d/1c/a34d1c8a-ee95-15a2-27df-117549811d8f/2868x1320_USA_02.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/47/5a/19475a6b-3c74-b8ce-406c-a0ad447f08cb/2868x1320_USA_03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/c4/03/e7c403f8-82a2-c4e7-64e0-c61b9bbb2505/2868x1320_USA_04.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/2f/92/7f2f9288-e189-30a3-4254-2b6fba4c9a03/2868x1320_USA_05.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/fe/a0/d9fea08c-5536-423d-4f84-f0b8b9545b3f/2868x1320_USA_06.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/37/95/8c37951e-e8a3-e5b9-fb0a-0b99566b7e3a/2868x1320_USA_07.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/43/6f/7f436f1e-061a-9e73-4d72-76932f346af5/2752x2064_USA_01.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/9a/0b/f99a0ba4-8420-33b6-868c-7e2e1fc0ac4a/2752x2064_USA_02.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/a8/30/ada830f1-073c-b3be-1057-2e52cd00d1b4/2752x2064_USA_03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/b4/e3/dbb4e34b-c93a-0ced-960d-df1560c8d536/2752x2064_USA_04.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/4c/e2/f64ce2a0-1549-8c8c-df51-cb950ae5c75c/2752x2064_USA_05.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/1b/66/e01b6634-5b07-3392-6309-66378a0ed4dd/2752x2064_USA_06.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/ac/ef/c6acef44-bd3c-4e42-d86c-0cd08d799121/2752x2064_USA_07.jpg/626x1112bb.jpg"
+   ],
+   "description": "Jump into this authentic, action-packed soccer game with detailed graphics and realistic controls.\nSign and train both active and legendary players from clubs and national teams worldwide, then play matches with a unique team you built yourself.\nEnjoy an ever-evolving experience thanks to frequent updates made in sync with real-life soccer.\n\n■ \"eFootball™\" - An Evolution from \"PES\"\nIt's an all-new era of digital soccer: \"PES\" has now evolved into \"eFootball™\"! And now you can experience the next generation of soccer gaming with \"eFootball™\"!\n\n■ Welcoming Newcomers\nAfter downloading, you can learn the basic controls of the game via a step-by-step tutorial that includes practical demonstrations! Complete them all, and receive Lionel Messi!\n\nWe have also added the Smart Assist setting to help users enjoy the fun and excitement of playing matches, even if they are new to the game.\nWithout entering complex commands, get past the opposing defense with a brilliant dribble or pass, then score a goal with a powerful shot.\n\n[Ways of Playing]\nFriend Matches and Co-op Matches with up to three a side are also in store. So get together with some friends and have a blast.\n\n■ Player Development\nDevelop players through matches and special items, and strengthen their abilities.\nImprove players the way you like, or use the \"Auto Select\" setting to develop them automatically.\n\n[For More Fun]\n■ Enjoy Each Phase of the Soccer Season\nDownload weekly data that reflects player transfers and match achievements from real life.\nBuild up your team and play thrilling matches based on the latest happenings in the world of soccer.\n\nOne after another, get ready for Events held alongside the soccer season, as well as limited-edition versions of influential players.\n\n■ Customize a Stadium\nGet Stadium Elements, such as Tifos and Giant Props, and customize your own stadium.\nAdd color to the game by arranging your stadium however you like!\n\n*Users whose Country/Region of Residence is listed below will not have access to loot boxes that require payment in eFootball™ Coins.\nBelgium, Brazil (users under 18 years of age)\n\n*Users that have set the following as their Country/Region of Residence will require consent from a parent or legal guardian in order to access loot boxes that utilize eFootball™ Coins.\nGermany (users under 12 years of age), Denmark (users under 15 years of age), United States of America (users under 16 years of age)\n\n[For the Latest News]\nNew features, modes, events, and gameplay improvements will be continuously implemented.\nFor more information, see the official eFootball™ website.\n\n[Downloading the Game]\nApproximately 3.6 GB of free storage space is required to download and install eFootball™.\nPlease make sure you have enough free space before beginning the download.\nWe also recommend that you use a Wi-Fi connection to download the base game and any of its updates.\n\n[Online Connectivity]\nAn internet connection is required to play eFootball™. We also strongly recommend playing with a stable connection to ensure you get the most out of the game.",
+   "release_notes": "■ Feature Addition and Changes\n・ Added the new feature Community, through which users can interact together in various ways.\n・Added the new mode First Field, where users can face off against national teams from around the world and earn rewards.\n・ Added \"Card Type\" to the Regulations Settings for Custom Tournament.\n・A Competition Name can now be set for a Custom Tournament.\n・ Added \"Controller Commands\" to Play Settings, so that users can now adjust the Command Configuration when using a controller.\n・ Added some languages other than English to the stadium announcements.\n・ Added Hindi and Malay to the available text languages.\n■ Updates and Additions\n・Added Thai to Commentary Language.\n・ Updated licenses.\n・ Updated various in-game data.\nFixes for various other issues were also applied in this update.\nCheck out the News section in-game for more information.",
+   "file_size_bytes": 3510249472,
+   "min_os": "15.0",
+   "version": "11.2.0",
+   "release_date": "2017-05-24",
+   "rating": 4.31744,
+   "rating_count": 526852,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/efootball/id1117270703?uo=4",
+   "fetched_at": "2026-12-07T19:57:35+08:00"
+  },
+  "疯狂解个压": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:39+08:00"
+  },
+  "Coin Bounce!": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Coin Bounce!",
+   "country": "us",
+   "track_id": 6825053673,
+   "seller": "MOBSMILE GAMES BILISIM TEKNOLOJILERI ANONIM SIRKETI",
+   "genres": [
+    "Games",
+    "Casual",
+    "Simulation"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/6c/6d/ab6c6d5d-c9e5-055c-aa5e-35ff4077f14d/03_Level14_Bargain.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/01/34/dd013446-3e17-a05a-f5a0-896aa1560a3b/10_Level67_Minter.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/38/cc/f138cc0a-9aa5-9d68-e1c8-e985f8f8b1ce/06_Level32_Twin.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e1/20/10e12049-fc32-9d1a-76ee-27931e3c1144/08_Level42_Refinery.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/04/44/8d044491-fd17-7ecd-aa3f-3aaf2719c260/03_Level14_Bargain_ipad.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/77/3c/53773cbe-8dfb-cb16-f8d0-bb6a1cff0714/10_Level67_Minter_ipad.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/b2/36/b8b23601-267c-417e-d491-2bd78cd36628/06_Level32_Twin_ipad.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/b3/e5/2eb3e54b-1562-d481-9f1d-4aeb59898b37/08_Level42_Refinery_ipad.png/626x1112bb.jpg"
+   ],
+   "description": "Drop coins, watch them bounce, and earn cash with every single bounce!\n\nCoin Bounce is a relaxing idle arcade game where your coins never stop working for you. The more they bounce, the more you earn — it's that simple, and impossibly satisfying.\n\nBOUNCE TO EARN\nEvery coin that hits your pad earns you money. Fill the screen with bouncing coins and watch the numbers fly! No stress, no timers — just pure, satisfying coin physics.\n\nMERGE & UPGRADE\nMerge two coins to create a more valuable one! Turn bronze into silver, silver into shining gold. Higher-tier coins earn way more with every bounce. How far can you push your merge chain?\n\nBUILD YOUR MONEY MACHINE\n• Add Coins — more coins means more bounces, means more cash\n• Add Pads — expand your setup and keep every coin in play\n• Merge — combine coins into rare, high-value versions\n• Reach your cash goals to unlock new levels and bigger rewards\n\nEASY TO PLAY, HARD TO PUT DOWN\n• One-hand gameplay, perfect for short breaks or long chill sessions\n• Simple controls anyone can pick up in seconds\n• Satisfying sounds and juicy visual feedback with every bounce\n• Idle progression — your coins keep bouncing while you strategize your next upgrade\n\nPERFECT FOR FANS OF:\nIdle games, clicker games, merge games, coin pusher games, money games, and anyone who loves watching numbers go up!\n\nStart with a single humble coin and bounce your way to a fortune.",
+   "release_notes": "- Bug fixes and improvements",
+   "file_size_bytes": 258267136,
+   "min_os": "15.0",
+   "version": "1.5.0",
+   "release_date": "2026-11-24",
+   "rating": 4.67636,
+   "rating_count": 1307,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/coin-bounce/id6825053673?uo=4",
+   "fetched_at": "2026-12-07T19:57:42+08:00"
+  },
+  "Sandy Bus: Masterpiece": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Sandy Bus: Masterpiece",
+   "country": "us",
+   "track_id": 6807326174,
+   "seller": "Finger Rush Limited",
+   "genres": [
+    "Games",
+    "Casual",
+    "Puzzle"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/7e/13/ff7e131d-7963-331f-5f53-6e0071d75217/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/c1/bc/2cc1bc0c-dc49-898a-6c7e-cabbf1ddc0f5/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/9a/12/cf9a1245-cd1a-9fe7-089b-738910a4d6d8/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/01/40/250140ae-12d6-fee6-09cd-a281d21d4360/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/fc/2c/e4fc2c45-a291-8ccc-26c3-764176864482/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/ba/44/2aba4497-4975-7861-9189-0df1ab6547e9/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/e1/07/4de107a2-f05d-bfc3-6cc1-901caab22de8/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/4a/a5/634aa52b-f993-7c1e-bf38-62af372a0f0f/7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/54/cd/8a54cd6f-b6b6-4ac2-18b8-bd951291d640/8.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/ad/50/04ad506d-715e-f4c0-1da3-b9c7634834db/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/9d/0c/4d9d0cd6-dbe3-59fb-6ca5-608b2d0bc217/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/49/06/6c49069d-b072-f6a8-623a-9dd67b4f9cae/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/1b/fb/dd1bfba0-659a-f4ed-0869-bfe71fd68c1c/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/fa/a2/e9faa254-4816-10e3-53a9-56fc83879a34/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/4d/e5/354de5a8-2ed3-73a1-6cf5-20b42a80d0e6/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/01/7e/58017e6b-79fa-d78f-afde-f9cea1bcbce0/7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/9c/90/459c9007-cd4b-8c17-2b3e-d8a3e13e4287/8.png/626x1112bb.jpg"
+   ],
+   "description": "Welcome to Sandy Bus: Masterpiece, a colorful bus puzzle game that combines traffic jam strategy with satisfying sand matching. Choose the right bus, collect matching sand, and clear the board layer by layer.\n\nHow to Play\n-Follow the Arrows: Tap a bus to send it in its indicated direction. Make sure the path is clear before moving.\n-Match the Sand: Use each bus to collect accessible sand of the same color.\n-Reveal New Colors: Clear sand and let the remaining layers fall, opening up new matching options.\n-Plan the Order: Choose your sequence carefully to keep routes open and collect all the sand.\n\nGame Features\n-Satisfying Sand Effects: Enjoy colorful grains flowing and settling with every successful collection. Watch the board gradually clear as your plan comes together. \n-Simple Tap Controls: Easy controls let you focus on the puzzle, from your first move to the final match.\n-Growing Challenges: Work through trickier combinations of bus positions, routes, and sand colors as you progress.\n-A Colorful Puzzle Break: Bright visuals and satisfying clears make each level an inviting challenge for a few spare minutes or a longer session.\n\nLook beyond the first available move. Compare the colors, trace the directions, and build a sequence that brings the whole board together. The reward is watching your plan unfold as buses move out and the last grains of sand disappear.\n\nIf you enjoy bus games, parking jam puzzles, and color matching, download Sandy Bus: Masterpiece and start your next sand puzzle. \n\nContact us via: fingerrush.customerservice@outlook.com\nPrivacy Policy：https://sites.google.com/view/pp-fingerrush\nTerms of Service：https://sites.google.com/view/eula-fingerrush/\nPhone: +86 15349689200",
+   "release_notes": "Bug fixes and improvements",
+   "file_size_bytes": 314074112,
+   "min_os": "15.0",
+   "version": "1.0.8",
+   "release_date": "2026-09-25",
+   "rating": 4.65347,
+   "rating_count": 1414,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/sandy-bus-masterpiece/id6807326174?uo=4",
+   "fetched_at": "2026-12-07T19:57:46+08:00"
+  },
+  "挑战趣乐多": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:50+08:00"
+  },
+  "闯了一关": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:54+08:00"
+  },
+  "EGINQUEST エギンクエスト": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:57:57+08:00"
+  },
+  "夜市消不停": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:58:01+08:00"
+  },
+  "地下城与冒险家": {
+   "matched": true,
+   "match_score": 0.923,
+   "match_name": "地下城冒险家",
+   "country": "us",
+   "track_id": 1632526228,
+   "seller": "Fujian Tianxiehui Network Technology Co. LTD",
+   "genres": [
+    "Games",
+    "Roleplaying",
+    "Adventure",
+    "Entertainment"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/8e/8e/c38e8ecc-7558-529e-1052-b9d19a34fa5f/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/a4/53/cca4537a-7137-21a8-7317-85e8593cbdba/c906ed59-a30e-400a-aa58-fe59e89d42a0_3_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/d7/aa/53d7aa74-5a0e-aa9f-b8eb-5b8379393dd2/02c05b1c-a75a-47bb-906d-e1c55fcd98ac_1_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/c9/65/93c9653e-232e-1333-ee1c-c9ef1c9155ea/a4c070be-b2f7-4614-bcc8-27d6599b9342_6_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/6c/48/9c6c4823-6c53-add4-64b7-526671ca1d23/ea8b40ab-9c81-4fab-b78d-d9f26cfec613_5_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/0f/0d/010f0d4a-b57e-5586-3dee-6df51380ba40/927e5e4d-3582-4bb5-9dc3-d478e38c9167_2_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/ff/5e/6aff5e61-ee80-3219-eac6-0e61063758ee/3e6b6418-01cd-4b26-bf1f-615cb0a3ae34_4_U00282208.1242_U0029.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/43/53/00435360-db5c-2459-55cf-aac720035b4b/bed09ac9-d1ee-45ba-aea4-59db0edc0701_1242x2208-3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/4a/91/3d4a91ed-4dca-3fa4-a330-1dd10926c49a/0822db49-21f0-43f4-af85-d2f2655d3e36_1242x2208-2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/43/74/8243744d-7c9a-a331-26ec-ce7a074f7f4d/6d684349-1b1e-4034-9f23-cf718c21d85b_1242x2208-1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/e6/17/8ce61730-b0c7-2bc7-1397-6e29b91efa73/80d8c428-9d27-4753-bf03-77c0760253ba_7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/5a/2b/3a5a2b7f-bb96-f1f7-7d60-f618b7138f69/4c587cdd-8eda-4d51-a59d-f40885643c2d_8__U00281_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/ed/70/e7ed70a2-8ce7-467c-0ab0-7521d6be9699/415636ac-a0fb-491e-a57c-ddb508b23ec5_2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/ff/e7/b5ffe737-0fb5-548f-7b0f-a61156117862/04cb043f-5405-4aa5-bbed-7a71377bf0d1_1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/08/1f/da081fd7-a46d-ad26-821f-15207e0bc37b/e37530bc-e502-45aa-b5e1-59a69cbd1102_3.png/626x1112bb.jpg"
+   ],
+   "description": "There are five different professions in the dungeon adventurer for you to choose freely. They are the upright and forthright ghost swordsman, the fighter who is good at grasping and hugging close-quarters fighting,\nA bohemian gunner, a magician who uses elemental magic to summon demons, and a cleric who balances offense and defense. Each occupation will be transferred as the level increases.\nAs a result, they have different character abilities, and at the same time, the addition of \"awakening\" gives each character its unique characteristics.\n\"Dungeon Adventurer\" perfectly solves the bottleneck of network delay through the technology leading the world for ten years, introduces a full set of real-time fighting elements,\nIt perfectly reproduces the essence of action fighting games and is a real action online game. Fighting scenes and skill moves that were only possible in various arcades and stand-alones in the past,\nNow it has been perfectly reproduced in \"Dungeon Adventurer\". In the game, players can use delicate operations, sensitive reactions and understanding of skill combinations,\nPlay gorgeous combos and finally defeat your opponent. As the characters gradually become stronger and the player's understanding of the game deepens, more and more skill sets can be explored and used,\nThe improvement of combat skills is endless, and you will encounter different opponents every day to achieve breakthroughs in combat skills.\nDungeon Adventurer has cool costumes, each costume will bring players attribute enhancement and appearance changes, you can freely choose your favorite costume in the game,\nYou can also synthesize costumes to improve costume attributes. The weapon and armor enhancement system in the game can strengthen and upgrade any weapon and armor you like.\nUnlike other games, there is no cap for strengthening, as long as you have confidence, courage, and a little luck, you will create unparalleled artifacts in \"Dungeon Adventurer\"!\nThe game's unique balance system perfectly solves the role level gap between players when competing. Every time you enter the arena, there will be a balance for automatic balance,\nPut you and your opponent on the same starting line. No longer have to worry about the opponent's level, let you completely rely on your own experience and wisdom to defeat your opponent and win honor.\nDungeon Adventurers didn't receive much attention when it first tested in South Korea. But the actual performance that followed made all players and industry peers look up with admiration.\nAfter being introduced to Japan, although the local online game market is not very developed, \"Dungeon Adventurer\" has achieved the same excellent operational results.\nWith the high number of online players in the two countries and the arcade fighting boom, \"Dungeon Adventurer\" has risen from the dark horse of the year to the king of \"national-level online games\" in one fell swoop.\nNow, it has come, for you who love games, how can you miss it?",
+   "release_notes": "新增2024天空史詩時裝、修正群峰島噩夢模式",
+   "file_size_bytes": 1981548544,
+   "min_os": "9.0",
+   "version": "3.1",
+   "release_date": "2022-07-29",
+   "rating": 2.625,
+   "rating_count": 16,
+   "price": "Free",
+   "advisory": "9+",
+   "url": "https://apps.apple.com/us/app/%E5%9C%B0%E4%B8%8B%E5%9F%8E%E5%86%92%E9%99%A9%E5%AE%B6/id1632526228?uo=4",
+   "fetched_at": "2026-12-07T19:58:04+08:00"
+  },
+  "爆笑老爷爷": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:58:07+08:00"
+  },
+  "Play Any": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Play Any",
+   "country": "us",
+   "track_id": 6782400986,
+   "seller": "CROSSAPP LP",
+   "genres": [
+    "Games"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/18/6b/ef186baf-7901-0a73-42df-15e8cc811666/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/d1/97/58d1972f-db6f-5ca1-12c3-93086c6bf8b6/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/6a/d8/b76ad865-7257-4471-1a7d-29f786d2dbf6/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/0a/67/1c0a6737-c685-7413-2f8b-a9196dc85339/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/8a/13/4e8a1362-b89d-c17a-8fdc-79128413d2c9/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/83/ba/4f83baae-39cf-12a5-6ee6-7ace113f0223/5.png/626x1112bb.jpg"
+   ],
+   "description": "Play your favorite  games across your devices with PlayAny.\n\nConnect your supported gaming platforms, launch compatible games, and enjoy high-quality cloud gaming wherever you are.\n\nFEATURES\n\n• Play supported  games from connected platforms \n• Cloud gaming optimized for mobile devices\n• Continue playing across multiple devices\n• Controller support\n• Fast and simple setup\n• Low-latency game streaming\n• Access your gaming library from anywhere - We Support top Titles and More than 100+ games \n\nHOW IT WORKS\nConnect your supported gaming platform\nAccess compatible games\nStart your cloud gaming session\nPlay from your iPhone, iPad, or other supported devices\n\nSUPPORT & FEEDBACK\nNeed help or want to share feedback? Contact our team:\nhttps://playany.net/contact\n\nLEGAL\nPrivacy Policy:\nhttps://playany.net/privacy\n\nTerms of Use:\nhttps://playany.net/terms\n\nIMPORTANT\nCloud gaming session time can be purchased through in-app purchases.\nPlayAny provides cloud gaming access only.\nGame licenses are not included and may require ownership through the corresponding gaming platform.",
+   "release_notes": "Controls improvements\nStream optimisation\nMinor bugs fixes",
+   "file_size_bytes": 85216256,
+   "min_os": "17.0",
+   "version": "2.5",
+   "release_date": "2026-07-06",
+   "rating": 4.72356,
+   "rating_count": 2800,
+   "price": "Free",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=4",
+   "fetched_at": "2026-12-07T19:58:11+08:00"
+  },
+  "的确很烧脑": {
+   "matched": false,
+   "fetched_at": "2026-12-07T19:58:15+08:00"
+  },
+  "植物大战僵尸2-联机加好友": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "植物大战僵尸2-联机加好友",
+   "country": "cn",
+   "track_id": 639516529,
+   "seller": "PopCap",
+   "genres": [
+    "游戏",
+    "娱乐",
+    "策略",
+    "益智解谜"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/29/3e/67293edb-1320-5097-9720-be69f1c580c1/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/c1/9f/25c19f54-ea03-a03a-2abf-6720911f48b0/2796x1290-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/17/70/19177072-31ab-cb55-7188-3fce72cdb6e0/2796x1290-2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/37/62/b337622e-394e-833d-737e-9fff110b9b17/2796x1290-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/2a/5b/bb2a5b64-1ce3-ff65-b738-ef8600be3e15/2796x1290-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/db/8b/ccdb8b0c-18f7-2b5f-1759-2d02b65cd797/2796x1290-5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/ad/e7/06ade7f2-d5da-aa5e-889d-2cc4b8a7b387/2732x2048-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/b9/90/36b9902d-7a39-7f3d-2cae-71c5ab08b993/2732x2048-2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/f9/89/8ef989ff-d1c6-23e1-638a-765437708b06/2732x2048-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/11/06/96110673-55a2-afe2-1ace-60d1eded10f5/2732x2048-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/52/23/0e52232a-1f9e-76cb-0a0a-6f1952abc146/2732x2048-5.jpg/626x1112bb.jpg"
+   ],
+   "description": "《植物大战僵尸 2》经典塔防策略手游，奇妙时空之旅正式开启！植物与僵尸的史诗对决跨越多重时空维度，全新植物阵容、特色僵尸与创新玩法重磅登场。依托触屏操作革新传统塔防体验，玩家可以亲手参与僵尸抵抗战，搭配植物能量与手势道具，用全新策略守护大脑。跟随疯狂戴夫开启穿越时空的冒险，在全球亿万玩家喜爱的经典 IP 中，感受休闲塔防的无限乐趣。\n\n前作《植物大战僵尸》累计斩获超过 30 项年度最佳游戏奖项，在全球拥有亿万粉丝，本作延续经典玩法并全面升级，带来更丰富的策略体验。\n\n【丰富植物僵尸 策略布阵玩法】\n菜问、火龙草、闪电芦苇等强力植物加入草坪护卫队，打造你的专属战斗阵容。神秘埃及法老僵尸、海盗港湾海盗僵尸、狂野西部淘金僵尸等特色僵尸随关卡逐步登场，不同世界的僵尸各怀绝技，持续挑战你的布局智慧与应变能力。\n\n【能量技能系统 触屏手势操作】\n全新植物能量系统与手势道具机制，革新塔防战斗体验。消耗能量豆激发植物潜能，通过捏合、轻弹、划动等触屏操作直接干预战场，灵活调整防守阵线，用更多样的战术守住你的大脑。\n\n【多重主题世界 关卡挑战升级】\n穿越古老埃及陆地、狭窄海上甲板、晃动西部铁轨等多重主题世界，每个世界都有独特的关卡机制与挑战。关卡三星评价系统带来丰富的重玩乐趣，不断突破你的塔防策略极限。\n\n【休闲迷你游戏 玩法丰富多样】\n除传送带、坚不可摧、植物危机等经典迷你游戏外，更有种子保卫战、木乃伊记忆、加农炮之战、围栏之战等全新休闲玩法，紧张战斗之余体验多样乐趣，玩法丰富不重样。\n\n【成就排行系统 解锁全部冒险】\n加入游戏中心成就排行榜，与全球玩家比拼塔防实力。更多新奇关卡与隐藏挑战持续解锁，快来开启属于你的时空冒险之旅！\n友情提示：小心疯鸡！",
+   "release_notes": "“戴夫杯”开启全新赛季，参与赛博“斗蛐蛐”获取限定装扮！好友系统重磅上线，这次能拉着你的好朋友一起组队游玩“戴夫杯”哦！\n\n【戴夫杯焕新回归 好友系统重磅上线】\n在经过一系列优化后，戴夫杯重磅回归，这次将能邀约好友体验更精彩的“赛博斗蛐蛐”！\n全新好友系统：邀请好友、创建房间，一起角逐戴夫杯！\n全新好友系统隆重上线！编辑个性资料卡，展现独特审美。添加好友，点赞有礼，还能开启友情宝箱收获惊喜奖励！\n\n【万圣惊魂夜 全新敌人来袭】\n万圣主题秘境限时开启，神秘新僵尸来袭！传说中的生物——“狼人”出现了！狼人僵尸受到一定伤害后，将变身狼形态，向植物方不断发起蓄力冲撞，造成高额伤害。传闻中，外貌凶狠的狼人非常害怕幽灵，当TA变身狼形态的时候，不妨派出幽灵辣椒来吓唬TA~\n全新机制「古堡铠甲」。古堡铠甲会警戒当前距离内的所有单位，不分植物和僵尸。发现目标后，古堡铠甲会移动至目标面前，举起大剑蓄力劈砍，对自身格及前方一格内的所有单位造成大量伤害！\n\n【新植物 新五阶】\n新植物伙伴加入这场万圣派对！\n「聚焦芒果」聚焦芒果可以根据僵尸的位置自动切换攻击方式。对近处的僵尸发射锥形光线，持续照射并造成伤害；被光线焦点持续照射的僵尸会逐渐积累热值，达到一定时间后将被高温消融。当僵尸处于其他行或距离较远时，则会投掷巨型芒果，对落点范围内的僵尸造成伤害！\n「弹簧豆」喜提五阶新能力，普通攻击时有概率将僵尸弹至高空，一段时间后坠落，对落点范围的僵尸以及被弹起僵尸造成高额伤害；如果弹起目标为巨人僵尸，则可额外将范围内的部分中小体型僵尸震起，滞空期间可配合三叶草等植物吹飞！\n\n【万圣派对 装扮上新】\n「气流水仙花」超级装扮登场，梦幻花仙造型，唯美特效，绚丽多姿，召唤翩翩蝴蝶！等你收入囊中！\n「黏弹糯米」全新装扮活动获取，降妖除僵，法力无边。不要错过哦~\n此外，「复制松果」全身装扮，「阳光鼠尾草」、「樱桃炸弹」、「能量花」等多款植物装扮也将在新版本上线，快来给植物伙伴们换上新衣吧！\n\n【全新版本 体验升级】\n无尽模式即将迎来“地宫”地图，再战地宫之主，挑战自身极限！\n双人对决开启全新赛季，新增「胡桃夹子僵尸」、「正向传送僵尸」、「机甲小鬼僵尸」、「角斗士僵尸」、「说唱僵尸」，带来全新战术体验。\n响叮当全新玩法“术士”响叮当开启，搭建你的植物阵容，在限定时间内对南瓜术士造成尽可能多的伤害，获取丰厚奖励！\n双十一狂欢购物节即将开启，精彩内容不断，就等你来啦！",
+   "file_size_bytes": 2966897664,
+   "min_os": "15.0",
+   "version": "4.3.1.423",
+   "release_date": "2013-08-01",
+   "rating": 3.73956,
+   "rating_count": 587628,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82-%E8%81%94%E6%9C%BA%E5%8A%A0%E5%A5%BD%E5%8F%8B/id639516529?uo=4",
+   "fetched_at": "2026-12-07T19:58:17+08:00"
+  },
+  "Slice Away! - Physics Puzzle": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Slice Away! - Physics Puzzle",
+   "country": "us",
+   "track_id": 6818054527,
+   "seller": "PICKCEL GAMES OYUN VE YAZILIM ANONIM SIRKETI",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2e/f7/a62ef767-32ba-346c-5859-390859ef97db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/a4/b5/17a4b508-cb63-1665-867c-51595126ba1d/1206x2622_challengeyourself.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/44/23/12442361-7239-625a-f614-d47776f86569/1206x2622_cleartheboard.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/c4/c6/88c4c61e-18be-6225-2106-86a1258a7054/1206x2622_relievestress_U0021.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dd/01/6fdd01dc-883c-f92c-7e1f-78719723704e/Image_Sequence_218_0000.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/fe/d3/31fed39d-ff51-32b4-aac3-3e6aa4322600/Image_Sequence_217_0000.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/ad/b2/89adb2a5-9a8c-96cc-b509-72447086e7d5/1206x2622_solvepuzzles_U0021.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/fd/9c/1ffd9c05-5efc-041a-dfee-42a578046056/2064x2752_Challenge_Yourself.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/6c/b5/706cb5f4-1a1b-16c4-87c4-d346b3457a28/2064x2752_cleartheboard.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/90/ca/f590ca04-e46a-3d20-a90f-ad68753d2979/2064x2752_relievestress_U0021.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/92/c3/3592c370-ab04-83f4-92a7-dc3315de2b90/2064x2752_solvepuzzles_U0021.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/a8/11/c7a81134-bf7b-1361-65ff-2e2b57777947/Image_Sequence_114_0000.jpg/626x1112bb.jpg"
+   ],
+   "description": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall into the grinder below. Your goal is to clear the board within the available moves.\n\nPlan your cuts, work around obstacles, and make every move count.\n\nFeatures\n\nColorful 3D levels\n\nFruits, shapes, and other objects to slice\n\nPhysics-based cutting and falling\n\nSimple rules, smart decisions\n\nLimited moves in each level",
+   "release_notes": "Bug Fixes and Improvements",
+   "file_size_bytes": 279099392,
+   "min_os": "15.0",
+   "version": "6",
+   "release_date": "2026-10-17",
+   "rating": 4.87605,
+   "rating_count": 5478,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?uo=4",
+   "fetched_at": "2026-12-07T19:58:20+08:00"
   }
  }
 }

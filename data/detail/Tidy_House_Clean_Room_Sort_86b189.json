@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "name": "Tidy House: Clean Room Sort",
+ "updated_at": "2026-12-07",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shycheese",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6829605223"
+  },
+  "first_seen": "2026-12-05",
+  "appearances": 3,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（手绘扁平 + 斜 45 度俯视）",
+  "art_style": "手绘扁平卡通，暖色室内场景，物品为单张切片",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 1,
+   "physics": 1,
+   "logic": 2,
+   "data": 1,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "art": "395MB 基本全是美术：每关一整张手绘场景（食堂/影院/教室/办公室）+ 数十种物品切片，是唯一随关卡数线性增长的成本",
+   "engine": "点击拾取 + 槽位 + 分类配额，任何 2D 引擎现成模板都能承载，技术不构成门槛",
+   "logic": "关卡是「物品摆位 + 分类配额」的配置活，没有算法难度，但需要一套批量摆位的关卡编辑器",
+   "anim": "近乎无动画，只有物品飞入槽位与入箱的位移反馈",
+   "physics": "无物理，点击即吸附",
+   "audio": "通用拾取音效 + 轻 BGM，无定制配乐",
+   "server": "纯单机，无联网",
+   "data": "无养成线，只有关卡进度，连金币系统都没有"
+  },
+  "asset_notes": "成本结构极干净：代码量小、钱全在美术。每关一张场景图 + 一套物品切片，可 AI 生图打底 + 人工修边，但无法程序化生成。这正是同公式被快速复制的原因。",
+  "notes": "与「Tidy House - 収納アイテム探しゲーム」为同一产品的地区版本，同一 trackId 6829605223、同一卖家 SUPLIFE PTE. LTD.、同一包体、同一上线日 2026-11-18，按同一产品同分，两条目只差商店名与语言。开发者为个人开发者 Shycheese，SUPLIFE PTE. LTD. 是新加坡发行壳。该应用靠反复改名吃搜索量：Hidden Object Game → Find Hidden Room → Clean Room Sort → Find Objects（安卓）。安卓侧包名 find.tidy.house.sort.puzzle.game、138.9MB、10 万+ 安装、4.74 分 701 条，日区 Google Play 益智新游免费榜第 2。与 Circle Games 的《Tidy Room! / お部屋片付け!》是同公式同日上线的不同产品，非同一款。",
+  "cost_score": 1.75,
+  "cost_level": "极低"
+ },
+ "play": {
+  "core_loop": "屏幕上是一间乱掉的屋子，散落着几十件物品；顶部三个分类箱写着「爆米花 2/6」「薯片 1/4」「餐具 0/4」，中间是一条 6-7 格的暂存槽。玩家点物品收进槽里，凑够同类自动进箱；槽满且放不下新物品时本局直接结束。一关就是把这屋子清空。",
+  "highlights": [
+   "「点一下，世界就变整齐」的即时反馈是全部爽点：每点一件画面上的混乱就少一分，视觉松弛感替代了传统消除的爆炸反馈",
+   "槽位是唯一紧张源：只有 6-7 格，捡什么、先清哪类、留不留空位全靠一眼判断，把无脑点击变成轻策略",
+   "无倒计时无体力，失败只有「槽满」一种，压力曲线由玩家自己的贪心决定",
+   "主题场景本身是奖励：食堂、影院、教室，每关先看这间屋子乱成什么样，猎奇感驱动下一关"
+  ],
+  "innovations": [
+   "把「整理/收纳」这类 ASMR 内容做成可失败的游戏：传统整理类没有失败条件，它用槽位上限造出唯一失败点",
+   "失败判定从「时间/步数」换成「容器容量」——玩家不是被计时器催，是被自己的贪心挤死"
+  ],
+  "target_user": "25-45 岁泛休闲女性用户为主，通勤与睡前碎片时间，偏好 ASMR/解压内容",
+  "monetization": "IAA 重度：激励视频用于加槽位/续关，插屏在关卡间隙；玩家评论点名「一关看 7 条广告」「看完广告也过不去」，广告过载是口碑主要扣分项",
+  "lifecycle": "短平快：靠 ASO 改名 + 多区铺榜冲量，11-18 上线、两周内美区免费榜最高第 2，12-06 回落到第 8，属典型搜索量与买量驱动的短周期产品"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "机制极干净——点击收集 + 有限槽位 + 分类配额，代码一周能做，美术是唯一成本。但「换肤即差异化」这一档已被用完：三周内同公式至少上线 6 款，居家/食堂/影院/教室的题材位基本占满，照抄就是第 7 个。必须改一环结构才有位置。",
+  "suggestions": [
+   "把「三个分类箱」换成「一位客人的点单」：先给单再收，注意力从「数配额」变成「先找目标」，成本不变但玩法重心完全不同",
+   "题材换到还没人占的空位：医院急诊清创、工地废料分拣、快递驿站爆仓，避开已被用尽的居家场景",
+   "给暂存槽加一次激励视频扩容，把唯一判负点变成救场点——原作只有判负没有救人，这一改同时提升留存与广告位",
+   "单关从「清空整间屋子」改成「按订单交付三批」，一关拆成三个小高潮，适配更短会话"
+  ],
+  "risks": [
+   "同公式三周内已上线 6 款以上，题材与玩法双饱和，买量成本被抬高",
+   "美术是唯一成本且随关卡数线性增长，做不到 50 关以上没有长线内容",
+   "广告过载已被玩家公开点名，照搬变现节奏会直接踩口碑坑",
+   "ASO 改名 + 多区铺榜依赖买量预算，小团队学不来这套分发"
+  ],
+  "effort": "20–30 人日（1 前端 + 1 美术，复用现成关卡编辑器）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "「点一下世界就变整齐」的即时反馈能替代刷短视频：上线两周美区免费榜最高第 2、4.82 分 838 条，这个量不是纯买量撑的"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（散的东西点进对应箱子），零教学成本；但去掉「槽满即判负」就只剩收拾房间、没有紧张感，这层必须留"
+    },
+    {
+     "lens": "业务",
+     "text": "暂存槽 + 分类配额是纯前端组件，无服务端无养成无联网，接进现成活动位约一周开发量，性价比在所有候选里最高"
+    },
+    {
+     "lens": "业务",
+     "text": "这个公式三周被 6 家抄完说明供给端饱和——我们要的是那个组件，不是又一个独立产品，现在正是拿组件最便宜的时候"
+    }
+   ],
+   "how": [
+    "把「点击收集 → 6-7 格暂存 → 三箱配额」整块抽成组件，做一个 7 天限时活动（场景换成自有 IP 的房间），一周内看参与率与次日留存",
+    "暂存槽满时不直接判负、改成看广告加 3 格，在同一活动里 A/B「判负 vs 救场」两种失败处理，对比完成率"
+   ],
+   "gain": [
+    "拿到一套零服务端、零养成的纯前端活动组件，后续换主题即可复用，边际成本只剩美术",
+    "「判负 vs 救场」对完成率与广告渗透的差值，可直接用于其他限时活动的失败设计",
+    "美术可 AI 生图打底 + 人工修边批量产出（每关一张场景图），产能与成本可预估",
+    "明确不立项做独立产品，省掉一次注定撞车的评估与排期"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Shycheese 是个人开发者、SUPLIFE PTE. LTD. 是新加坡发行壳，自研自发，没有代理或联运的对接入口",
+    "核心资产是 ASO 改名与多区铺榜的执行力而不是产品，没有可谈的授权或并购价值"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商大促凑单",
+     "how": "把「三个分类箱」改成「满减/赠品/包邮三个池」，物品即商品，配额即门槛，槽位上限当购物车容量"
+    },
+    {
+     "scene": "企业培训知识归类",
+     "how": "把物品换成知识点卡片，三个箱子换成三道分类题，错放即占用暂存位"
+    }
+   ]
+  },
+  "summary": "机制可整块搬进活动位；同公式已饱和，别独立立项"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/aa/8d/baaa8d12-6bc8-7bfa-48ae-71355724c916/5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/e0/24/5ae024a2-d16e-6372-d3c8-a8c89462bb1a/4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/a6/f7/2ba6f76e-9c22-3e9e-f81b-041372325d00/1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ef/15/7def1540-a4fc-0df2-407d-009062311ce9/2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/1c/b7/191cb7cc-d4b6-f100-9e25-74c0a8bb12cc/3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a3/60/c4a36071-a753-e378-0444-4978857ed9ad/ipad5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/82/a9/4382a960-c2f5-2f3b-965b-51a5ae57385e/ipad4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/51/47/705147a6-3dba-7cef-8f3c-69f3564afba7/ipad1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/54/97/d754972c-010b-f07a-e690-49e5110c8945/ipad2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/dc/2c/1bdc2c0f-ae93-f216-43b0-d8c8b8677caf/ipad3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "与「Tidy House - 収納アイテム探しゲーム」为同一产品：同一 trackId 6829605223、同一卖家 SUPLIFE PTE. LTD.、同一包体 395.7MB、同日 2026-11-18 上线",
+   "level": "confirmed"
+  },
+  {
+   "claim": "美区 4.82 分 838 条评分，版本 1.3（2026-12-03 更新），337-395MB，最低 iOS 15.0",
+   "level": "confirmed"
+  },
+  {
+   "claim": "美区免费榜：12-05 第 2，12-06 回落至第 8；多区在榜（台 #7、加 #14、韩 #17、澳 #21、日 #28）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "安卓版 Tidy House: Find Objects（find.tidy.house.sort.puzzle.game）138.9MB、10 万+ 安装、4.74 分 701 条，日区益智新游免费榜第 2",
+   "level": "confirmed"
+  },
+  {
+   "claim": "应用多次更名（Hidden Object → Find Hidden Room → Clean Room Sort → Find Objects），属 ASO 改名策略",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩家评论点名广告过载（「一关看了 7 条广告」），来自 Google Play 评论",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity：无官方披露，按 2D 点击类小游戏通行选型推断",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+  "https://gamedropdaily.com/mobile/tidy-house-clean-room-sort",
+  "https://mwm.ai/apps/tidy-house-clean-room-sort/6829605223",
+  "https://www.appbrain.com/app/tidy-house-find-objects/find.tidy.house.sort.puzzle.game"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（手绘扁平 + 斜 45 度俯视）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Tidy House: Clean Room Sort",
+  "country": "us",
+  "track_id": 6829605223,
+  "seller": "SUPLIFE PTE. LTD.",
+  "genres": [
+   "Games",
+   "Casual",
+   "Puzzle"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/aa/8d/baaa8d12-6bc8-7bfa-48ae-71355724c916/5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/e0/24/5ae024a2-d16e-6372-d3c8-a8c89462bb1a/4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/a6/f7/2ba6f76e-9c22-3e9e-f81b-041372325d00/1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/ef/15/7def1540-a4fc-0df2-407d-009062311ce9/2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/1c/b7/191cb7cc-d4b6-f100-9e25-74c0a8bb12cc/3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a3/60/c4a36071-a753-e378-0444-4978857ed9ad/ipad5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/82/a9/4382a960-c2f5-2f3b-965b-51a5ae57385e/ipad4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/51/47/705147a6-3dba-7cef-8f3c-69f3564afba7/ipad1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/54/97/d754972c-010b-f07a-e690-49e5110c8945/ipad2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/dc/2c/1bdc2c0f-ae93-f216-43b0-d8c8b8677caf/ipad3.png/626x1112bb.jpg"
+  ],
+  "description": "Is your desk a mess? Spend ten minutes tidying with your fingertips and regain that clean feeling and sense of accomplishment.\n\nWhen items are scattered around the room, just tap to collect them into the item bar above, sort them according to the target categories shown above—shirts, phones, snack bags, etc.—and gather the required quantities. Finish and you'll get the satisfying feeling of clearing the level. But if the temporary storage fills up and you can't place more items, the challenge ends early. You'll appreciate these details:\n- Intuitive controls: tap-to-collect gives immediate visual feedback, so every tidy has a rhythmic feel;\n- Limited temporary slots create strategic choices: when to clear first and when to leave space open—testing both observation and judgment;\n- Short, punchy rounds fit fragmented playtimes—one quick game completes a small goal.\nThis is a relaxed yet slightly challenging fingertip-tidying experience: observe, tap, decide, complete. Levels move at a brisk pace, ideal for anyone looking to relax and feel accomplished during spare moments. Ready to tidy up and make both what you see and how you feel neater?",
+  "release_notes": "Added new levels. Come take on the challenge.",
+  "file_size_bytes": 395719680,
+  "min_os": "15.0",
+  "version": "1.3",
+  "release_date": "2026-11-18",
+  "rating": 4.82458,
+  "rating_count": 838,
+  "price": "Free",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?uo=4",
+  "fetched_at": "2026-12-07T19:56:53+08:00"
+ },
+ "slug": "Tidy_House_Clean_Room_Sort_86b189"
+}
