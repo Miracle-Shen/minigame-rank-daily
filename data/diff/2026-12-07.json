@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-07",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 15,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0ad978920a831b66",
+          "publisher_id": 0
+        },
+        {
+          "rank": 18,
+          "name": "爆笑老爷爷",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx4eb0ca4927a9c296",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "贪吃蛇大作战",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxf4ac0077b6ffb1e7",
+          "publisher_id": 20002385
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0ad978920a831b66",
+          "publisher_id": 0
+        },
+        {
+          "rank": 18,
+          "name": "爆笑老爷爷",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx4eb0ca4927a9c296",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [
+        {
+          "rank": 10,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0ad978920a831b66",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "神器传说",
+          "category": "休闲",
+          "category_rank": 13,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳全民互动科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxf6f9346dd7545588",
+          "publisher_id": 20012312
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0ad978920a831b66",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx8f54d0cf1faf013f",
+          "publisher_id": 20002386
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "解开你的结",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfb5d8de0653c770407",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 9,
+          "name": "这局我能行",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd8a4ae1946c554d307",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 14,
+          "name": "挑战趣乐多",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麒游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt82bbf4061cddbe6102",
+          "publisher_id": 20242524
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 16,
+          "name": "我在古代有座城",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f5659ebb12dfe7407",
+          "publisher_id": 20162307
+        }
+      ],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "音悦节奏球",
+          "category": "节奏",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门真嘟假嘟网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf01f86a26f1520f507",
+          "publisher_id": 20192412
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 14,
+          "name": "挑战趣乐多",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麒游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt82bbf4061cddbe6102",
+          "publisher_id": 20242524
+        },
+        {
+          "rank": 16,
+          "name": "我在古代有座城",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f5659ebb12dfe7407",
+          "publisher_id": 20162307
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 1,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "解开你的结",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfb5d8de0653c770407",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 9,
+          "name": "这局我能行",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd8a4ae1946c554d307",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 14,
+          "name": "挑战趣乐多",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州麒游网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt82bbf4061cddbe6102",
+          "publisher_id": 20242524
+        },
+        {
+          "rank": 16,
+          "name": "我在古代有座城",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f5659ebb12dfe7407",
+          "publisher_id": 20162307
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "四季合合",
+          "category": "合成",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt210457b9be35faff07",
+          "publisher_id": 20002380
+        },
+        {
+          "rank": 16,
+          "name": "手机反恐特别行动",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都疾风劲趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt1d496bf48278820a07",
+          "publisher_id": 20052309
+        },
+        {
+          "rank": 20,
+          "name": "次神光之觉醒",
+          "category": "放置挂机",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京雪境科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf50b83b66a377fc402",
+          "publisher_id": 20242348
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        },
+        {
+          "rank": 16,
+          "name": "夜市消不停",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd0fea6434e85f71d02",
+          "publisher_id": 20002404
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "战将大乱斗",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳聚上宝网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt53fc2541cd857c7602",
+          "publisher_id": 20302763
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 14,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        },
+        {
+          "rank": 16,
+          "name": "夜市消不停",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd0fea6434e85f71d02",
+          "publisher_id": 20002404
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "无限速",
+          "publisher": "虹吸工作室",
+          "category": "角色扮演",
+          "subcategory": "二次元、美少女、竞速、动作、3D"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 8,
+          "name": "诡秘之主：愚者",
+          "publisher": "祖龙游戏",
+          "category": "诡秘之主",
+          "subcategory": "卡牌、二次元、角色扮演、剧情"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 4,
+          "name": "无限速",
+          "publisher": "虹吸工作室",
+          "category": "角色扮演",
+          "subcategory": "二次元、美少女、竞速、动作、3D"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "无限速",
+          "publisher": "虹吸工作室",
+          "category": "角色扮演",
+          "subcategory": "二次元、美少女、竞速、动作、3D"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "Play Any",
+          "publisher": "CROSSAPP LP",
+          "category": "Games",
+          "app_id": "6782400986",
+          "url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/18/6b/ef186baf-7901-0a73-42df-15e8cc811666/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Play your favorite  games across your devices with PlayAny.\n\nConnect your suppor"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "Word Jam - Screw Puzzle",
+          "publisher": "Zego Global Pte Ltd",
+          "category": "Games",
+          "app_id": "6761419783",
+          "url": "https://apps.apple.com/us/app/word-jam-screw-puzzle/id6761419783?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/4d/e8/fb4de887-4fbd-28dd-d6d7-43e8b17378b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Get ready to twist, turn, and spell your way to victory in Word Jam – Screw Puzz"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "Play Any",
+          "publisher": "CROSSAPP LP",
+          "category": "Games",
+          "app_id": "6782400986",
+          "url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/18/6b/ef186baf-7901-0a73-42df-15e8cc811666/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Play your favorite  games across your devices with PlayAny.\n\nConnect your suppor"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "Play Any",
+          "publisher": "CROSSAPP LP",
+          "category": "Games",
+          "app_id": "6782400986",
+          "url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/18/6b/ef186baf-7901-0a73-42df-15e8cc811666/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Play your favorite  games across your devices with PlayAny.\n\nConnect your suppor"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "植物大战僵尸2-联机加好友",
+          "publisher": "PopCap",
+          "category": "游戏",
+          "app_id": "639516529",
+          "url": "https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82-%E8%81%94%E6%9C%BA%E5%8A%A0%E5%A5%BD%E5%8F%8B/id639516529?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/29/3e/67293edb-1320-5097-9720-be69f1c580c1/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "《植物大战僵尸 2》经典塔防策略手游，奇妙时空之旅正式开启！植物与僵尸的史诗对决跨越多重时空维度，全新植物阵容、特色僵尸与创新玩法重磅登场。依托触屏操作革新传统"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "QQ飞车",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1235504705",
+          "url": "https://apps.apple.com/cn/app/qq%E9%A3%9E%E8%BD%A6/id1235504705?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/e2/1b/9de21bed-b574-408f-8b0f-46f4471fd2d0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "腾讯十年经典，唯一官方正版《QQ飞车手游》，全球累计注册用户突破2亿，全民竞速手游不可不玩！\n\n《QQ飞车手游》由端游原班人马倾情打造，采用最新的渲染方式，为玩"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "植物大战僵尸2-联机加好友",
+          "publisher": "PopCap",
+          "category": "游戏",
+          "app_id": "639516529",
+          "url": "https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82-%E8%81%94%E6%9C%BA%E5%8A%A0%E5%A5%BD%E5%8F%8B/id639516529?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/29/3e/67293edb-1320-5097-9720-be69f1c580c1/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "slogan": "《植物大战僵尸 2》经典塔防策略手游，奇妙时空之旅正式开启！植物与僵尸的史诗对决跨越多重时空维度，全新植物阵容、特色僵尸与创新玩法重磅登场。依托触屏操作革新传统"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "Slice Away! - Physics Puzzle",
+          "publisher": "Pickcel Games",
+          "category": "ゲーム",
+          "app_id": "6818054527",
+          "url": "https://apps.apple.com/jp/app/slice-away-physics-puzzle/id6818054527?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2e/f7/a62ef767-32ba-346c-5859-390859ef97db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "グルメ・ジャーニー",
+          "publisher": "Century Games Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6471045672",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AB%E3%83%A1-%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC/id6471045672?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/8a/1c/858a1c19-695a-ff97-3118-8d7e5ae6dced/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "指先ひとつで世界旅行！新感覚『旅する』マージパズル登場！\n\n「グルメ・ジャーニー」のルールはとっても簡単！同じ食材を重ねて、新しい料理に進化させるだけ！サクサク"
+        },
+        {
+          "rank": 19,
+          "name": "ゴシップハーバー：マージ & ストーリー",
+          "publisher": "Microfun Limited",
+          "category": "ゲーム",
+          "app_id": "1623318294",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B4%E3%82%B7%E3%83%83%E3%83%97%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC-%E3%83%9E%E3%83%BC%E3%82%B8-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC/id1623318294?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/a1/fd/4ca1fdd3-ba93-ccf6-ad12-76a2260e0eab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ゴシップハーバーへようこそ！\n離婚、裏切り、破壊——クインのブリムウェーブでの平穏な暮らしが少しずつ狂い始めている。クインとともにこの島の秘密を探り、事件の黒幕"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "Slice Away! - Physics Puzzle",
+          "publisher": "Pickcel Games",
+          "category": "ゲーム",
+          "app_id": "6818054527",
+          "url": "https://apps.apple.com/jp/app/slice-away-physics-puzzle/id6818054527?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2e/f7/a62ef767-32ba-346c-5859-390859ef97db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "Slice Away! - Physics Puzzle",
+          "publisher": "Pickcel Games",
+          "category": "ゲーム",
+          "app_id": "6818054527",
+          "url": "https://apps.apple.com/jp/app/slice-away-physics-puzzle/id6818054527?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/2e/f7/a62ef767-32ba-346c-5859-390859ef97db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
