@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T20:01:05+08:00",
+ "generated_at": "2026-12-08T12:14:14+08:00",
  "source": "today",
  "total": 149,
- "pending": 60,
- "done": 89,
+ "pending": 56,
+ "done": 93,
  "with_icon": 35,
  "entries": [
   {
@@ -140,66 +140,6 @@
    }
   },
   {
-   "name": "火线精英:突围",
-   "slug": "火线精英_突围_5692ca",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 1
-   },
-   "platform_app_ids": {
-    "douyin": "tt530e25b3cd76d38807"
-   },
-   "publisher": "厦门游戏之家科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-12-05",
-   "appearances": 3,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "不完全燃烧",
-   "slug": "不完全燃烧_0693a4",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 3
-   },
-   "platform_app_ids": {},
-   "publisher": "库洛游戏",
-   "category_l1": "二次元",
-   "category_l2": "ARPG、多人联机、动作",
-   "first_seen": "2026-12-04",
-   "appearances": 4,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
    "name": "沉浸式清洁达人",
    "slug": "沉浸式清洁达人_93bcc3",
    "status": "pending",
@@ -278,68 +218,6 @@
    "category_l2": "卡牌、二次元、角色扮演、剧情",
    "first_seen": "2026-07-06",
    "appearances": 50,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "Tidy House: Clean Room Sort",
-   "slug": "Tidy_House_Clean_Room_Sort_86b189",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/美区免费榜"
-   ],
-   "ranks": {
-    "ios/美区免费榜": 2
-   },
-   "platform_app_ids": {
-    "ios": "6829605223"
-   },
-   "publisher": "Shycheese",
-   "category_l1": "Games",
-   "category_l2": "",
-   "first_seen": "2026-12-05",
-   "appearances": 3,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "Tidy House - 収納アイテム探しゲーム",
-   "slug": "Tidy_House_収納アイテム探しゲーム_5d1baf",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 2
-   },
-   "platform_app_ids": {
-    "ios": "6829605223"
-   },
-   "publisher": "Shycheese",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-11-30",
-   "appearances": 7,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
@@ -2951,6 +2829,37 @@
    }
   },
   {
+   "name": "火线精英:突围",
+   "slug": "火线精英_突围_5692ca",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 1
+   },
+   "platform_app_ids": {
+    "douyin": "tt530e25b3cd76d38807"
+   },
+   "publisher": "厦门游戏之家科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-05",
+   "appearances": 3,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "塔塔冒险队",
    "slug": "塔塔冒险队_6902ee",
    "status": "done",
@@ -3058,6 +2967,35 @@
    "category_l2": "格斗、动作",
    "first_seen": "2026-07-06",
    "appearances": 95,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "不完全燃烧",
+   "slug": "不完全燃烧_0693a4",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 3
+   },
+   "platform_app_ids": {},
+   "publisher": "库洛游戏",
+   "category_l1": "二次元",
+   "category_l2": "ARPG、多人联机、动作",
+   "first_seen": "2026-12-04",
+   "appearances": 4,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3718,6 +3656,37 @@
    }
   },
   {
+   "name": "Tidy House: Clean Room Sort",
+   "slug": "Tidy_House_Clean_Room_Sort_86b189",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 2
+   },
+   "platform_app_ids": {
+    "ios": "6829605223"
+   },
+   "publisher": "Shycheese",
+   "category_l1": "Games",
+   "category_l2": "",
+   "first_seen": "2026-12-05",
+   "appearances": 3,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "Bus Fever Party!",
    "slug": "Bus_Fever_Party_72e650",
    "status": "done",
@@ -3767,6 +3736,37 @@
    "category_l2": "",
    "first_seen": "2026-08-21",
    "appearances": 108,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "Tidy House - 収納アイテム探しゲーム",
+   "slug": "Tidy_House_収納アイテム探しゲーム_5d1baf",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 2
+   },
+   "platform_app_ids": {
+    "ios": "6829605223"
+   },
+   "publisher": "Shycheese",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-11-30",
+   "appearances": 7,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",

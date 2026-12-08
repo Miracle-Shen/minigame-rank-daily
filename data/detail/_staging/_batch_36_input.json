@@ -1,0 +1,191 @@
+{
+ "batch": 36,
+ "total_batches": 36,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_36.json",
+ "games": [
+  {
+   "name": "沉浸式清洁达人",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 2
+   },
+   "category_l1": "其他",
+   "category_l2": "其他",
+   "publisher": "深圳市时间坊贸易有限公司",
+   "first_seen": "2026-12-04",
+   "appearances": 4,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:56:45+08:00"
+   }
+  },
+  {
+   "name": "诡秘之主:愚者",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 8
+   },
+   "category_l1": "诡秘之主",
+   "category_l2": "卡牌、二次元、角色扮演、剧情",
+   "publisher": "祖龙游戏",
+   "first_seen": "2026-07-06",
+   "appearances": 50,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 0.92,
+    "match_name": "诡秘之主",
+    "country": "cn",
+    "track_id": 6756961871,
+    "seller": "Hangzhou Sparknexa Network Co. Ltd.",
+    "genres": [
+     "游戏",
+     "冒险",
+     "角色扮演"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/3f/9a/193f9afd-75c4-b277-e2f5-6b1e51f816f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/49/bc/d849bc73-d25d-8ebe-df35-0373dc00f74b/00_U9996_U56fe.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/1c/d5/6b1cd593-f181-3134-5417-efbb7eacaa1f/1-_U5965_U9edb_U4e3d.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/64/10/706410fe-e19b-017c-32ee-ed8a412e29b6/2-_U514b_U83b1_U6069.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/43/3d/3b433d72-51b7-c033-b60a-4b8946f5d7ff/3-_U963f_U5c14_U6770.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/5b/3e/c65b3e2a-4074-6d2e-51c6-7099d39b8aeb/4-_U4f26_U7eb3_U5fb7.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/bf/03/acbf032d-4516-dd2a-c93e-9ce9cf5541e2/5-_U6234_U8389.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/77/5f/e9775fde-827c-1990-e887-a6ca067f2257/6-_U8001_U5c3c_U5c14.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/33/07/e4330717-5a3d-35ae-07d8-7c0ca4b7ab95/7-_U79d1_U6797.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/22/2a/95222a46-575b-39ce-f855-ee26974e9d3c/8-_U4f5b_U5c14_U601d.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/41/35/2041359f-fc7c-237d-15e5-fe656fa6afae/9-_U6d1b_U8587_U4e9a.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/59/66/2d596680-7ede-585d-a862-5cf41cdae68f/0-_U9996_U56fe.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/f9/b1/b5f9b12f-0dd9-297b-ff57-18f6fdb8a166/01-_U6b21_U4f4d_U9996_U56fe.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/50/fb/9450fb0e-f69c-348b-7f78-0f08424d35fa/1-_U5965_U9edb_U4e3d.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/0e/aa/5a0eaaf4-2272-abff-f1d4-697b9991992b/2-_U514b_U83b1_U6069.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/d6/90/60d690ea-73ad-c65c-3062-3c30554b5394/3-_U963f_U5c14_U6770.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/49/6e/bd496e07-bcfd-30f6-4fa0-fbdc14333b85/4-_U4f26_U7eb3_U5fb7.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/e2/d6/16e2d6b1-edd2-3bce-d29c-5f8e1f005acc/5-_U6234_U8389.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/d4/ae/0cd4ae99-9d44-9839-23d8-8edda9a354ec/6-_U8001_U5c3c_U5c14.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/3f/0e/3a3f0efe-78d9-e067-e79b-e5d4cfde1521/7-_U79d1_U6797.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/6a/cc/ed6accbb-f869-996a-a03c-c34f413d645b/9-_U6d1b_U8587_U4e9a.jpg/626x1112bb.jpg"
+    ],
+    "description": "《诡秘之主》是国内首款由UE5引擎打造的欧式古风神秘学MMO游戏，改编自风靡全球的同名殿堂级白金网文。MMO赛道全精英班底潜心开发，以极致想象力与技术力改写诸多陈规，是你在2026年的网游全新选择。\n\n血月临空，邪神窥视。而你——一个穿越到西方神秘学圈子的中国人，将在老乡“愚者”先生的庇护下，从22条成神途径中做出选择。勇者即将出发，在非凡之路上，你能恪守人性，记得当初为何出发吗？\n\n《诡秘之主》的开发团队是一群传统游戏大厂的“反叛者”。我们的目标不是颠覆谁，而是试试UE5引擎与《诡秘之主》的结合，能把MMORPG的天花板推到多高。我们攻克了曾被视为“不可能在多端支持多人在线”的UE5引擎，新引擎带来极致画面、新机制、新规则。非凡之路，本该如此极致。 \n\n【极致 视界】UE5构筑高清世界，一眼坠入非凡\nUE5引擎加持，不遗余力呈现极致真实感。从晨光里扬起的第一粒灰，到血月下皮肤毛孔的每一次收缩；从教堂石砖上数百年前的刻痕，到街角面包房穿透屏幕的麦香黄油味，再到角色脸上清晰可辨的情绪纹路——你将身临其境般进入那个疯狂与理智交界的时代。\n\n【极致 途径】22条神之途径，让MMO回归扮演\n原著中最富想象力的设定：22条神之途径，每条途径拥有10个晋升序列。从“占卜家”到“诡法师”直至真神“愚者”；从“战士”到“猎魔者”直至真神“黄昏巨人”。感受非凡力量在体内苏醒，感受魔药消化完成那一刻的震颤。序列包罗万象，堪称一部古代神秘学百科全书。\n在《诡秘之主》中，不再有职业、门派，取而代之的是途径、序列、魔药、扮演法与消化进度。但非凡力量从不轻易赠予：若不践行扮演法而强行服药晋升，你极有可能失控为怪物。力量背后永远站着代价。这才是真实的非凡世界——刺激吗？\n\n【极致 疯狂】SAN值警告，理智与疯狂一线之隔\n让SAN值狂掉的，不止是那些肉身畸变的邪门怪物，还有你自己。当你凝视深渊，当疯狂从肉体侵蚀，失控的倒计时便已开始。身体变异只是开胃菜，一旦理智归零彻底崩坏，你将成为昔日战友枪口下最不想面对的那只怪物。在这场疯狂的盛宴里，理智是你维持人性的最后堡垒。\n\n【极致 探索】极致沉浸感，探索欧式古风神秘学都市\n哥特尖顶刺破阴云，巴洛克穹顶画满诡谲。别说教堂剧院，连路边的公共座椅和盥洗室马桶，都带着那股正宗的“欧式古风”气息。\n《诡秘之主》的城市是一张等待被撬开的巨大秘仪地图。墙角那只猫可能比你还擅长讲冷笑话，墙面图腾背后藏着通往隐秘的钥匙，被灵体之线操控的狒狒正在上演荒诞舞蹈。每一个角落都在低声密谋，真相静待发现。\n\n【极致 奇遇】跑团冒险，比努力更重要的是骰子点数\n非凡探索的乐趣是什么？是未知的变数。当奇遇触发，命运的骰子将裁定你的运气。厄运缠身，探索任务难上加难；如果命运眷顾，“不劳而获”的惊喜随时降临。\n\n【极致 经典】重温原著，双线剧情叙事\n原著向剧情线与个人主线双轨并行，互不干扰。在“愚者”先生的默许下，你将翻阅他的历史——重温他初临异世后经历的温馨、友情与危机，回溯那些载入非凡史册的经典战役。但请记住，那是属于克莱恩的传说。\n而在庞大的原著剧情之外，你的非凡故事，仍将由自己书写。\n\n【极致 战斗】四方混战，千人决战非凡之巅\n这是UE5引擎首次在多端实现千人规模对战。猎龙之城上空，四皇战旗撕裂狂风。千人同屏，四方混战，没有永远的朋友，只有随机分配的阵营和必须拿下的中央王城。蒸汽火车的汽笛与攻城车的巨石是冲锋的号角。你能否在这片绞肉机般的战场上稳住阵脚、步步推进，最终成为占领王城之巅的最后赢家？\n\n成为非凡，或者，变成非凡的代价。",
+    "release_notes": "UE5欧式古风神秘学MMO",
+    "file_size_bytes": 2220538880,
+    "min_os": "15.0",
+    "version": "1.1.2",
+    "release_date": "2026-08-18",
+    "rating": 4.4871,
+    "rating_count": 30850,
+    "price": "免费",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/cn/app/%E8%AF%A1%E7%A7%98%E4%B9%8B%E4%B8%BB/id6756961871?uo=4",
+    "fetched_at": "2026-12-07T19:56:48+08:00"
+   }
+  },
+  {
+   "name": "音悦节奏球",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 2
+   },
+   "category_l1": "节奏",
+   "category_l2": "",
+   "publisher": "厦门真嘟假嘟网络科技有限公司",
+   "first_seen": "2026-07-04",
+   "appearances": 56,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-01T12:58:58+08:00"
+   }
+  },
+  {
+   "name": "九霄仙府",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 15
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "上海灵梧科技有限公司",
+   "first_seen": "2026-09-05",
+   "appearances": 4,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "九霄仙府",
+    "country": "cn",
+    "track_id": 6797500031,
+    "seller": "Shanghai Lingwu Technology Company Limited",
+    "genres": [
+     "游戏",
+     "模拟"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/55/ad/0455ad9b-ab5a-587e-24c9-777e04503b97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/5f/b6/715fb69a-295e-40df-2870-bb0c9e49845d/111.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/de/5b/a7de5b5d-85e1-aaa1-e523-f14d6b14573b/222.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/80/e2/ae80e2dd-03cd-d95a-02b9-90bcc21eb9f6/333.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/2e/b3/ca2eb34e-b8c5-b38f-0c5b-0cc7ed8ff0ed/444.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/06/6e/25066ec9-bfdc-da74-08f3-7d05724a3071/555.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/74/26/bb7426bc-4817-966f-e938-2151cae3f3b1/666.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d3/c1/25d3c1b8-725a-5bdd-fc96-cfe8d857d055/777.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/26/82/2826829d-7386-36b1-af27-1dc22ad699e0/888.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/44/0a/9a440a81-3751-1e86-85be-15e1feaf10e1/999.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/94/0d/82940d8e-7ea9-bd7e-1f7c-7ce950867c81/20261021-144911.jpg/626x1112bb.jpg"
+    ],
+    "description": "《九霄仙府》是一款融合宗门经营与修仙养成玩法的仙侠题材游戏。执掌一方山门，广纳仙才，培养门下弟子，在经营与历练中壮大宗门，踏上问道飞升之路！\n\n妖帝篡权，妖军肆虐，九州大陆危机四伏。你将化身宗门掌门，重建山门、安排宗门事务，通过炼制法宝、研习功法提升队伍实力，带领弟子抵御妖军侵袭，守护一方生灵。面对周边势力的挑战，你还将与仙盟同道并肩作战，围剿妖将、收复人族旧城，开辟属于自己的修仙之路。\n\n【核心特色】\n数字灵门，步步机缘\n修行路上，机缘与险境相伴。穿越数字灵门，积攒修为、提升战力，选择适合的前进路线，避开沿途陷阱，更有神秘奇遇等待探寻，为修行之旅增添意外之喜。每一次抉择，都将影响接下来的闯关历程。\n\n重建山门，执掌宗门\n合理分配资源，安排宗门事务，逐步推进建设与发展，为门下弟子打造修行之所，在乱世中守护一方安宁。\n\n招揽贤才，壮大实力\n招募各具特长的长老，带领弟子共同成长。结合角色特点培养队伍，炼制法宝、提升实力，让宗门在一次次历练中积蓄抵御妖军的力量。\n\n【策略玩法】\n功法搭配，协同破敌\n面对不同敌人，灵活搭配出战阵容。发挥长老之间的协同作用，带领弟子突破妖军阻截，迎战强大妖将。\n\n仙盟携手，收复旧城\n九州征途，亦有同道相伴。与仙盟伙伴合力围剿妖将，向失陷的人族旧城进发，在共同迎敌中拓展宗门的前路。\n\n历练成长，问道九霄\n从初掌山门到征战八荒，在闯关与探索中积攒修为，在宗门经营中壮大实力。迎接接踵而至的挑战，带领门下弟子一路破关，向着未知之境迈进！",
+    "release_notes": "1.修复了部分已知问题",
+    "file_size_bytes": 867939328,
+    "min_os": "15.0",
+    "version": "5.2.38",
+    "release_date": "2026-11-12",
+    "rating": 4.83871,
+    "rating_count": 62,
+    "price": "免费",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/cn/app/%E4%B9%9D%E9%9C%84%E4%BB%99%E5%BA%9C/id6797500031?uo=4",
+    "fetched_at": "2026-11-20T12:12:45+08:00"
+   }
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "schema_version": 1,
+ "name": "九霄仙府",
+ "updated_at": "2026-12-08",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "上海灵梧科技有限公司",
+  "category_l1": "1",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 15
+  },
+  "platform_app_ids": {
+   "douyin": "tt411537a8df6c88b807"
+  },
+  "first_seen": "2026-09-05",
+  "appearances": 4,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Cocos Creator（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D 立绘 + 3D 跑酷场景（混合）",
+  "art_style": "国风仙侠：宗门建筑与弟子立绘 + 低模跑酷赛道",
+  "dims": {
+   "engine": 3,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 5,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "logic": "三套玩法叠在一起：数字门跑酷（新手闸门）、宗门经营（建筑与资源与弟子劳作）、SLG（仙盟与掠夺与收复旧城），关卡和系统都得自己做",
+   "data": "灵石、灵气、仙材三资源，弟子五维资质，功法层级、法宝、护山神兽、星盘星石、镖局、渡劫，多线养成加强经济循环",
+   "art": "735MB 量级，建筑、弟子立绘、跑酷赛道、妖兽全定制，国风美术是重投入",
+   "server": "仙盟协作、仙府掠夺、世界 BOSS 需要强联网与布防结算",
+   "engine": "跑酷与经营双形态同包，需在商业引擎上自建一层 SLG 框架；无公开技术资料，按推断给 3",
+   "physics": "跑酷段只有左右移动与门判定，没有真实物理模拟"
+  },
+  "asset_notes": "资产是国风建筑加立绘加妖兽的体系化生产，735MB 已进入「成体系美术」档；这类项目的美术成本按内容版本线性增长，不是一锤子买卖",
+  "notes": "抖音新游榜的买量素材是「小人打数字门」的跑酷段，玩家评价直接写「和广告里一样，一打开就是小人打数字门的游戏」，实际主体是经营加 SLG；入口玩法与主体玩法错位是这类产品的共同结构",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "开局先带弟子小队跑一段「数字灵门」：左右滑，走绿门（加人加修为）还是红门（掉人）当场见分晓，一路打到 BOSS；赢了拿资源回头建宗门——炼丹房、灵田、藏经阁，派弟子劳作产出；产出去养长老、练功法、渡劫升境界，最后进仙盟围剿妖将、收复人族旧城。",
+  "highlights": [
+   "红绿门二选一的即时判断，人数涨跌当场可见，是短视频素材最好剪的一段",
+   "弟子和长老既是劳动力也是战斗力，同一张卡在两条线上都有用，避免「养了不上场」的浪费感",
+   "渡劫有明确失败惩罚，逼玩家先把丹药功法补齐，把「准备」本身做成玩法",
+   "仙盟围剿妖将与收复旧城必须多人协力，单人打不过，制造社交刚需"
+  ],
+  "innovations": [
+   "用超休闲跑酷（数字门）当新手闸门兼买量素材，再把人导进经营与 SLG：入口极轻、主体极重，这是「小游戏壳 + SLG 核」的标准结构",
+   "把数字灵门做成剧情包装下的资源抉择，比纯数值门多一层路线判断"
+  ],
+  "target_user": "25–45 岁男性为主的仙侠与 SLG 用户，能接受长线经营",
+  "monetization": "IAP 为主（礼包、抽卡、加速），辅以广告，典型 SLG 内购结构",
+  "lifecycle": "长线运营，靠仙域版本、境界上限与仙盟赛季推进；2026-11-12 上线"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "三套玩法（跑酷、经营、SLG）叠在一起的工程量，735MB 的国风美术，加上仙盟掠夺这类强联网社交，都不是小游戏团队能接的量级，还要过版号。真正值得学的不是产品，而是它的买量结构：用一段超休闲跑酷当入口素材，再把人导进重玩法。",
+  "suggestions": [
+   "只搬「入口即素材」这一条：给已有重玩法做一个 30 秒可玩的超休闲前置关卡，素材与首屏一致，减少「广告与实物不符」的差评",
+   "把「红绿门二选一」做成通用的事件抉择组件：每次选择立刻改变可见数值（人数、资源、血量），替代纯文本弹窗",
+   "把「弟子既是劳力又是战力」压成单卡双用：一张卡同时挂生产和出战，减少养成线条数"
+  ],
+  "risks": [
+   "无版号不能上线，SLG 品类版号排队周期长",
+   "买量素材与主体玩法错位，短期能拉下载，长期差评与低留存会反噬",
+   "仙盟与掠夺类强联网社交需要长线运营团队，冷启动没有盟友就是空壳"
+  ],
+  "effort": "不建议投入（参照量级 200 人日以上，含服务端与长线运营）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户是被三十秒的跑酷素材拉进来的：评论直接写「和广告里一样，一打开就是小人打数字门」，说明入口玩法的判断成本足够低"
+    },
+    {
+     "lens": "用户",
+     "text": "能搬进我们产品的只有入口那一段——经营与仙盟需要时间投入，我们的用户不会为此停留，去掉它体验反而更完整"
+    },
+    {
+     "lens": "业务",
+     "text": "数字门跑酷是一个一周能做完的通用前置关卡，能直接缓解「素材与实物不符」带来的差评与低留存"
+    },
+    {
+     "lens": "业务",
+     "text": "我们不做 SLG，但需要一个低成本的重玩法导流入口，「超休闲前置加重玩法承接」正是现成的结构模板"
+    }
+   ],
+   "how": [
+    "做一个 30 秒的「抉择门」前置关卡挂在新玩法入口：每道门二选一、即时改变可见数值，看新玩法的进入率与次日回访",
+    "把素材与首屏对齐做 A/B：A 组用前置关卡的实机切片当素材、B 组用原素材，比较点击后的三秒留存"
+   ],
+   "gain": [
+    "拿到一个通用的「抉择门」入口组件，可用于任何需要导流的重玩法，做一次复用多次",
+    "降低素材与实物不符的差评：入口即素材，减少无效下载与首批差评",
+    "省掉 SLG 那条线的全部投入：不碰仙盟、掠夺与长线经济，避免以年计的人力",
+    "沉淀「轻入口 + 重承接」的结构模板，后续新品立项可直接套用"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发与运营都在上海灵梧科技手里，出版方是上海商国网络，自研自发，没有代理入口",
+    "唯一可谈的是买量素材创意层面的参考，产品已绑死版号与运营主体，无合作空间"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "教育机构课程试听转化",
+     "how": "把「红绿门」换成「知识点门」：答对加分答错扣分，跑到终点即完成一次试听体验"
+    }
+   ]
+  },
+  "summary": "本体不建议搬；只借「超休闲入口 + 重玩法承接」这一层"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/55/ad/0455ad9b-ab5a-587e-24c9-777e04503b97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/5f/b6/715fb69a-295e-40df-2870-bb0c9e49845d/111.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/de/5b/a7de5b5d-85e1-aaa1-e523-f14d6b14573b/222.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/80/e2/ae80e2dd-03cd-d95a-02b9-90bcc21eb9f6/333.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/2e/b3/ca2eb34e-b8c5-b38f-0c5b-0cc7ed8ff0ed/444.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/06/6e/25066ec9-bfdc-da74-08f3-7d05724a3071/555.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/74/26/bb7426bc-4817-966f-e938-2151cae3f3b1/666.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d3/c1/25d3c1b8-725a-5bdd-fc96-cfe8d857d055/777.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/26/82/2826829d-7386-36b1-af27-1dc22ad699e0/888.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/44/0a/9a440a81-3751-1e86-85be-15e1feaf10e1/999.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/94/0d/82940d8e-7ea9-bd7e-1f7c-7ce950867c81/20261021-144911.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "玩法为宗门经营加修仙养成，含数字灵门跑酷、仙盟围剿妖将、收复人族旧城",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 包体 867MB、安卓 735MB，2026-11-12 上线，App Store 4.6 分 69 条评价",
+   "level": "confirmed"
+  },
+  {
+   "claim": "版号为国新出审〔2025〕1982号，出版 上海商国网络科技，运营 上海灵梧科技",
+   "level": "confirmed"
+  },
+  {
+   "claim": "抖音新游榜最高第 3，2026-09-05 首次进榜，当前第 15",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩家评价指出「和广告里一样，一打开就是小人打数字门的游戏」，买量素材与主体玩法错位",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Cocos Creator 属推断，无公开技术资料",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6797500031",
+  "https://www.taptap.cn/app/891335",
+  "https://baike.baidu.com/item/九霄仙府/66927971",
+  "https://www.downxia.com/downinfo/527460.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D 立绘 + 3D 跑酷场景（混合）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "九霄仙府",
+  "country": "cn",
+  "track_id": 6797500031,
+  "seller": "Shanghai Lingwu Technology Company Limited",
+  "genres": [
+   "游戏",
+   "模拟"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/55/ad/0455ad9b-ab5a-587e-24c9-777e04503b97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/5f/b6/715fb69a-295e-40df-2870-bb0c9e49845d/111.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/de/5b/a7de5b5d-85e1-aaa1-e523-f14d6b14573b/222.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/80/e2/ae80e2dd-03cd-d95a-02b9-90bcc21eb9f6/333.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/2e/b3/ca2eb34e-b8c5-b38f-0c5b-0cc7ed8ff0ed/444.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/06/6e/25066ec9-bfdc-da74-08f3-7d05724a3071/555.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/74/26/bb7426bc-4817-966f-e938-2151cae3f3b1/666.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d3/c1/25d3c1b8-725a-5bdd-fc96-cfe8d857d055/777.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/26/82/2826829d-7386-36b1-af27-1dc22ad699e0/888.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/44/0a/9a440a81-3751-1e86-85be-15e1feaf10e1/999.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/94/0d/82940d8e-7ea9-bd7e-1f7c-7ce950867c81/20261021-144911.jpg/626x1112bb.jpg"
+  ],
+  "description": "《九霄仙府》是一款融合宗门经营与修仙养成玩法的仙侠题材游戏。执掌一方山门，广纳仙才，培养门下弟子，在经营与历练中壮大宗门，踏上问道飞升之路！\n\n妖帝篡权，妖军肆虐，九州大陆危机四伏。你将化身宗门掌门，重建山门、安排宗门事务，通过炼制法宝、研习功法提升队伍实力，带领弟子抵御妖军侵袭，守护一方生灵。面对周边势力的挑战，你还将与仙盟同道并肩作战，围剿妖将、收复人族旧城，开辟属于自己的修仙之路。\n\n【核心特色】\n数字灵门，步步机缘\n修行路上，机缘与险境相伴。穿越数字灵门，积攒修为、提升战力，选择适合的前进路线，避开沿途陷阱，更有神秘奇遇等待探寻，为修行之旅增添意外之喜。每一次抉择，都将影响接下来的闯关历程。\n\n重建山门，执掌宗门\n合理分配资源，安排宗门事务，逐步推进建设与发展，为门下弟子打造修行之所，在乱世中守护一方安宁。\n\n招揽贤才，壮大实力\n招募各具特长的长老，带领弟子共同成长。结合角色特点培养队伍，炼制法宝、提升实力，让宗门在一次次历练中积蓄抵御妖军的力量。\n\n【策略玩法】\n功法搭配，协同破敌\n面对不同敌人，灵活搭配出战阵容。发挥长老之间的协同作用，带领弟子突破妖军阻截，迎战强大妖将。\n\n仙盟携手，收复旧城\n九州征途，亦有同道相伴。与仙盟伙伴合力围剿妖将，向失陷的人族旧城进发，在共同迎敌中拓展宗门的前路。\n\n历练成长，问道九霄\n从初掌山门到征战八荒，在闯关与探索中积攒修为，在宗门经营中壮大实力。迎接接踵而至的挑战，带领门下弟子一路破关，向着未知之境迈进！",
+  "release_notes": "1.修复了部分已知问题",
+  "file_size_bytes": 867939328,
+  "min_os": "15.0",
+  "version": "5.2.38",
+  "release_date": "2026-11-12",
+  "rating": 4.83871,
+  "rating_count": 62,
+  "price": "免费",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/cn/app/%E4%B9%9D%E9%9C%84%E4%BB%99%E5%BA%9C/id6797500031?uo=4",
+  "fetched_at": "2026-11-20T12:12:45+08:00"
+ },
+ "slug": "九霄仙府_7aa179"
+}
