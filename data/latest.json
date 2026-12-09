@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T15:15:14",
+  "scraped_at": "2026-12-09T17:12:44",
   "period": "日榜",
   "logged_in": false,
   "top_n_target": 20,
@@ -19,7 +19,7 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "北京简游科技有限公司",
-              "change": "霸榜4天",
+              "change": "霸榜5天",
               "change_direction": "top",
               "app_id": "wx141bfb9b73c970a9",
               "publisher_id": 20002381
@@ -32,8 +32,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "武汉千勋科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx427f355f753d30c9",
               "publisher_id": 20302767
             },
@@ -45,8 +45,8 @@
               "subcategory": "其他",
               "slogan": "",
               "publisher": "深圳市时间坊贸易有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx58e7a262b5afa0af",
               "publisher_id": 20192362
             },
@@ -84,8 +84,8 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0f5b77674d65d73a",
               "publisher_id": 0
             },
@@ -97,8 +97,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "深圳市腾讯计算机系统有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx5306c5978fdb76e4",
               "publisher_id": 20002309
             },
@@ -110,8 +110,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "青岛蓝飞互娱科技股份有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxb98ac240fd74b0e3",
               "publisher_id": 20002380
             },
@@ -123,8 +123,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "深圳市拾光筑梦文化传媒有限公司",
-              "change": "3",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx643f638c904e3ab0",
               "publisher_id": 20002345
             },
@@ -136,8 +136,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "广州指望科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxe12810fe39ff34db",
               "publisher_id": 20002383
             },
@@ -149,8 +149,8 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "长沙指色网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx5e36bac805f6aa48",
               "publisher_id": 20002391
             },
@@ -175,8 +175,8 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "乐元素科技(北京)股份有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0647ea28e8169ef5",
               "publisher_id": 20002406
             },
@@ -188,8 +188,8 @@
               "subcategory": "卡牌",
               "slogan": "",
               "publisher": "",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0ad978920a831b66",
               "publisher_id": 0
             },
@@ -201,8 +201,8 @@
               "subcategory": "牌类",
               "slogan": "",
               "publisher": "",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0fd499103a120630",
               "publisher_id": 0
             },
@@ -214,8 +214,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "海南易多量科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx6d939b5e0a7dd630",
               "publisher_id": 20242300
             },
@@ -227,8 +227,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx08e4168e260b87bd",
               "publisher_id": 0
             },
@@ -240,8 +240,8 @@
               "subcategory": "牌类",
               "slogan": "",
               "publisher": "深圳市禅游科技股份有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxb52b11c4dd14b6fc",
               "publisher_id": 20002368
             },
@@ -253,8 +253,8 @@
               "subcategory": "牌类",
               "slogan": "",
               "publisher": "深圳市腾讯计算机系统有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx375c80123d32f83f",
               "publisher_id": 20002309
             },
@@ -266,8 +266,8 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "广州摩摩达科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx12c960fd5d45dd89",
               "publisher_id": 20302488
             }
@@ -284,7 +284,7 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "海南盛昌网络科技有限公司",
-              "change": "霸榜4天",
+              "change": "霸榜5天",
               "change_direction": "top",
               "app_id": "wx31a9c726536cdacc",
               "publisher_id": 20182323
@@ -310,8 +310,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "广州喜势网络科技有限公司",
-              "change": "5",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxc721a6dc3366ec1f",
               "publisher_id": 20192419
             },
@@ -336,8 +336,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "上海沛炫网络科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxc5c6c4e6b4b0075f",
               "publisher_id": 20152376
             },
@@ -349,8 +349,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "深圳市必凡娱乐科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx961a01b2c8096028",
               "publisher_id": 20002362
             },
@@ -375,8 +375,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "北京柠檬微趣科技股份有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx087d98a0884bbe3b",
               "publisher_id": 20012364
             },
@@ -388,8 +388,8 @@
               "subcategory": "ARPG",
               "slogan": "",
               "publisher": "广州光游网络科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxcbc1fc07fb13d667",
               "publisher_id": 20122310
             },
@@ -401,8 +401,8 @@
               "subcategory": "卡牌",
               "slogan": "",
               "publisher": "",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0ad978920a831b66",
               "publisher_id": 0
             },
@@ -414,8 +414,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "深圳市拾光筑梦文化传媒有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx643f638c904e3ab0",
               "publisher_id": 20002345
             },
@@ -427,8 +427,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "厦门麟贝互娱科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx47e577dc5b3fde6f",
               "publisher_id": 20192478
             },
@@ -440,8 +440,8 @@
               "subcategory": "对战",
               "slogan": "",
               "publisher": "福州点点松云网络有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxd5a7455f2d66f698",
               "publisher_id": 20192451
             },
@@ -453,8 +453,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "益世界网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx2ea52a972ea18e5e",
               "publisher_id": 20002301
             },
@@ -466,8 +466,8 @@
               "subcategory": "塔防",
               "slogan": "",
               "publisher": "广州颂悦信息技术有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxd704b6fcc8ba8e9e",
               "publisher_id": 20192374
             },
@@ -479,8 +479,8 @@
               "subcategory": "MMO",
               "slogan": "",
               "publisher": "海南元游信息技术有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxcdcbec6bf40d053a",
               "publisher_id": 20002304
             },
@@ -492,8 +492,8 @@
               "subcategory": "卡牌",
               "slogan": "",
               "publisher": "海南祺曜互动娱乐有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx96d5cd65b58b13b2",
               "publisher_id": 20302735
             },
@@ -518,8 +518,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "深圳市飞鸟与鱼科技开发有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxefc691ce43c6df7b",
               "publisher_id": 20052339
             },
@@ -531,8 +531,8 @@
               "subcategory": "模拟经营",
               "slogan": "",
               "publisher": "江西启游互动科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx0e0531466ba56547",
               "publisher_id": 20244673
             }
@@ -549,7 +549,7 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "北京简游科技有限公司",
-              "change": "霸榜96天",
+              "change": "霸榜97天",
               "change_direction": "top",
               "app_id": "wx141bfb9b73c970a9",
               "publisher_id": 20002381
@@ -582,29 +582,29 @@
             },
             {
               "rank": 4,
-              "name": "一箭又一箭",
+              "name": "抓大鹅",
               "category": "休闲",
               "category_rank": 4,
               "subcategory": "益智",
               "slogan": "",
-              "publisher": "海南掌趣网络科技有限公司",
-              "change": "- 稳定",
-              "change_direction": "flat",
-              "app_id": "wx69949b45b793b612",
-              "publisher_id": 20082303
+              "publisher": "青岛蓝飞互娱科技股份有限公司",
+              "change": "1",
+              "change_direction": "up",
+              "app_id": "wxb98ac240fd74b0e3",
+              "publisher_id": 20002380
             },
             {
               "rank": 5,
-              "name": "抓大鹅",
+              "name": "一箭又一箭",
               "category": "休闲",
               "category_rank": 5,
               "subcategory": "益智",
               "slogan": "",
-              "publisher": "青岛蓝飞互娱科技股份有限公司",
-              "change": "- 稳定",
-              "change_direction": "flat",
-              "app_id": "wxb98ac240fd74b0e3",
-              "publisher_id": 20002380
+              "publisher": "海南掌趣网络科技有限公司",
+              "change": "1",
+              "change_direction": "down",
+              "app_id": "wx69949b45b793b612",
+              "publisher_id": 20082303
             },
             {
               "rank": 6,
@@ -647,29 +647,29 @@
             },
             {
               "rank": 9,
-              "name": "老司机花式停车",
-              "category": "休闲",
-              "category_rank": 9,
-              "subcategory": "消除",
-              "slogan": "",
-              "publisher": "长沙指色网络科技有限公司",
-              "change": "- 稳定",
-              "change_direction": "flat",
-              "app_id": "wx5e36bac805f6aa48",
-              "publisher_id": 20002391
-            },
-            {
-              "rank": 10,
               "name": "上个了车",
               "category": "休闲",
-              "category_rank": 10,
+              "category_rank": 9,
               "subcategory": "益智",
               "slogan": "",
               "publisher": "广州指望科技有限公司",
-              "change": "- 稳定",
-              "change_direction": "flat",
+              "change": "1",
+              "change_direction": "up",
               "app_id": "wxe12810fe39ff34db",
               "publisher_id": 20002383
+            },
+            {
+              "rank": 10,
+              "name": "老司机花式停车",
+              "category": "休闲",
+              "category_rank": 10,
+              "subcategory": "消除",
+              "slogan": "",
+              "publisher": "长沙指色网络科技有限公司",
+              "change": "1",
+              "change_direction": "down",
+              "app_id": "wx5e36bac805f6aa48",
+              "publisher_id": 20002391
             },
             {
               "rank": 11,
@@ -686,29 +686,29 @@
             },
             {
               "rank": 12,
-              "name": "几何大作战",
-              "category": "休闲",
-              "category_rank": 12,
-              "subcategory": "益智",
-              "slogan": "",
-              "publisher": "厦门好鸟科技有限公司",
-              "change": "2",
-              "change_direction": "up",
-              "app_id": "wxa205e09e51b7543c",
-              "publisher_id": 20242446
-            },
-            {
-              "rank": 13,
               "name": "砖了个砖",
               "category": "休闲",
-              "category_rank": 13,
+              "category_rank": 12,
               "subcategory": "消除",
               "slogan": "",
               "publisher": "北京简游科技有限公司",
-              "change": "- 稳定",
-              "change_direction": "flat",
+              "change": "1",
+              "change_direction": "up",
               "app_id": "wx1650bdeedb17dfea",
               "publisher_id": 20002381
+            },
+            {
+              "rank": 13,
+              "name": "几何大作战",
+              "category": "休闲",
+              "category_rank": 13,
+              "subcategory": "益智",
+              "slogan": "",
+              "publisher": "厦门好鸟科技有限公司",
+              "change": "1",
+              "change_direction": "down",
+              "app_id": "wxa205e09e51b7543c",
+              "publisher_id": 20242446
             },
             {
               "rank": 14,
@@ -718,8 +718,8 @@
               "subcategory": "益智",
               "slogan": "",
               "publisher": "杭州同趣科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wx2bd39bc6b432744f",
               "publisher_id": 20052347
             },
@@ -731,8 +731,8 @@
               "subcategory": "消除",
               "slogan": "",
               "publisher": "福州中恒乐游网络科技有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxf766dc8337af42f4",
               "publisher_id": 20122301
             },
@@ -744,16 +744,29 @@
               "subcategory": "牌类",
               "slogan": "",
               "publisher": "杭州边锋网络技术有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "wxb7d9498283885fb2",
               "publisher_id": 20002420
             },
             {
               "rank": 17,
-              "name": "指尖快消",
+              "name": "解压闯一关",
               "category": "休闲",
               "category_rank": 15,
+              "subcategory": "益智",
+              "slogan": "",
+              "publisher": "广州探游网络科技有限公司",
+              "change": "1",
+              "change_direction": "up",
+              "app_id": "wxd168d04b737f0579",
+              "publisher_id": 20232331
+            },
+            {
+              "rank": 18,
+              "name": "指尖快消",
+              "category": "休闲",
+              "category_rank": 16,
               "subcategory": "消除",
               "slogan": "",
               "publisher": "厦门营火科技有限公司",
@@ -763,43 +776,30 @@
               "publisher_id": 20162324
             },
             {
-              "rank": 18,
-              "name": "解压闯一关",
-              "category": "休闲",
-              "category_rank": 16,
-              "subcategory": "益智",
-              "slogan": "",
-              "publisher": "广州探游网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
-              "app_id": "wxd168d04b737f0579",
-              "publisher_id": 20232331
-            },
-            {
               "rank": 19,
-              "name": "躺平发育",
-              "category": "休闲",
-              "category_rank": 17,
-              "subcategory": "塔防",
-              "slogan": "",
-              "publisher": "北京蜜獾工坊娱乐文化有限公司",
-              "change": "7",
-              "change_direction": "down",
-              "app_id": "wx8f54d0cf1faf013f",
-              "publisher_id": 20002386
-            },
-            {
-              "rank": 20,
               "name": "万妖图录卷",
               "category": "休闲",
-              "category_rank": 18,
+              "category_rank": 17,
               "subcategory": "益智",
               "slogan": "",
               "publisher": "深圳盟趣科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "1",
+              "change_direction": "up",
               "app_id": "wxef880683afe82167",
               "publisher_id": 20192379
+            },
+            {
+              "rank": 20,
+              "name": "对子乐消消",
+              "category": "休闲",
+              "category_rank": 18,
+              "subcategory": "消除",
+              "slogan": "",
+              "publisher": "厦门市宙火科技有限公司",
+              "change": "",
+              "change_direction": "new",
+              "app_id": "wx08ca4a979a9dba6c",
+              "publisher_id": 20012399
             }
           ]
         }
@@ -819,7 +819,7 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京简游科技有限公司天津分公司",
-              "change": "霸榜55天",
+              "change": "霸榜56天",
               "change_direction": "top",
               "app_id": "tta196d72b3ea8917302",
               "publisher_id": 20242344
@@ -845,8 +845,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "益世界网络科技有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt76340089e939a1bf02",
               "publisher_id": 20002301
             },
@@ -858,8 +858,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京蓝色创想网络科技有限责任公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt4b0d3db0d43bd50002",
               "publisher_id": 20012355
             },
@@ -884,8 +884,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州喜势网络科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt8e13f8ae111a218b07",
               "publisher_id": 20192419
             },
@@ -897,8 +897,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "厦门真嘟假嘟网络科技有限公司",
-              "change": "11",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttf01f86a26f1520f507",
               "publisher_id": 20192412
             },
@@ -910,8 +910,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京蜜獾兄弟科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttf3e1855c6ce3e43b02",
               "publisher_id": 20292357
             },
@@ -923,8 +923,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "重庆苍玄科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tta3ebd5563d8e3aae07",
               "publisher_id": 20242355
             },
@@ -936,8 +936,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京柠檬曲奇科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt7eb3080ee181ebf007",
               "publisher_id": 20002314
             },
@@ -949,8 +949,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳市拾光筑梦文化传媒有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd2f0a44d4c8b63a102",
               "publisher_id": 20002345
             },
@@ -975,8 +975,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "安徽盈趣网络科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt2f5659ebb12dfe7407",
               "publisher_id": 20162307
             },
@@ -988,8 +988,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州擎迅网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt2f6959d4b113069b02",
               "publisher_id": 20302495
             },
@@ -1001,8 +1001,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳市必凡娱乐科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd54ea3f34a46f34a02",
               "publisher_id": 20002362
             },
@@ -1014,8 +1014,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州卿云网络有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd1b5a7084fcf9c2c07",
               "publisher_id": 20242567
             },
@@ -1027,8 +1027,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "厦门登游科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttade3db5e32e9fbae02",
               "publisher_id": 20052328
             },
@@ -1040,8 +1040,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "厦门营火科技有限公司",
-              "change": "4",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tta638d085390d9a7302",
               "publisher_id": 20162324
             },
@@ -1053,8 +1053,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳市一锋科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt8ae7fc5a15ddafbd",
               "publisher_id": 20242356
             },
@@ -1066,8 +1066,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "长沙游点意思科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt4eb83805d0c3c54f07",
               "publisher_id": 20302522
             }
@@ -1084,8 +1084,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "益世界网络科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "霸榜1天",
+              "change_direction": "top",
               "app_id": "tt76340089e939a1bf02",
               "publisher_id": 20002301
             },
@@ -1097,8 +1097,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海沛炫网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt3a5d4ce0a5504afe02",
               "publisher_id": 20152376
             },
@@ -1110,8 +1110,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州光游网络科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttfcdb8a6663ec187f02",
               "publisher_id": 20122310
             },
@@ -1123,8 +1123,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州喜势网络科技有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt8e13f8ae111a218b07",
               "publisher_id": 20192419
             },
@@ -1136,8 +1136,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京豪腾创想科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttab7fddc2347af2a002",
               "publisher_id": 20002337
             },
@@ -1149,8 +1149,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州颂悦信息技术有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttda92ac2f459a5db307",
               "publisher_id": 20192374
             },
@@ -1162,8 +1162,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "安徽雷虎网络科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt076071dd9904ae7202",
               "publisher_id": 20232327
             },
@@ -1175,8 +1175,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "海南盛昌网络科技有限公司",
-              "change": "5",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt704406f9ef7450b207",
               "publisher_id": 20182323
             },
@@ -1188,8 +1188,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "安徽盈趣网络科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt2f5659ebb12dfe7407",
               "publisher_id": 20162307
             },
@@ -1201,8 +1201,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳市拾光筑梦文化传媒有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd2f0a44d4c8b63a102",
               "publisher_id": 20002345
             },
@@ -1214,8 +1214,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "欢游互动（北京）科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt672d1190f818c4dd02",
               "publisher_id": 20092304
             },
@@ -1227,8 +1227,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京智诚互娱科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt67df1162f8d65ba402",
               "publisher_id": 20192389
             },
@@ -1240,8 +1240,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳市必凡娱乐科技有限公司",
-              "change": "7",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd54ea3f34a46f34a02",
               "publisher_id": 20002362
             },
@@ -1253,8 +1253,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "北京柠檬曲奇科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt7eb3080ee181ebf007",
               "publisher_id": 20002314
             },
@@ -1279,8 +1279,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州擎迅网络科技有限公司",
-              "change": "1",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt2f6959d4b113069b02",
               "publisher_id": 20302495
             },
@@ -1292,8 +1292,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "柏项网络科技（上海）有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt526924d4cd552d9602",
               "publisher_id": 20012413
             },
@@ -1318,8 +1318,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "长沙游品科技有限公司",
-              "change": "7",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttcaa6bc1b55adba2c02",
               "publisher_id": 20092311
             },
@@ -1331,8 +1331,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "海南途趣科技有限公司",
-              "change": "6",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttcc26ba9b532f1e8202",
               "publisher_id": 20243982
             }
@@ -1349,7 +1349,7 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海莉莉丝计算机技术有限公司",
-              "change": "霸榜1天",
+              "change": "霸榜2天",
               "change_direction": "top",
               "app_id": "tte522939f7b5c214707",
               "publisher_id": 20192378
@@ -1375,8 +1375,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "武汉千勋科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttb8a8ce1526cc2c3f02",
               "publisher_id": 20302767
             },
@@ -1388,8 +1388,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海呦鹿网络科技有限公司",
-              "change": "1",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt60f81645fe9c47e702",
               "publisher_id": 20242728
             },
@@ -1401,8 +1401,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "深圳盟趣科技有限公司",
-              "change": "2",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt1e5068ed8028951b07",
               "publisher_id": 20192379
             },
@@ -1414,8 +1414,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "厦门焕游科技有限公司",
-              "change": "4",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt1031668c8e4a373e07",
               "publisher_id": 20262427
             },
@@ -1427,8 +1427,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "海南简晨科技有限公司",
-              "change": "4",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt22f2544fbc8c72ec07",
               "publisher_id": 20244669
             },
@@ -1453,8 +1453,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州灵犀电子信息有限公司",
-              "change": "3",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt28575eeab62928be02",
               "publisher_id": 20302776
             },
@@ -1466,8 +1466,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "成都木木互娱科技有限公司",
-              "change": "5",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttd0fea6434e85f71d02",
               "publisher_id": 20002404
             },
@@ -1479,8 +1479,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "杭州紫魅网络科技有限公司",
-              "change": "5",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttf53883856b44d9b902",
               "publisher_id": 20302782
             },
@@ -1492,8 +1492,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海趣侬网络科技有限公司",
-              "change": "8",
-              "change_direction": "up",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttfe4b88f660360f1e02",
               "publisher_id": 20242364
             },
@@ -1505,8 +1505,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州市魔光网络科技有限公司",
-              "change": "4",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt7bb00d0de5ca814502",
               "publisher_id": 20302775
             },
@@ -1518,8 +1518,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "广州落音科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt62c3147efcb8119207",
               "publisher_id": 20302603
             },
@@ -1531,8 +1531,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "南通帕吉网络科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "ttf491822c6af538dc02",
               "publisher_id": 20002401
             },
@@ -1544,8 +1544,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "成都畅游宇宙科技有限公司",
-              "change": "2",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tteb9a9d2775e1443c07",
               "publisher_id": 20244681
             },
@@ -1557,8 +1557,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海灵梧科技有限公司",
-              "change": "4",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt411537a8df6c88b807",
               "publisher_id": 20302740
             },
@@ -1583,8 +1583,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "成都木木互娱科技有限公司",
-              "change": "",
-              "change_direction": "new",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt8794f12919ef188502",
               "publisher_id": 20002404
             },
@@ -1596,8 +1596,8 @@
               "subcategory": "",
               "slogan": "",
               "publisher": "上海睿珠思网络科技有限公司",
-              "change": "3",
-              "change_direction": "down",
+              "change": "- 稳定",
+              "change_direction": "flat",
               "app_id": "tt309c4621aee2b00602",
               "publisher_id": 20302765
             }
@@ -1634,17 +1634,17 @@
             },
             {
               "rank": 4,
-              "name": "镇魂街王者归来",
-              "publisher": "上海游碧曜",
-              "category": "角色扮演",
-              "subcategory": "动作、二次元、国漫、ARPG、3D"
-            },
-            {
-              "rank": 5,
               "name": "不完全燃烧",
               "publisher": "库洛游戏",
               "category": "二次元",
               "subcategory": "ARPG、多人联机、动作"
+            },
+            {
+              "rank": 5,
+              "name": "镇魂街王者归来",
+              "publisher": "上海游碧曜",
+              "category": "角色扮演",
+              "subcategory": "动作、二次元、国漫、ARPG、3D"
             },
             {
               "rank": 6,
@@ -1676,10 +1676,10 @@
             },
             {
               "rank": 10,
-              "name": "愤怒的小鸟：经典归来",
-              "publisher": "萌货研究所",
-              "category": "物理",
-              "subcategory": "益智、冒险、休闲、弹射"
+              "name": "代号：Lovania（TapTap测试版）",
+              "publisher": "沐瞳",
+              "category": "模拟经营",
+              "subcategory": "治愈、社交、唯美、种田、高画质、3D、多人联机、养成、模拟、角色扮演"
             }
           ]
         }
@@ -1833,16 +1833,6 @@
             },
             {
               "rank": 15,
-              "name": "Coin Bounce!",
-              "publisher": "Mobsmile Games",
-              "category": "Games",
-              "app_id": "6825053673",
-              "url": "https://apps.apple.com/us/app/coin-bounce/id6825053673?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "Drop coins, watch them bounce, and earn cash with every single bounce!\n\nCoin Bou"
-            },
-            {
-              "rank": 16,
               "name": "Township",
               "publisher": "Playrix",
               "category": "Games",
@@ -1850,6 +1840,16 @@
               "url": "https://apps.apple.com/us/app/township/id638689075?uo=2",
               "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/40/03/c440038e-b48f-6048-442a-703b811ec14b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
               "slogan": "BUILD YOUR DREAM TOWN!\n\nWelcome to Township, a thrilling city-building and farmi"
+            },
+            {
+              "rank": 16,
+              "name": "Coin Bounce!",
+              "publisher": "Mobsmile Games",
+              "category": "Games",
+              "app_id": "6825053673",
+              "url": "https://apps.apple.com/us/app/coin-bounce/id6825053673?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/b9/31/82b9315f-7e71-8d80-6e0d-aee63a63cfe3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Drop coins, watch them bounce, and earn cash with every single bounce!\n\nCoin Bou"
             },
             {
               "rank": 17,
@@ -1863,13 +1863,13 @@
             },
             {
               "rank": 18,
-              "name": "Bus Traffic Fever!",
-              "publisher": "GOODROID,Inc.",
+              "name": "Yarn Loop: Knit Puzzle",
+              "publisher": "Combo Games",
               "category": "Games",
-              "app_id": "6759763476",
-              "url": "https://apps.apple.com/us/app/bus-traffic-fever/id6759763476?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/4a/69/474a6946-bc13-2241-b87c-4e7dc52753e6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-              "slogan": "Do you love solving challenging yet satisfying puzzles?\nStep into the world of B"
+              "app_id": "6755183085",
+              "url": "https://apps.apple.com/us/app/yarn-loop-knit-puzzle/id6755183085?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/7b/41/f47b4185-fd76-64fd-3d5b-594b7c85f212/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Yarn Loop is a relaxing and satisfying puzzle game featuring colorful yarn bobbi"
             },
             {
               "rank": 19,
@@ -1883,13 +1883,13 @@
             },
             {
               "rank": 20,
-              "name": "Yarn Loop: Knit Puzzle",
-              "publisher": "Combo Games",
+              "name": "Mahjong Blast",
+              "publisher": "Nebula Studio",
               "category": "Games",
-              "app_id": "6755183085",
-              "url": "https://apps.apple.com/us/app/yarn-loop-knit-puzzle/id6755183085?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/7b/41/f47b4185-fd76-64fd-3d5b-594b7c85f212/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "Yarn Loop is a relaxing and satisfying puzzle game featuring colorful yarn bobbi"
+              "app_id": "6747492600",
+              "url": "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/f3/99/47f399c9-ce08-a902-b0fd-102167d563c2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+              "slogan": "Mahjong Blast is the best free mahjong tiles puzzle game for seniors and adults "
             }
           ]
         },
@@ -2153,6 +2153,16 @@
             },
             {
               "rank": 6,
+              "name": "Hole It 3D",
+              "publisher": "SUPERSONIC STUDIOS LTD",
+              "category": "ゲーム",
+              "app_id": "6740699102",
+              "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
+            },
+            {
+              "rank": 7,
               "name": "クイズアクションRPG ウィズジェネレーション",
               "publisher": "COLOPL, Inc.",
               "category": "ゲーム",
@@ -2162,7 +2172,7 @@
               "slogan": "≪こんな方にオススメ！≫\n・自分の知識を駆使して、ゲームで「無双」してみたい方\n・クイズ番組を観るのが好きで、ついつい自分も答えてしまう方\n・周回や複雑なアクシ"
             },
             {
-              "rank": 7,
+              "rank": 8,
               "name": "麻雀ブラスト (Mahjong Blast)",
               "publisher": "Nebula Studio",
               "category": "ゲーム",
@@ -2170,16 +2180,6 @@
               "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600?uo=2",
               "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/f3/99/47f399c9-ce08-a902-b0fd-102167d563c2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
               "slogan": "Mahjong Blast — クラシック麻雀・まーじゃん無料タイルゲーム\n\nMahjong Blast は、麻雀 と まーじゃん を中核にした\nまーじゃん無料"
-            },
-            {
-              "rank": 8,
-              "name": "Hole It 3D",
-              "publisher": "SUPERSONIC STUDIOS LTD",
-              "category": "ゲーム",
-              "app_id": "6740699102",
-              "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "Hole it: Black Hole Puzzle Game\nSwallow the world, one puzzle at a time!\n\nGet re"
             },
             {
               "rank": 9,
@@ -2203,16 +2203,6 @@
             },
             {
               "rank": 11,
-              "name": "EGINQUEST エギンクエスト",
-              "publisher": "SOVIE, K.K.",
-              "category": "ゲーム",
-              "app_id": "6838561498",
-              "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/1e/50/081e50db-fa7d-8860-ca36-82e49d10b04f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-              "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
-            },
-            {
-              "rank": 12,
               "name": "ホロライブ麻雀 -ホロじゃん-",
               "publisher": "Aiming Inc.",
               "category": "ゲーム",
@@ -2220,6 +2210,16 @@
               "url": "https://apps.apple.com/jp/app/%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96%E9%BA%BB%E9%9B%80-%E3%83%9B%E3%83%AD%E3%81%98%E3%82%83%E3%82%93/id6762111285?uo=2",
               "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/07/4e/53074e0c-e671-8db9-829e-37112307390a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
               "slogan": "今度の推し活は、麻雀だ！\nホロライブ公式オンライン麻雀ゲームが登場！\n好きなスタンプや麻雀牌をカスタマイズして、いろんなモードで対局できる！\n推しタレントを選ん"
+            },
+            {
+              "rank": 12,
+              "name": "EGINQUEST エギンクエスト",
+              "publisher": "SOVIE, K.K.",
+              "category": "ゲーム",
+              "app_id": "6838561498",
+              "url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/1e/50/081e50db-fa7d-8860-ca36-82e49d10b04f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+              "slogan": "ありそうでなかった！本格ショアエギングゲーム。\n釣り場は実在。潮は本物。イカは見切る。\n\n■ エギングを、そのまま遊べる\n投げる、沈める、シャクる、抱かせる、合"
             },
             {
               "rank": 13,
@@ -2243,16 +2243,6 @@
             },
             {
               "rank": 15,
-              "name": "グルメ・ジャーニー",
-              "publisher": "Century Games Pte. Ltd.",
-              "category": "ゲーム",
-              "app_id": "6471045672",
-              "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AB%E3%83%A1-%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC/id6471045672?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/8a/1c/858a1c19-695a-ff97-3118-8d7e5ae6dced/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "指先ひとつで世界旅行！新感覚『旅する』マージパズル登場！\n\n「グルメ・ジャーニー」のルールはとっても簡単！同じ食材を重ねて、新しい料理に進化させるだけ！サクサク"
-            },
-            {
-              "rank": 16,
               "name": "Colony Flow!",
               "publisher": "ABI GLOBAL LTD.",
               "category": "ゲーム",
@@ -2260,6 +2250,16 @@
               "url": "https://apps.apple.com/jp/app/colony-flow/id6779167923?uo=2",
               "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/b1/63/b0b16399-0f2c-be95-9ebf-fa8e1c0dea70/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
               "slogan": "Colony Flowへようこそ！小さなアリたちがそれぞれの役目をこなす、のんびり楽しめるアリのコロニーパズルです。ボックスをタップすると働きアリたちが次々と飛"
+            },
+            {
+              "rank": 16,
+              "name": "グルメ・ジャーニー",
+              "publisher": "Century Games Pte. Ltd.",
+              "category": "ゲーム",
+              "app_id": "6471045672",
+              "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AB%E3%83%A1-%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC/id6471045672?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/8a/1c/858a1c19-695a-ff97-3118-8d7e5ae6dced/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "指先ひとつで世界旅行！新感覚『旅する』マージパズル登場！\n\n「グルメ・ジャーニー」のルールはとっても簡単！同じ食材を重ねて、新しい料理に進化させるだけ！サクサク"
             },
             {
               "rank": 17,
@@ -2273,6 +2273,16 @@
             },
             {
               "rank": 18,
+              "name": "マジックソート (Magic Sort!)",
+              "publisher": "Grand Games A.Ş.",
+              "category": "ゲーム",
+              "app_id": "6499209744",
+              "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%88-magic-sort/id6499209744?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/92/5b/81925b34-4870-6a2d-e2fe-37dc06725062/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "マジックソートを発見！ 色を混ぜて、水のひとしずくごとにミステリーの世界へと踏み出しましょう。\nこれはただのゲームではありません。魅力あふれるパズルを解きながら"
+            },
+            {
+              "rank": 19,
               "name": "トップロード",
               "publisher": "GAME SPARK PTE. LTD.",
               "category": "ゲーム",
@@ -2282,24 +2292,14 @@
               "slogan": "ポチポチするだけで王様になれる！\n無料ダウンロード！開けばすぐに遊べる！\n\n極悪非道のキバ帝国が、\nこの地の人々を苦しめている！\nいざ！若き領主に大変身！\n敵を"
             },
             {
-              "rank": 19,
-              "name": "Sandy Bus: Masterpiece",
-              "publisher": "Hyper Surfer Games",
-              "category": "ゲーム",
-              "app_id": "6807326174",
-              "url": "https://apps.apple.com/jp/app/sandy-bus-masterpiece/id6807326174?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/7e/13/ff7e131d-7963-331f-5f53-6e0071d75217/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "Sandy Bus: Masterpieceへようこそ！バスの渋滞を解く戦略と、同じ色の砂を集める爽快感がひとつになった、カラフルなバスパズルゲームです。動かす"
-            },
-            {
               "rank": 20,
-              "name": "マージバブル (Merge Bubbles)：ワードゲーム",
-              "publisher": "Cheer Games",
+              "name": "Jewel Coloring",
+              "publisher": "Ta Ta Game Technology Limited",
               "category": "ゲーム",
-              "app_id": "6766297786",
-              "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%90%E3%83%96%E3%83%AB-merge-bubbles-%E3%83%AF%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/id6766297786?uo=2",
-              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/85/57/05855761-9521-00a1-142f-6f1304069019/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-              "slogan": "マージバブルは、言葉の連想とリラックスできるバブルマージのゲームプレイを組み合わせた、新鮮で満足感のあるワードパズルゲームです。同じ言葉のバブルをマージして、隠"
+              "app_id": "6759081967",
+              "url": "https://apps.apple.com/jp/app/jewel-coloring/id6759081967?uo=2",
+              "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/5a/63/395a63fe-9c3f-5a76-a4e1-27dba77589da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+              "slogan": "ジュエルカラーリング：ピクセルアートパズルで輝きと創造を\n輝く宝石が織りなす鮮やかな世界へようこそ！ここでは、創造性とパズルを解く楽しさが完璧に調和しています。"
             }
           ]
         }
@@ -2318,7 +2318,7 @@
   },
   "prev_snapshot_used": true,
   "source_mode": "gravity_http",
-  "scraped_at_utc": "2026-12-09T15:15:35+00:00",
-  "scraped_at_beijing": "2026-12-09T23:15:14+08:00",
-  "date_beijing": "2026-12-09"
+  "scraped_at_utc": "2026-12-09T17:13:00+00:00",
+  "scraped_at_beijing": "2026-12-10T01:12:44+08:00",
+  "date_beijing": "2026-12-10"
 }
