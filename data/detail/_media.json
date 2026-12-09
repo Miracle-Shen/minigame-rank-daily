@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T12:10:49+08:00",
+ "updated_at": "2026-12-09T12:14:24+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -5030,8 +5030,47 @@
    "fetched_at": "2026-09-15T21:50:27+08:00"
   },
   "万妖图录卷": {
-   "matched": false,
-   "fetched_at": "2026-09-21T01:09:07+08:00"
+   "matched": true,
+   "match_score": 0.95,
+   "match_name": "萬妖圖錄卷",
+   "country": "tw",
+   "track_id": 6832797258,
+   "seller": "Play Land Limited",
+   "genres": [
+    "遊戲",
+    "模擬",
+    "文字"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/e9/9e/6fe99e0b-2efb-d5ed-7445-cba33b1ae65b/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/ff/e9/56ffe9d8-f9c7-9189-47ec-97b0de2a0149/1179.2556-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/a7/30/0ea730d1-5c38-9b9c-4550-90a62921158a/1179.2556-2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/47/87/484787bd-c4d0-c44e-c767-1eeb868dc2ad/1179.2556-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/6b/a2/d16ba200-ece8-10db-6a37-298f07d74cb5/1179.2556-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/65/c3/6c65c341-3bbc-5b18-9a21-ac4491cb6f8f/1179.2556-5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/01/f9/5701f9ca-0152-d2a7-9ebb-a39f22e78bd4/1179.2556-6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f9/d0/62f9d00c-ffd3-2105-1f22-27f51d13f816/2064.2752-1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/d6/2c/4dd62c36-c606-d40b-6d1b-5cd0927e82dc/2064.2752-2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/0a/0b/4e0a0bfe-27e2-5d18-d88e-c9fb26d53a16/2064.2752-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/40/2a/9c402aed-1f92-a0c5-cbe2-01dce693b2d4/2064.2752-4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/fc/8a/f7fc8a02-2a41-cc3b-4c99-e9d2560e6c7b/2064.2752-5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/0a/86/c00a86ca-81fa-a933-32e1-4a0fb7288a03/2064.2752-6.jpg/626x1112bb.jpg"
+   ],
+   "description": "一卷圖錄，萬妖相伴。開啟一段有挑戰，也有收穫的歷練之旅。\n\n在《萬妖圖錄卷》中，挑戰下一道關卡，領取掛機寶箱中積攢的獎勵，完成每日任務。認真闖關，或是趁閒暇回來收一份獎勵，按自己的節奏繼續旅程。\n\n【掛機積攢，歸來有收穫】\n暫別遊戲時，掛機寶箱也會累積收益。再次歸來，開啟寶箱，把積攢的歷練收穫收入囊中。\n\n【逐關挑戰，續寫歷練】\n一路推進關卡，迎接新的挑戰。將一次次通關，寫成屬於你的萬妖歷練。\n\n【每日任務，今天也有小目標】\n完成每日任務，領取對應獎勵。給每次上線定一個小目標，讓旅程一步步向前。\n\n【每日好禮，添一份助力】\n每日刷新的免費禮包，為今天的歷練添一份收穫。別忘了回來領取，帶著獎勵繼續出發。\n\n翻開《萬妖圖錄卷》，與妖靈同行，開啟今天的歷練。",
+   "release_notes": "新增多語言支援功能，現已支援繁體中文、英文、日文、韓文、越南文及印尼文",
+   "file_size_bytes": 296923136,
+   "min_os": "15.0",
+   "version": "1.0.3",
+   "release_date": "2026-11-14",
+   "rating": 4.61224,
+   "rating_count": 147,
+   "price": "免費",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%A6%96%E5%9C%96%E9%8C%84%E5%8D%B7/id6832797258?uo=4",
+   "fetched_at": "2026-12-09T12:14:24+08:00",
+   "source": "manual-itunes-lookup",
+   "note": "微信/抖音版无商店页；此处为同一产品的繁中 iOS 版（Play Land Limited，com-playland-wytlj）"
   },
   "崩坏:因缘精灵": {
    "matched": false,
@@ -10491,6 +10530,73 @@
    "advisory": "4+",
    "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?uo=4",
    "fetched_at": "2026-12-07T19:58:20+08:00"
+  },
+  "下局要起飞": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:10+08:00"
+  },
+  "这把有点秀": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:14+08:00"
+  },
+  "神泣大陆": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:18+08:00"
+  },
+  "飞剑": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:22+08:00"
+  },
+  "好友斗地主": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:26+08:00"
+  },
+  "Yarn Loop: Knit Puzzle": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Yarn Loop: Knit Puzzle",
+   "country": "us",
+   "track_id": 6755183085,
+   "seller": "Combo Yazilim Anonim Sirketi",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/7b/41/f47b4185-fd76-64fd-3d5b-594b7c85f212/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/45/1b/9c451bd4-5367-55b9-19c6-9a6bbe61bd7e/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/51/6f/65516f4f-41b2-cd41-f444-fc0aed1ff811/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/94/1c/e0941c68-4afb-9aef-137a-3acf9ef09613/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/f3/2a/88f32a2e-7946-f588-7718-19e3a35e4e58/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/3b/61/603b6108-afcd-a17e-881a-da50c1164d7c/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/e2/38/14e238dd-7075-a1c1-0eba-9a9d81e76128/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/ca/09/e5ca09ec-7d2b-b4ab-c075-7289ca0f57bc/7.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/05/13/bc0513f8-964b-d83f-8185-9719a1921fa5/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/e1/65/e1e16578-a175-c7ed-abe3-02f780450b20/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/3f/d4/e33fd4ee-358b-f6b5-2c8d-86bcb7576bdc/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/51/1b/8e511b8d-70d2-fa50-b8b9-184d38616f31/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/33/8d/1c338d3e-fad3-dab4-9083-457c030af4f5/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/a8/97/3da89752-69bf-72d1-019f-3ae0b5b7d345/6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/34/51/47345148-7d40-66c3-9d73-6a969c6f7a03/7.png/626x1112bb.jpg"
+   ],
+   "description": "Yarn Loop is a relaxing and satisfying puzzle game featuring colorful yarn bobbins and knitted patterns.\n\nBobbins move onto the conveyor and collect stitches of their own color. Each bobbin has a capacity value that decreases as stitches are picked up. When its capacity reaches zero, the bobbin disappears. If capacity remains, the bobbin is transferred to the rack and can be used again later.\n \nComplete each knitted pattern by using the right bobbins in the right order.\n\nGame Features\n► Simple One-Tap Gameplay: Bobbins move smoothly through the conveyor system and collect matching stitches with ease.\n► Color-Based Collection Mechanic: Each bobbin clears only the stitches of its own color.\n► Capacity Management System: Every bobbin has a limited pickup value, creating thoughtful and satisfying puzzle decisions.\n► Rack Reuse Function: Bobbins that still have capacity return to the rack and remain available for later use.\n► Hundreds of Engaging Levels: New knitted layouts, color combinations, and puzzle arrangements appear throughout progression.\n► Cozy Yarn Aesthetic: Soft textures, warm colors, and pleasant animations create a calm and enjoyable experience.\n\nYarn Loop offers a smooth, calm, and visually charming journey through handcrafted yarn puzzles.",
+   "release_notes": "Good news, players — the latest update is here! We’ve squashed bugs, boosted performance, and added fresh polish to keep the fun going strong.",
+   "file_size_bytes": 297151488,
+   "min_os": "15.0",
+   "version": "1.63.0",
+   "release_date": "2025-11-21",
+   "rating": 4.78177,
+   "rating_count": 69784,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/yarn-loop-knit-puzzle/id6755183085?uo=4",
+   "fetched_at": "2026-12-09T12:11:29+08:00"
+  },
+  "倒水杯": {
+   "matched": false,
+   "fetched_at": "2026-12-09T12:11:34+08:00"
   }
  }
 }

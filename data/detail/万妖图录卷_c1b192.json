@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "name": "万妖图录卷",
+ "updated_at": "2026-12-09",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "深圳盟趣科技有限公司",
+  "category_l1": "休闲",
+  "category_l2": "益智",
+  "boards": [
+   "wx/人气榜"
+  ],
+  "ranks": {
+   "wx/人气榜": 16
+  },
+  "platform_app_ids": {
+   "wx": "wxef880683afe82167"
+  },
+  "first_seen": "2026-09-20",
+  "appearances": 11,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Cocos Creator（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "水墨国风，描金匾额 + 竹简卷轴字卡，木棕 #8B5A2B 与墨黑 #1C1A17 主色",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "微信 + 抖音双端同发、纯 2D 字卡棋盘，成熟小游戏引擎改配置即可，不需要自研能力",
+   "logic": "叠层牌堆 + 三合升阶 + 棋盘布阵 + 外围路怪 + 章节波次四套规则叠在一起，还要按第 16/25 章做难度阶梯，关卡编辑器与数值曲线是主要工作量",
+   "physics": "无物理，妖魔走固定路径、字牌落固定格子",
+   "art": "同产品 iOS 版包体 297MB，对一款 2D 字卡游戏属偏重，说明字卡按五行 × 星级 × 神兽分套之外还有章节场景、特效序列帧与音效资产",
+   "anim": "火球弹道、金色斩击、字牌合成与神兽登场都走序列帧/Tween，单看不需要骨骼动画但要逐套做"
+  },
+  "asset_notes": "全部 2D：字卡、神兽立绘、章节背景、匾额与卷轴 UI。汉字字形本身可用字库派生，AI 生图 + 人工修字可批量产出；但 297MB 说明除了图还有大量序列帧，素材量按中偏上估",
+  "notes": "汉字塔防，与库内《大王请上阵》无关。同厂（深圳盟趣）矩阵为玄女战纪、五行降妖师、无尽花界，属国风卡牌流水线里长出来的一款差异化产品。名称与红果漫剧《万妖图录传》高度近似，未见授权信息",
+  "cost_score": 2.62,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "在叠放的字牌堆里翻牌，凑三个同字自动合成高阶字（火→炎→焱、木→林）并上阵；把五行字牌与神兽摆进棋盘格，挡住沿外围道路推进的妖魔，漏怪就扣中央「皇」字的爱心。一局扛几十波，撑不住就结算重来。",
+  "highlights": [
+   "汉字就是兵：金字 Lv.2 战力 2120、木字 Lv.1 只有 415，五倍差距直接写在字面上，升一阶肉眼可见",
+   "「危」字红印盖下来、爱心只剩一颗、妖军还是双路压过来，最后关头把压力做成了一张图",
+   "翻文字页那一下像拆盲盒：日字、月字、虫字按通关第 5/10/15 关解锁，进度感直接挂在收集上",
+   "火球蓝色弹道、金色斩击分系可辨，漏怪与击杀的因果一眼能看懂，不需要看数字"
+  ],
+  "innovations": [
+   "把塔防的「造塔」换成「合字」：三个同字合成炎/焱/林，字形进阶本身即战力进阶，操作与成长合成同一个动作",
+   "凑齐指定字可组青龙、白虎、朱雀等神兽，跨两格占位、攻击范围翻倍，把收集线直接接进布阵"
+  ],
+  "target_user": "水墨国风与汉字文化爱好者 + 通勤碎片时间的轻策略用户，25-45 岁为主",
+  "monetization": "IAA 为主：体力、失败双倍结算、倍速、商店 6 格刷新倒计时全部挂激励视频，辅以钻石内购",
+  "lifecycle": "长线：章节已推到第 25 章「烈火剑台」，靠七日签到三档、每日任务与商店刷新维持复访"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "文字合成塔防这套结构已有多款在跑（抖音《赵云与阿斗》、《悟空与唐僧》的偏旁合成塔防），本作用五行 + 神兽 + 棋盘布阵做出差异，但没有改掉「合成→布阵→扛波次」的主干，照抄会直接撞进同一批产品。真正值得拿的是「叠层牌堆 + 三合 + 暂存格」这组通用组件，成本低、可复用，且与题材无关。",
+  "suggestions": [
+   "换掉「守皇」这个目标：改成「护灯」，一盏灯照亮一圈格子、字牌只有摆进光圈才生效，把布阵从「补路径」变成「争地盘」",
+   "把五行换成非元素体系（偏旁、笔画、朝代），避开与《赵云与阿斗》同一套字面认知",
+   "首关只放 2 层牌堆、第 5 关后才引入神兽，把教学压进 30 秒",
+   "把「翻文字页」做成每日一翻的签到盲盒，让收集线承担长线回访"
+  ],
+  "risks": [
+   "文字合成塔防至少已有 3 款同结构在榜，题材与玩法双饱和",
+   "名称与红果漫剧《万妖图录传》高度近似且未见授权，存在改名与商标风险",
+   "汉字字形 + 水墨排版对字库与 UI 精度要求高，一旦做糙立刻掉档"
+  ],
+  "effort": "25–35 人日（1 前端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "汉字当兵这层不需要教学：三个一样就合、字形变了战力就涨；本作 9-30 以第 40 名新进微信人气榜，抖音侧达人视频获赞 166.6 万并冲过新游榜第一，说明这套认知不用教育就有人接"
+    },
+    {
+     "lens": "用户",
+     "text": "搬到自有产品里用户一眼就懂规则，但「守皇」的叙事一旦拿掉，漏怪的紧张感要靠血条与预警重新补，否则体验会掉一档"
+    },
+    {
+     "lens": "业务",
+     "text": "「叠层牌堆 + 三合 + 暂存格」是纯 2D 组件，不依赖 IP 与剧情，接进活动位约一周开发量，性价比远高于重做一套新玩法"
+    },
+    {
+     "lens": "业务",
+     "text": "我们现在缺的正是那种不靠推送、玩家自己会翻牌回来的每日理由，而这三件套天然带「每天多解锁一个字」的节奏"
+    }
+   ],
+   "how": [
+    "先把「三合 + 暂存格」抽成组件做进活动位，只做 20 关、不做神兽，两周内看首日与第 3 日留存",
+    "把体力、失败双倍结算、倍速、商店刷新四个激励视频位按它的触发时机与频次 1:1 复刻，跑 A/B 校准自有点位的次数与间隔"
+   ],
+   "gain": [
+    "一套可复用组件：叠层牌堆 + 三合 + 暂存格抽出来后，后续每个题材换皮即可复用，边际成本递减",
+    "省掉一轮玩法验证：不用自己试「合成类能不能撑住波次」，直接沿用它的关卡节奏模板",
+    "广告位标尺：一次双倍结算 ≙ 一次倍速 ≙ 一次商店刷新，可直接当自有点位的定价参照",
+    "规避长尾投入：不做神兽与 25 章长线，避免把美术产能拖进字库与立绘的无底洞"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "深圳盟趣自持 4 个小程序（本作、玄女战纪、五行降妖师、无尽花界），iOS 走 Play Land Limited 海外壳，自研自发、没有代理入口",
+    "唯一可谈的是汉字/山海经题材的联名或素材授权，但名称与漫剧《万妖图录传》的近似尚未澄清，授权链要先查清"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "教育机构识字与成语打卡",
+     "how": "把五行字牌换成当日生字，三个同字合成词语，答对才允许上阵"
+    },
+    {
+     "scene": "品牌私域每日签到",
+     "how": "把「翻文字页解锁新字」改成每日翻一张权益卡，集齐三个同色兑换券"
+    }
+   ]
+  },
+  "summary": "三合 + 布阵组件可整块搬进活动位，题材必须换"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/e9/9e/6fe99e0b-2efb-d5ed-7445-cba33b1ae65b/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（tw）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/ff/e9/56ffe9d8-f9c7-9189-47ec-97b0de2a0149/1179.2556-1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/a7/30/0ea730d1-5c38-9b9c-4550-90a62921158a/1179.2556-2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/47/87/484787bd-c4d0-c44e-c767-1eeb868dc2ad/1179.2556-3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/6b/a2/d16ba200-ece8-10db-6a37-298f07d74cb5/1179.2556-4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/65/c3/6c65c341-3bbc-5b18-9a21-ac4491cb6f8f/1179.2556-5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/01/f9/5701f9ca-0152-d2a7-9ebb-a39f22e78bd4/1179.2556-6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f9/d0/62f9d00c-ffd3-2105-1f22-27f51d13f816/2064.2752-1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/d6/2c/4dd62c36-c606-d40b-6d1b-5cd0927e82dc/2064.2752-2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/0a/0b/4e0a0bfe-27e2-5d18-d88e-c9fb26d53a16/2064.2752-3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/40/2a/9c402aed-1f92-a0c5-cbe2-01dce693b2d4/2064.2752-4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/fc/8a/f7fc8a02-2a41-cc3b-4c99-e9d2560e6c7b/2064.2752-5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/0a/86/c00a86ca-81fa-a933-32e1-4a0fb7288a03/2064.2752-6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（tw）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "微信小程序主体为深圳盟趣科技有限公司，同主体另有玄女战纪、五行降妖师、无尽花界三款小程序，赛道集中在角色扮演/策略",
+   "level": "confirmed"
+  },
+  {
+   "claim": "9-30 以第 40 名新进微信人气榜；抖音侧达人视频获赞约 166.6 万，抖音新游榜曾到第 1",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 版《萬妖圖錄卷》由 Play Land Limited 发行，2026-11-23 首发 1.0.1，包名 com-playland-wytlj",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法为五行汉字三合 + 棋盘布阵 + 外围路怪 + 守「皇」爱心，章节已到第 25 章",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Cocos Creator 或 LayaAir 一类成熟小游戏框架（未找到官方说明或招聘 JD 确认）",
+   "level": "inferred"
+  },
+  {
+   "claim": "同一产品的繁中 iOS 版包体 296,923,136 字节（约 297MB）、4.61 分 147 条评价、v1.0.3、2026-11-14 上架，美术与特效资产按中偏上估",
+   "level": "confirmed"
+  },
+  {
+   "claim": "微信榜单条目的简体版与繁中 iOS 版是否为完全同一包体未核实，仅确认玩法与厂商一致",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://www.18183.com/zhxz/9051751.html",
+  "https://m.18183.com/ku/wytlj.html",
+  "https://www.lightgame.cc/game/douyin-7841d81db7.html",
+  "https://indietower.com/apps/ios/6832797258",
+  "https://appid.gqmg.com/principal/%E6%B7%B1%E5%9C%B3%E7%9B%9F%E8%B6%A3%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+  "https://www.233leyuan.com/game-detail/2728813"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 0.95,
+  "match_name": "萬妖圖錄卷",
+  "country": "tw",
+  "track_id": 6832797258,
+  "seller": "Play Land Limited",
+  "genres": [
+   "遊戲",
+   "模擬",
+   "文字"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/e9/9e/6fe99e0b-2efb-d5ed-7445-cba33b1ae65b/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/ff/e9/56ffe9d8-f9c7-9189-47ec-97b0de2a0149/1179.2556-1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/a7/30/0ea730d1-5c38-9b9c-4550-90a62921158a/1179.2556-2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/47/87/484787bd-c4d0-c44e-c767-1eeb868dc2ad/1179.2556-3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/6b/a2/d16ba200-ece8-10db-6a37-298f07d74cb5/1179.2556-4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/65/c3/6c65c341-3bbc-5b18-9a21-ac4491cb6f8f/1179.2556-5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/01/f9/5701f9ca-0152-d2a7-9ebb-a39f22e78bd4/1179.2556-6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f9/d0/62f9d00c-ffd3-2105-1f22-27f51d13f816/2064.2752-1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/d6/2c/4dd62c36-c606-d40b-6d1b-5cd0927e82dc/2064.2752-2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/0a/0b/4e0a0bfe-27e2-5d18-d88e-c9fb26d53a16/2064.2752-3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/40/2a/9c402aed-1f92-a0c5-cbe2-01dce693b2d4/2064.2752-4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/fc/8a/f7fc8a02-2a41-cc3b-4c99-e9d2560e6c7b/2064.2752-5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/0a/86/c00a86ca-81fa-a933-32e1-4a0fb7288a03/2064.2752-6.jpg/626x1112bb.jpg"
+  ],
+  "description": "一卷圖錄，萬妖相伴。開啟一段有挑戰，也有收穫的歷練之旅。\n\n在《萬妖圖錄卷》中，挑戰下一道關卡，領取掛機寶箱中積攢的獎勵，完成每日任務。認真闖關，或是趁閒暇回來收一份獎勵，按自己的節奏繼續旅程。\n\n【掛機積攢，歸來有收穫】\n暫別遊戲時，掛機寶箱也會累積收益。再次歸來，開啟寶箱，把積攢的歷練收穫收入囊中。\n\n【逐關挑戰，續寫歷練】\n一路推進關卡，迎接新的挑戰。將一次次通關，寫成屬於你的萬妖歷練。\n\n【每日任務，今天也有小目標】\n完成每日任務，領取對應獎勵。給每次上線定一個小目標，讓旅程一步步向前。\n\n【每日好禮，添一份助力】\n每日刷新的免費禮包，為今天的歷練添一份收穫。別忘了回來領取，帶著獎勵繼續出發。\n\n翻開《萬妖圖錄卷》，與妖靈同行，開啟今天的歷練。",
+  "release_notes": "新增多語言支援功能，現已支援繁體中文、英文、日文、韓文、越南文及印尼文",
+  "file_size_bytes": 296923136,
+  "min_os": "15.0",
+  "version": "1.0.3",
+  "release_date": "2026-11-14",
+  "rating": 4.61224,
+  "rating_count": 147,
+  "price": "免費",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%A6%96%E5%9C%96%E9%8C%84%E5%8D%B7/id6832797258?uo=4",
+  "fetched_at": "2026-12-09T12:14:24+08:00",
+  "source": "manual-itunes-lookup",
+  "note": "微信/抖音版无商店页；此处为同一产品的繁中 iOS 版（Play Land Limited，com-playland-wytlj）"
+ },
+ "slug": "万妖图录卷_c1b192"
+}

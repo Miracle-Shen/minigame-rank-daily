@@ -1,0 +1,112 @@
+{
+ "batch": 37,
+ "total_batches": 37,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_37.json",
+ "games": [
+  {
+   "name": "万妖图录卷",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 16
+   },
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "publisher": "深圳盟趣科技有限公司",
+   "first_seen": "2026-09-20",
+   "appearances": 11,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-09-21T01:09:07+08:00"
+   }
+  },
+  {
+   "name": "下局要起飞",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆希鲁鲁克科技有限公司",
+   "first_seen": "2026-12-04",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-09T12:11:10+08:00"
+   }
+  },
+  {
+   "name": "战将大乱斗",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 18
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "深圳聚上宝网络科技有限公司",
+   "first_seen": "2026-11-28",
+   "appearances": 9,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-30T12:12:42+08:00"
+   }
+  },
+  {
+   "name": "无限速",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 3
+   },
+   "category_l1": "角色扮演",
+   "category_l2": "二次元、美少女、竞速、动作、3D",
+   "publisher": "虹吸工作室",
+   "first_seen": "2026-12-07",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:57:10+08:00"
+   }
+  }
+ ]
+}
