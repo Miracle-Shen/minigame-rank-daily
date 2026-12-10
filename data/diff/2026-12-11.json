@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-11",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "球你排好序",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx41e12224e7316ed8",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "球你排好序",
+          "category": "休闲",
+          "category_rank": 14,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx41e12224e7316ed8",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "咸鱼之王",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "北京豪腾嘉科科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0840558555a454ed",
+          "publisher_id": 20002302
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 12,
+          "name": "解题超轻松",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt92d3e46e0cb4f0d102",
+          "publisher_id": 20302300
+        }
+      ],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "俺不是孬种",
+          "category": "1",
+          "category_rank": 3,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda9cac2144e69d4407",
+          "publisher_id": 20262413
+        },
+        {
+          "rank": 9,
+          "name": "轻点别眨眼",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆斐爵科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt897fffc21672848f02",
+          "publisher_id": 20244662
+        },
+        {
+          "rank": 13,
+          "name": "最牛大冒险",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt33d54568adb0aa9b07",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 17,
+          "name": "啤酒饮料矿泉水嘞",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京起跃文化有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta5acd3113bcdb7ab02",
+          "publisher_id": 20244280
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 4,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 12,
+          "name": "解题超轻松",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt92d3e46e0cb4f0d102",
+          "publisher_id": 20302300
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 14,
+          "name": "烈焰觉醒",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州悦妙网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0d317b8c92384c8302",
+          "publisher_id": 20243443
+        },
+        {
+          "rank": 17,
+          "name": "勇者乱斗",
+          "category": "自走棋",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州电梦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt4ffa3947d0f477c207",
+          "publisher_id": 20244649
+        },
+        {
+          "rank": 19,
+          "name": "超能下蛋鸭",
+          "category": "回合战斗",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "世熠网络科技（上海）有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt96fde04009f58bfe07",
+          "publisher_id": 20192366
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "球球滚滚滚",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc385b5385de1683302",
+          "publisher_id": 20152341
+        },
+        {
+          "rank": 19,
+          "name": "一路锤到底",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcd9bbb2652aeddab07",
+          "publisher_id": 20122306
+        },
+        {
+          "rank": 20,
+          "name": "今天搬砖没",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta278d4c53c02864102",
+          "publisher_id": 20002404
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 3,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "球球滚滚滚",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆云威科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc385b5385de1683302",
+          "publisher_id": 20152341
+        },
+        {
+          "rank": 19,
+          "name": "一路锤到底",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcd9bbb2652aeddab07",
+          "publisher_id": 20122306
+        },
+        {
+          "rank": 20,
+          "name": "今天搬砖没",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta278d4c53c02864102",
+          "publisher_id": 20002404
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "三国志：王道天下",
+          "publisher": "哔哩哔哩游戏",
+          "category": "SLG",
+          "subcategory": "三国、3D、策略"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "Arena Spy Mystery Game",
+          "publisher": "TELESFOR BOGDANOWICZ",
+          "category": "Games",
+          "app_id": "6832936660",
+          "url": "https://apps.apple.com/us/app/arena-spy-mystery-game/id6832936660?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/23/51/d5235130-bf62-fbe8-ccf0-e11f533055f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "The archivist has vanished and left a sealed dossier behind. Arena turns your ho"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "Mahjong Clash: Win Real Cash",
+          "publisher": "Aviagames Inc.",
+          "category": "Games",
+          "app_id": "6760530627",
+          "url": "https://apps.apple.com/us/app/mahjong-clash-win-real-cash/id6760530627?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/84/a6/d184a665-0b44-3d06-25be-e5ea7520280e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Mahjong Clash – Play Mahjong & Compete for Real Cash\nMahjong Clash brings classi"
+        },
+        {
+          "rank": 20,
+          "name": "Bus Traffic Fever!",
+          "publisher": "GOODROID,Inc.",
+          "category": "Games",
+          "app_id": "6759763476",
+          "url": "https://apps.apple.com/us/app/bus-traffic-fever/id6759763476?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/4a/69/474a6946-bc13-2241-b87c-4e7dc52753e6/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "Do you love solving challenging yet satisfying puzzles?\nStep into the world of B"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 6,
+          "name": "Arena Spy Mystery Game",
+          "publisher": "TELESFOR BOGDANOWICZ",
+          "category": "Games",
+          "app_id": "6832936660",
+          "url": "https://apps.apple.com/us/app/arena-spy-mystery-game/id6832936660?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/23/51/d5235130-bf62-fbe8-ccf0-e11f533055f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "The archivist has vanished and left a sealed dossier behind. Arena turns your ho"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "Arena Spy Mystery Game",
+          "publisher": "TELESFOR BOGDANOWICZ",
+          "category": "Games",
+          "app_id": "6832936660",
+          "url": "https://apps.apple.com/us/app/arena-spy-mystery-game/id6832936660?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/23/51/d5235130-bf62-fbe8-ccf0-e11f533055f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "The archivist has vanished and left a sealed dossier behind. Arena turns your ho"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 4,
+          "name": "镇魂街王者归来",
+          "publisher": "上海游碧曜网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6805339748",
+          "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/59/9a/84599a4e-fe6d-7768-0414-08843f983c35/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《镇魂街王者归来》是一款基于热门国漫IP授权的动作手游。游戏以国潮复古美术重塑灵域大世界，经典场景罗刹街焕新再现，视觉表现全面升级！在这里，玩家将沉浸式重温高光"
+        },
+        {
+          "rank": 13,
+          "name": "新三国：荣耀再起",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6758138194",
+          "url": "https://apps.apple.com/cn/app/%E6%96%B0%E4%B8%89%E5%9B%BD-%E8%8D%A3%E8%80%80%E5%86%8D%E8%B5%B7/id6758138194?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/42/fc/7542fc7e-3fea-f441-b676-5bc1daf25c0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《新三国：荣耀再起》首发赛季S1「玺落九洲」开启——开荒有惊喜，夺玺争天命。\n\n《新三国：荣耀再起》是一款主打\"轻松开荒、策略为王\"的三国地缘战略SLG。我们不"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 8,
+          "name": "王者万象棋",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1614798032",
+          "url": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E4%B8%87%E8%B1%A1%E6%A3%8B/id1614798032?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/a8/e7/cca8e7c2-188f-0621-eb20-d3e3fee35566/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《王者万象棋》由王者荣耀项目原班人马开发，是一款《王者荣耀》英雄策略对战新游。王者万象棋全面创新突破了“王者模拟战”的玩法体验，延续了玩家最熟悉的英雄阵容，节奏"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 4,
+          "name": "镇魂街王者归来",
+          "publisher": "上海游碧曜网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6805339748",
+          "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/59/9a/84599a4e-fe6d-7768-0414-08843f983c35/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《镇魂街王者归来》是一款基于热门国漫IP授权的动作手游。游戏以国潮复古美术重塑灵域大世界，经典场景罗刹街焕新再现，视觉表现全面升级！在这里，玩家将沉浸式重温高光"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "镇魂街王者归来",
+          "publisher": "上海游碧曜网络科技有限公司",
+          "category": "游戏",
+          "app_id": "6805339748",
+          "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/59/9a/84599a4e-fe6d-7768-0414-08843f983c35/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《镇魂街王者归来》是一款基于热门国漫IP授权的动作手游。游戏以国潮复古美术重塑灵域大世界，经典场景罗刹街焕新再现，视觉表现全面升级！在这里，玩家将沉浸式重温高光"
+        },
+        {
+          "rank": 13,
+          "name": "新三国：荣耀再起",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "6758138194",
+          "url": "https://apps.apple.com/cn/app/%E6%96%B0%E4%B8%89%E5%9B%BD-%E8%8D%A3%E8%80%80%E5%86%8D%E8%B5%B7/id6758138194?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/42/fc/7542fc7e-3fea-f441-b676-5bc1daf25c0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《新三国：荣耀再起》首发赛季S1「玺落九洲」开启——开荒有惊喜，夺玺争天命。\n\n《新三国：荣耀再起》是一款主打\"轻松开荒、策略为王\"的三国地缘战略SLG。我们不"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 3,
+          "name": "[777Real] スマスロ 獣王",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6836667873",
+          "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E7%8D%A3%E7%8E%8B/id6836667873?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nスマスロ 獣王\n2026年/Sammy\n-------------------"
+        },
+        {
+          "rank": 11,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 11,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "[777Real] スマスロ 獣王",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6836667873",
+          "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E7%8D%A3%E7%8E%8B/id6836667873?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nスマスロ 獣王\n2026年/Sammy\n-------------------"
+        },
+        {
+          "rank": 11,
+          "name": "ラグナロク：アドベンチャーズ",
+          "publisher": "GungHo Online Entertainment, Inc.",
+          "category": "ゲーム",
+          "app_id": "6765637031",
+          "url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%B0%E3%83%8A%E3%83%AD%E3%82%AF-%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BA/id6765637031?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "---------------------------\n◇◆ゲームの特徴◆◇\n---------------------------\n\n■片手でサクサク遊べるオ"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
