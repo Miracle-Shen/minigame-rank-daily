@@ -1,0 +1,112 @@
+{
+ "batch": 38,
+ "total_batches": 38,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_38.json",
+ "games": [
+  {
+   "name": "真趣奔跑吧萌鼠软件1.0",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 4
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "上海呦鹿网络科技有限公司",
+   "first_seen": "2026-12-03",
+   "appearances": 8,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-03T22:28:53+08:00"
+   }
+  },
+  {
+   "name": "闯了一关",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "武汉千勋科技有限公司",
+   "first_seen": "2026-12-07",
+   "appearances": 4,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:57:54+08:00"
+   }
+  },
+  {
+   "name": "世界建造者",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 16
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "成都畅游宇宙科技有限公司",
+   "first_seen": "2026-12-06",
+   "appearances": 5,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:57:01+08:00"
+   }
+  },
+  {
+   "name": "九州凡仙录",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 5
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "深圳盟趣科技有限公司",
+   "first_seen": "2026-12-04",
+   "appearances": 7,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:57:06+08:00"
+   }
+  }
+ ]
+}
