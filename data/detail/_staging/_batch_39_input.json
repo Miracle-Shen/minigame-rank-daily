@@ -1,0 +1,114 @@
+{
+ "batch": 39,
+ "total_batches": 39,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_39.json",
+ "games": [
+  {
+   "name": "最牛大冒险",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 13
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆苍玄科技有限公司",
+   "first_seen": "2026-10-21",
+   "appearances": 7,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-11T19:46:10+08:00"
+   }
+  },
+  {
+   "name": "[777Real] スマスロ 獣王",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 3
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Sammy Networks Co., Ltd.",
+   "first_seen": "2026-12-11",
+   "appearances": 1,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-11T19:46:17+08:00"
+   }
+  },
+  {
+   "name": "啤酒饮料矿泉水嘞",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 17
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "北京起跃文化有限公司",
+   "first_seen": "2026-08-22",
+   "appearances": 9,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-11T19:46:14+08:00"
+   }
+  },
+  {
+   "name": "老司机花式停车",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 7,
+    "wx/畅玩榜": 9
+   },
+   "category_l1": "休闲",
+   "category_l2": "消除",
+   "publisher": "长沙指色网络科技有限公司",
+   "first_seen": "2026-12-03",
+   "appearances": 9,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-03T22:28:27+08:00"
+   }
+  }
+ ]
+}

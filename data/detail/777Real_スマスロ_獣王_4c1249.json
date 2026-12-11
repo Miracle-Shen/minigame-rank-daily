@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "name": "[777Real] スマスロ 獣王",
+ "updated_at": "2026-12-11",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Sammy Networks Co., Ltd.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 3
+  },
+  "platform_app_ids": {
+   "ios": "6836667873"
+  },
+  "first_seen": "2026-12-11",
+  "appearances": 1,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "自研（777Real 平台共用的机种运行框架）",
+  "engine_evidence": "inferred",
+  "dimension": "2D 框体 + 3D CG 演出",
+  "art_style": "实机框体 1:1 复刻，烈焰型 CG 狮子主视觉，金红 + 黑纹配色",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 5,
+   "physics": 1,
+   "logic": 5,
+   "data": 4,
+   "server": 2,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "机种包只带内容，运行框架由 777Real 主程序（另装 2.6GB）提供；自研一套等价的リール制御 + 抽選 + 演出状态机不是小工程",
+   "art": "本包仅 78MB，但框体面板与液晶演出素材共用主程序，等于把平台级 2.6GB 机种资产摊到顶层；只看包体会严重低估",
+   "anim": "演出就是产品本体：回転、フリーズ、プレミア演出、CG 動画 切换，帧级时序与音画同步，任何一处节奏偏了都会被老玩家识别出来",
+   "logic": "確率抽選 + サバ連（LOOP 型）状態机械 + 四类触发（KSC / サバチャンEX / 100ナビフリーズ / レギュラーボーナス）互相引信，逻辑复杂度接近顶格",
+   "data": "期待枚数 3000 枚超、設定差、天井等数值体系需按実機スペック对齐，错一位就是「不像」",
+   "audio": "全定制効果音与楽曲，日系机种标配 CRIWARE 级音频中间件",
+   "physics": "无任何物理模拟，车台与球都只是演出，这一维不构成工作量"
+  },
+  "asset_notes": "素材几乎全为实机授权资产：框体面板、液晶演出、CG 主视觉。这类资产不可自产，也不可绕过授权重绘",
+  "notes": "与库里已建档的 [777Real]スマスロ リコリス・リコイル、スマスロ 甲鉄城のカバネリ 同属 777Real 平台的单机种包，技术栈与发行结构一致，按同一产品线给分",
+  "cost_score": 3.75,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "投币式パチスロ 模拟：转三 reel 等小役与机会，命中后进入サバチャン（Savannah Chance），靠ストック 释放形成「サバ連」出玉循环；连得越长越接近「超サバ」，单次期望 3000 枚以上。整局没有操作技巧，只有押注节奏、等待与演出解读。",
+  "highlights": [
+   "サバ連 的引信感：中一次奖不是终点而是连击的开始，屏幕上「连到第几发」的计数本身就是爽点，越连越舍不得停",
+   "「超サバ」把期望从几百枚抬到 3000 枚量级，一次跳档抵消前面全过程的失落，是标准的损失前置 + 大奖兜底",
+   "实机框体 1:1 复刻（三 reel、SAVANNA CHANCE 液晶、实体按键位与投币口），对玩过実機 的人是「手感复刻」而非「改编」",
+   "四类触发分别给不同长度的连击入口，玩家能自己判断「现在这一发值不值得继续押」"
+  ],
+  "innovations": [
+   "把上一代「猛獣王」那套肉ゾーン / 獣ロワイヤル 的局内博弈收掉，只保留 LOOP：核心爽点从「打判定」改成「连引信」，规则更薄但峰值更高",
+   "用「入口分层」（KSC / サバチャンEX / 100ナビフリーズ / レギュラーボーナス）替代「概率分层」，让不同长度的连击各有出口，而不是全靠一个中奖率"
+  ],
+  "target_user": "日本 20–50 岁パチスロ 玩家，尤其玩过獣王 系列的实机用户；下载动机是「新台上市先试打」",
+  "monetization": "平台订阅 + 机种内道具：777Real 主程序走 1100 日元/月放题，机种包本身免费，靠道具与チケット变现",
+  "lifecycle": "长线但依附平台：新台上市窗口冲一波日区免费榜，之后靠系列老玩家回流与新机种持续供料"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "三层壁垒叠在一起：Sammy 自有 IP 与实机授权、日式游技法规对机种表现的约束、以及 777Real 平台级的运行框架。技术上是「复刻一台实体机器的全部演出与概率」，成本量级与合规风险都远在休闲小游戏的可比范围之外。",
+  "suggestions": [
+   "不要在パチスロ 题材上立项；若要这个「连击引信」体验，把它抽象成通用的连抽/连锁系统，去掉全部机种视觉符号",
+   "把サバ連 的「连到第几发」可视化搬到自有产品的十连/开箱上，用连击计数替代单次结果播报，先在一个活动位试",
+   "要复刻「大奖兜底」的心理学，用「保底池 + 跳档」两段式，不要照搬日式確率表示（那套在日本以外反而增加理解成本）"
+  ],
+  "risks": [
+   "実機 IP 与机种授权不可得，且日式パチスロ 表现受游技法规约束，出海与国内上线都会被卡",
+   "模拟赌博类内容在国内平台属高压线，17+ 分级在国区也不适用，且模拟赌博标签会影响同账号其他产品的审核印象",
+   "核心用户对「像不像实机」极度敏感，差一位概率就会被评论区判定为山寨"
+  ],
+  "effort": "不可行（授权不可得）；若只做抽象后的连击系统，约 10–15 人日"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被锁在「実機 手感」这一环：三 reel 转速、按键反馈、演出时序都要和实体机一致，任何简化都会让核心用户当场判定为假"
+    },
+    {
+     "lens": "用户",
+     "text": "我们的用户不缺连击刺激——抽卡、十连、开箱已是日常，再搬一套日式机种结构既没有认知基础，也没有情绪缺口"
+    },
+    {
+     "lens": "业务",
+     "text": "资产不可得：框体、液晶演出、CG 主视觉全是実機 授权资产，不可自产也不可重绘绕过，先卡死在这一步"
+    },
+    {
+     "lens": "业务",
+     "text": "合规成本高于任何收益：模拟赌博内容在国内平台属高压线，17+ 分级与日式確率表示在本土市场是负资产而不是卖点"
+    }
+   ],
+   "how": [
+    "只取一层：把サバ連 抽象成「连击引信」组件——一次命中开启 N 段连锁、每段提升下一段权重、连到顶触发跳档大奖，纯逻辑不含任何机种视觉",
+    "验证方式：挂在现有活动的十连/开箱位做 A/B，两组只差「是否播报连击段数」，一周内看人均开启次数与付费转化"
+   ],
+   "gain": [
+    "规避投入：明确不做パチスロ 模拟器，省掉一套自研 reel 引擎与演出状态机（数月级工程量）",
+    "可沉淀资产：「连击引信 + 跳档兜底」抽成通用激励组件，可复用到开箱、抽卡、连消多个位，边际成本递减",
+    "合规风险清零：不碰模拟赌博题材，避免上线阶段的审核反复与下架风险，也不拖累同账号其他产品",
+    "拿到一套期望值管理写法：3000 枚超的「超サバ」如何用文案与演出承诺而不失控，可直接用于自有保底池的文案"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Sammy Networks 自研自发 777Real 平台，机种内容只服务自家订阅，没有对外授权或联运的先例",
+    "唯一可谈的是 IP 联动机种，但那属于 Sammy 的品牌策略，与我们的产品侧没有交集"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "会员连击签到",
+     "how": "把サバ連 的段数播报搬到连续签到：每连一天提升次日奖励权重，断签只回退一段而不清零"
+    }
+   ]
+  },
+  "summary": "实机复刻型机种包，资产与合规双重锁死，只可取连击引信"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/a8/19/90a8199a-8d26-4e5f-37e9-b2c45d1e09a6/1179x2556_01.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/2c/a1/262ca11b-43fe-931c-db13-f15d247c58bc/1179x2556_02.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/9e/8f/989e8fce-7f9d-de9e-7cbd-2d89db46bf31/1179x2556_03.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/55/18/1a5518e1-69fc-29d8-c09e-0e28526144f8/1179x2556_04.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3f/fa/9e3ffa62-3d34-9f9c-fe1d-c8bb87b39aa7/1179x2556_05.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "2026-12-10 上线，v1.0.0，78.3MB，iOS 15.6+，17+，上线首日 0 条评分",
+   "level": "confirmed"
+  },
+  {
+   "claim": "日区 App Store 免费游戏榜 12-10 以 #4 新进（本地快照 12-11 为 #3）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法为実機 スマスロ 獣王 的 1:1 移植：三 reel + SAVANNA CHANCE 液晶 + サバチャン LOOP 与四类触发（KSC / サバチャンEX / 100ナビフリーズ / レギュラーボーナス）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "需另装 777Real 主程序（2.6GB）才能运行，机种包本身不含运行框架",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Sammy 自研、音频用 CRIWARE（同平台 王者の覚醒 明确标注 CRIWARE，本作未单独标注）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6836667873",
+  "https://appulseindex.com/apps/95899-777real",
+  "https://play.google.com/store/apps/details?id=net.sp777town.gp.ps004e"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D 框体 + 3D CG 演出"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "[777Real] スマスロ 獣王",
+  "country": "jp",
+  "track_id": 6836667873,
+  "seller": "Sammy Networks Co., Ltd.",
+  "genres": [
+   "ゲーム",
+   "カジノ",
+   "エンターテインメント",
+   "シミュレーション"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/a8/19/90a8199a-8d26-4e5f-37e9-b2c45d1e09a6/1179x2556_01.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/2c/a1/262ca11b-43fe-931c-db13-f15d247c58bc/1179x2556_02.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/9e/8f/989e8fce-7f9d-de9e-7cbd-2d89db46bf31/1179x2556_03.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/55/18/1a5518e1-69fc-29d8-c09e-0e28526144f8/1179x2556_04.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3f/fa/9e3ffa62-3d34-9f9c-fe1d-c8bb87b39aa7/1179x2556_05.png/626x1112bb.jpg"
+  ],
+  "description": "----------------------------------------\nスマスロ 獣王\n2026年/Sammy\n---------------------------------------- \nモンスターマシン再び\n\n『スマスロ 獣王』が777Realに登場！\n\n獣王の力、完全復活！\nパチスロに再び、SC(サバチャン)革命！\n\n出玉のおきては王者が決める！新獣王スペック！\n\n■特徴1~LOOP~\nストック放出による出玉ループサバ連復活！\nサバ連が続けば超サバへ！？\n超サバストック獲得を目指せ！\n\n■特徴2~POWER~\nさらなるサバ連を呼び覚ます！\n“超サバ”\n期待枚数3,000枚OVER！？\n超サバ獲得で4大トリガー獲得率急上昇！\n\n■特徴3~TRIGGER~\n4大サバンナトリガー！\n・キリンサバチャン(KSC)\n・サバチャンEX\n・100ナビフリーズ\n・レギュラーボーナス\nトリガー発動でサバ連が加速！\n\nスマスロ界に革命を。\n『スマスロ 獣王』を【777Real】で楽しもう！\n\n----------------------------------------\n必要動作環境について\n----------------------------------------\n 必要動作環境につきましては、777Real公式サイトでご確認をお願いいたします。\n※公式サイト画面最下部\n\n----------------------------------------\n個人情報の扱いについて/プライバシーポリシー\n----------------------------------------\nアプリ内の[メニュー＞ヘルプ＞お問い合わせボタン＞お問い合わせフォーム下部＞利用規約]および[メニュー＞ヘルプ＞お問い合わせボタン＞お問い合わせフォーム下部＞個人情報の取り扱い]をご確認ください。\nお客様がダウンロードボタンをタップ、本アプリケーションをダウンロードされた場合には、アプリケーションプライバシーポリシーに同意したものとみなされます。\n\n----------------------------------------\nサポートセンター窓口\n----------------------------------------\nアプリ内の[お問い合わせ/FAQ]より、お問い合わせフォームをご利用ください。\n※営業時間：10時～19時\n※返信などの対応は原則翌営業時間になります。予めご了承ください。",
+  "release_notes": "",
+  "file_size_bytes": 78255104,
+  "min_os": "15.6",
+  "version": "1.0.0",
+  "release_date": "2026-12-10",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "無料",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E7%8D%A3%E7%8E%8B/id6836667873?uo=4",
+  "fetched_at": "2026-12-11T19:52:06+08:00",
+  "source": "manual-itunes-lookup"
+ },
+ "slug": "777Real_スマスロ_獣王_4c1249"
+}

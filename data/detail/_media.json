@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:34:32+08:00",
+ "updated_at": "2026-12-11T19:46:52+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -10709,6 +10709,192 @@
   "雷霆机甲战车": {
    "matched": false,
    "fetched_at": "2026-12-10T22:34:30+08:00"
+  },
+  "最牛大冒险": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:10+08:00"
+  },
+  "啤酒饮料矿泉水嘞": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:14+08:00"
+  },
+  "[777Real] スマスロ 獣王": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "[777Real] スマスロ 獣王",
+   "country": "jp",
+   "track_id": 6836667873,
+   "seller": "Sammy Networks Co., Ltd.",
+   "genres": [
+    "ゲーム",
+    "カジノ",
+    "エンターテインメント",
+    "シミュレーション"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/a8/19/90a8199a-8d26-4e5f-37e9-b2c45d1e09a6/1179x2556_01.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/2c/a1/262ca11b-43fe-931c-db13-f15d247c58bc/1179x2556_02.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/9e/8f/989e8fce-7f9d-de9e-7cbd-2d89db46bf31/1179x2556_03.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/55/18/1a5518e1-69fc-29d8-c09e-0e28526144f8/1179x2556_04.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3f/fa/9e3ffa62-3d34-9f9c-fe1d-c8bb87b39aa7/1179x2556_05.png/626x1112bb.jpg"
+   ],
+   "description": "----------------------------------------\nスマスロ 獣王\n2026年/Sammy\n---------------------------------------- \nモンスターマシン再び\n\n『スマスロ 獣王』が777Realに登場！\n\n獣王の力、完全復活！\nパチスロに再び、SC(サバチャン)革命！\n\n出玉のおきては王者が決める！新獣王スペック！\n\n■特徴1~LOOP~\nストック放出による出玉ループサバ連復活！\nサバ連が続けば超サバへ！？\n超サバストック獲得を目指せ！\n\n■特徴2~POWER~\nさらなるサバ連を呼び覚ます！\n“超サバ”\n期待枚数3,000枚OVER！？\n超サバ獲得で4大トリガー獲得率急上昇！\n\n■特徴3~TRIGGER~\n4大サバンナトリガー！\n・キリンサバチャン(KSC)\n・サバチャンEX\n・100ナビフリーズ\n・レギュラーボーナス\nトリガー発動でサバ連が加速！\n\nスマスロ界に革命を。\n『スマスロ 獣王』を【777Real】で楽しもう！\n\n----------------------------------------\n必要動作環境について\n----------------------------------------\n 必要動作環境につきましては、777Real公式サイトでご確認をお願いいたします。\n※公式サイト画面最下部\n\n----------------------------------------\n個人情報の扱いについて/プライバシーポリシー\n----------------------------------------\nアプリ内の[メニュー＞ヘルプ＞お問い合わせボタン＞お問い合わせフォーム下部＞利用規約]および[メニュー＞ヘルプ＞お問い合わせボタン＞お問い合わせフォーム下部＞個人情報の取り扱い]をご確認ください。\nお客様がダウンロードボタンをタップ、本アプリケーションをダウンロードされた場合には、アプリケーションプライバシーポリシーに同意したものとみなされます。\n\n----------------------------------------\nサポートセンター窓口\n----------------------------------------\nアプリ内の[お問い合わせ/FAQ]より、お問い合わせフォームをご利用ください。\n※営業時間：10時～19時\n※返信などの対応は原則翌営業時間になります。予めご了承ください。",
+   "release_notes": "",
+   "file_size_bytes": 78255104,
+   "min_os": "15.6",
+   "version": "1.0.0",
+   "release_date": "2026-12-10",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "無料",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/jp/app/777real-%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD-%E7%8D%A3%E7%8E%8B/id6836667873?uo=4",
+   "fetched_at": "2026-12-11T19:52:06+08:00",
+   "source": "manual-itunes-lookup"
+  },
+  "Arena Spy Mystery Game": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:21+08:00"
+  },
+  "三国志:王道天下": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "三国志：王道天下",
+   "country": "cn",
+   "track_id": 6758007435,
+   "seller": "Shanghai Hode Information Technology Co.,Ltd.",
+   "genres": [
+    "游戏",
+    "策略"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/cc/84/59cc8439-5469-2902-d0ad-9cb75de69373/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/bf/f3/1bbff3e3-2afb-d76b-1c4b-d25c46bcea48/2556x1179-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/0b/24/240b2424-7442-8aa8-a891-cc002173daa5/1-2556x1179__U66f9_U64cd.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/3e/d2/783ed250-f2dc-8e41-b61e-f06ae0482d3c/2-2556x1179__U8c82_U8749.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/00/56/b7005609-19c9-8277-44f9-b19fa5f3cac1/3-2556x1179__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/ec/7a/f8ec7a42-623e-e513-f7a5-23cfd984a823/4-2556x1179__U8d75_U4e91.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ff/61/7eff612e-e379-a894-3a0b-66fad45c1ce3/5-2556x1179__U5415_U5e03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/95/e7/9295e7df-bd92-4851-cf07-252f2e261732/2732x2048-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/59/58/8c595876-0fe8-9298-872f-6083e568c24b/1-2732x2048__U66f9_U64cd.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/a9/6b/b3a96bd7-b6df-4d5d-3e5a-c7ae5cceb404/2-2732x2048__U8c82_U8749.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/b9/9e/2bb99ebf-0440-5b74-e51b-9e34db0aadc9/3-2732x2048__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/83/48/8c834826-a66d-76cd-e31e-8648fa4b9b5e/4-2732x2048__U8d75_U4e91.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/f3/d2/69f3d2ca-adec-cbac-6750-9a92615b413d/5-2732x2048__U5415_U5e03.jpg/626x1112bb.jpg"
+   ],
+   "description": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 黄金 + 220 抽 福利领取>> 不卖加速资源，终身免费月卡福利，全3D次世代武将，全图鉴不重复橙卡池\n\n《三国志：王道天下》是由国人原创研发，光荣特库摩正版授权的全新沙盘战争策略游戏。游戏承袭经典三国志画风，以次世代高精细3D建模重塑名将神采、铺展九州山河，让名将有风骨、山河有气象，为你带来更高质感的三国征战体验。\n游戏采用长线赛季制运营，不卖资源、不卖VIP加速，降肝减氪，以自动铺路、自动预约攻城等功能减少重复操作，让操作更省心、谋略有深度。首推不重复卡池抽卡机制，更有丰厚赛季福利与终身免费月卡相伴，助你从容开局、尽兴征战。\n\n在这里，你将扮演一名初入乱世的主公，开垦资源、经营城池、发展经济科技，寻访并招募人才，壮大麾下兵马。在三维战场上，将武将、兵种、战法与站位、移速、射程相互配合，体验更丰富、更具策略深度的配将乐趣。你还将与万千玩家结成同盟，合纵连横、攻城略地，从一城基业走向天下争锋，亲手书写属于你的三国历史。\n\n\n【垦土兴城，经略天下】\n兴一城烟火，定万里山河。从乱世中的一座城起步，开垦沃土、攻占资源地，营建城池、发展经济、研习科技，让粮仓渐满、城郭渐盛，把每一寸土地经营成逐鹿天下的底气，招募三国名将，进阶兵种、壮大军势，亲率精兵清剿贼寇，在乱世中立起自己的旗号。\n与盟友合纵连横，在群雄之间谋进退，于烽烟之中争天下。联军集结，旌旗蔽野，共谋远交近攻之策，携手攻城略地、征伐九州。从阡陌间的第一垄新田，到雄关前的万千兵马，你亲手经营的基业，终将成为角逐天下的力量。这一次，入主三国，兴城、聚将、会盟、出征，亲自写下你的王道宏图。\n\n\n【三维战场，配将升级】\n真正的三国战场，从来不是固定队的数值对撞。全新三维战场，将移速、射程、碰撞与走位融入配将，让武将组合与战场布局环环相扣。站在哪里、能走多远、打得到谁，每一个选择，都为阵容打开新的战术可能。每一步都写进胜负。\n前排牵制，为骑兵创造绕后空间；远程压制，凭射程优势抢占先机；召唤封路，让敌军突进步步受阻。从选将搭配到战前布阵，让每名武将各展所长，让整支队伍形成攻防合力。\n上百种武将战法随心搭配，十余组兵种自由进阶，召唤流、风筝流、迂回流等多种打法任你探索。同一组武将，也能因布阵与战场环境的变化，衍生出不同的破局之策。让你的谋略落在每一处站位、每一次交锋，为你带来更丰富、更具策略深度的三国配将体验。\n\n\n【重塑经典，3D焕新】\n名将有风骨，山河有气象。承袭经典三国志武将画风，以次世代高精细3D建模重塑名将神采。从面容神态到甲胄纹理，从兵刃锋芒到举手投足，全员动态演绎，让熟悉的三国群雄跃然眼前。\n纯3D大地图铺展九州壮阔山河，层叠山川、巍峨城关与经典地标共同绘就恢宏的三国征战长卷。纵览天下，可见山河气势；深入其间，可赏风物细节。寻访隐世名士、收集奇闻轶事、点亮风物图鉴，在奇遇中觅得奇珍异宝。让每一次出征，都走进有名将风采、有山河胜景、有历史余韵的三国。\n\n【降肝减负，福利满满】\n厚礼迎主公，公测送不停。游戏坚持不卖数值、不卖资源加速、不卖兵力，让你把心思放在经营布局，把谋略用在沙场争锋。\n公测送双橙将孙坚、乐进，一赛季更有18888黄金＋220抽福利可领，还有终身免费月卡相伴！首创不重复橙卡池，池内橙卡抽取不重复，让每一次橙将收获，都为帐下增添一位新战力，助你广纳群雄、从容开局。\n极简交互、自动铺路、自动预约攻城，减少重复操作，降低日常肝度，把时间留给值得推敲的战术与布局。操作更省心，谋略有深度，告别游戏里的“上班打卡”，尽享运筹帷幄的乐趣。\n更有风云演武、烽火会战双重玩法，丰富赛季征程，告别长草期的枯燥等待。厚礼常伴，战局常新，让每一次入局，都有值得期待的精彩。",
+   "release_notes": "1、修复部分bug\n2、更新了世界地图\n3、更新了其他功能",
+   "file_size_bytes": 3062230016,
+   "min_os": "15.0",
+   "version": "1.0.13",
+   "release_date": "2026-12-24",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=4",
+   "fetched_at": "2026-12-11T19:46:23+08:00"
+  },
+  "ラグナロク:アドベンチャーズ": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:27+08:00"
+  },
+  "解题超轻松": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:31+08:00"
+  },
+  "新三国:荣耀再起": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "新三国：荣耀再起",
+   "country": "cn",
+   "track_id": 6758138194,
+   "seller": "Shenzhen Tencent Tianyou Technology Ltd",
+   "genres": [
+    "游戏",
+    "策略",
+    "模拟"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/42/fc/7542fc7e-3fea-f441-b676-5bc1daf25c0e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/de/68/1ede68a4-80ae-ec31-da58-82a3bf6046d4/1_U66f9_U64cd.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/00/fd/9200fd90-da66-9219-da84-8d0d87215acf/5_U8521_U6587_U59ec_2622x1206.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/09/84/04098459-9bc0-b32d-45e6-6a01899a88ff/3_U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/27/b7/ad27b750-a80f-ba09-a8cc-829de6e842f5/4_U5b59_U6743.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/f6/ee/8af6ee86-7e50-c25b-b924-15e6c59e334f/5_U5927_U4e54_2622.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/32/b2/0532b2d4-447c-12a2-85c8-f930d122ed60/1_U66f9_U64cd.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/76/17/737617dc-262f-408c-38b3-d99b2b70480a/5_U8521_U6587_U59ec__2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/09/b7/2209b75c-b5f9-d2a9-f08d-2adb030e7f16/3_U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/51/c4/ca51c468-25f9-3847-ccb8-17fd995f047d/4_U5b59_U6743.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/7e/2f/d17e2f22-0e5d-c6d2-4645-a413677c97a2/5_U5927_U4e54_2732_.jpg/626x1112bb.jpg"
+   ],
+   "description": "《新三国：荣耀再起》首发赛季S1「玺落九洲」开启——开荒有惊喜，夺玺争天命。\n\n《新三国：荣耀再起》是一款主打\"轻松开荒、策略为王\"的三国地缘战略SLG。我们不想再做一款\"氪金即强者\"的游戏：让策略而不是钱包，决定你能走多远。\n\n轻松开荒：军屯自立，不卷高级地\n告别长途抢地、熬夜爆肝的开荒内卷。独特的军屯系统，让你在领地内改造高级地，自给自足、以战养战；每一格领土都由你亲手布局。\n\n轻松变阵：换将零损耗，以谋定胜负\n武将经验与队伍绑定，换将零损耗、整队一键切换。阵营、兵种循环克制、将缘、阵型、阵石自由组合——没有一成不变的\"最强阵容\"，只有以谋定胜负的博弈。\n\n降肝降氪：紫将可升橙，平民全图鉴\n蓝将、紫将均可升星升品直至橙色品质，游戏无废将；养成不走弯路，平民玩家也能集齐全图鉴、拉满主力。\n\n轻松得橙：公测狂送666抽，橙将不重样\n基础卡池前300次寻访，橙色名将、宝物不重复；除英雄齐聚外，全程寻访同御不重复；英雄齐聚卡池招募必得橙将——每一抽，都是新收获。\n\n12月10日，九州沙场见。布局、经营、征伐、问鼎——你的三国，由你执笔。",
+   "release_notes": "1. 完善武将与宝物抽离次数限制及提示，支持使用专用道具解锁额外坐骑繁育队列；\n2. 新增回归及进度落后玩家的经验追赶与资源补给机制；\n3. 优化功勋活动与赛季排行奖励规则，新增“名扬万里”循环奖励；\n4. 完善赛季、剧本及建造状态提示，优化府库与战法道具信息查看体验。",
+   "file_size_bytes": 1542383616,
+   "min_os": "13.0",
+   "version": "1.0.7",
+   "release_date": "2026-12-09",
+   "rating": 2.8,
+   "rating_count": 20,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E6%96%B0%E4%B8%89%E5%9B%BD-%E8%8D%A3%E8%80%80%E5%86%8D%E8%B5%B7/id6758138194?uo=4",
+   "fetched_at": "2026-12-11T19:46:33+08:00"
+  },
+  "咸鱼之王": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "咸鱼之王",
+   "country": "cn",
+   "track_id": 1579028199,
+   "seller": "Beijing Haotengchuangxiang Technology Co., Ltd.",
+   "genres": [
+    "游戏",
+    "卡牌",
+    "策略"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/87/c1/a587c1fb-eaf6-d29b-0272-704aa7d00650/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/6b/88/a56b8871-6876-a8fd-136c-db40598b9472/7e426049-7b10-417a-a521-2bb01db4f7d0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/ca/b7/30cab7a1-c73c-da76-6d9f-02e48d94fc17/543a9c4f-5776-4e77-ae8b-519ee75c9794__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e9/6d/1ce96df6-d862-db65-6857-49a6ff11463c/cf7eb53e-5539-4eac-a419-569b6b24a1c0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/fc/b000fc82-f4b9-c7b2-9757-8afec0264e2e/c4a4b35e-2de6-4adf-a3b5-578066ecc467__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/8a/70/d68a7007-3ad7-d4be-2920-e5b832332473/c75db303-f977-4f23-bd77-d33bde024a65__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/e3/0d/31e30daf-e746-c599-3313-d41da7753e20/7e12401d-1cfc-433a-88da-f9dc57581f96__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe6.png/626x1112bb.jpg"
+   ],
+   "description": "注意！这不是氪金至强的世界，而是脑力的较量，灵活变阵以弱胜强！！\n“……在这个世界里，咸鱼为王……RUA！”\n\n【游戏特色】\n- 宝箱套娃，疯狂开箱无压力，一直开一直有！\n- 招募抽卡不要停，轻松集齐稀有武将！\n- 全新放置卡牌+回合制玩法，不肝不氪，挂机养成！\n- 策略为王，没有最强的咸鱼，只有最强的组合！\n\n【创作灵感】\n故事讲述一位「不想努力患者」的逆袭之路，从无知的乐观群众成为咸鱼之王。\n我便是阿咸，阿咸便是我！\n主角：阿咸\n性格：从摆烂到热血，从青涩到睿智，不被左右，无谓西东！\n擅长：无用发明\n喜好：熟读《三国演义》。「摸鱼、划水」专家，自创编写了《咸鱼的自我修养》\n\n【故事背景】\n某天，阿咸又在自己的客厅躺平冥想，构思自己在这个世界里的宏大梦想，半睡半醒之间，梦入深处……\n一些咸鱼奇奇怪怪地出现，他们穿上衣服画好了妆容，长出了手脚，疯疯癫癫地在自己的厨房为了什么目标前赴后继。有的像吕布，有的像张飞，哈哈哈哈，显得怪诞又奇异，但似乎不愿意让外人左右他们的结局。\n也许，在咸鱼的世界里稍稍努点力也就翻身了吧！生活在这个微缩的世界未尝不是一件好事，可以带领我们的三国咸鱼咸将，杀伐疆场一统咸国。",
+   "release_notes": "新增内容：\n\n五载同行，今朝同庆！\n五周年庆典即将开启，让我们不见不散！",
+   "file_size_bytes": 1489000448,
+   "min_os": "13.0",
+   "version": "2.2.2",
+   "release_date": "2022-04-01",
+   "rating": 4.59114,
+   "rating_count": 216092,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E5%92%B8%E9%B1%BC%E4%B9%8B%E7%8E%8B/id1579028199?uo=4",
+   "fetched_at": "2026-12-11T19:46:35+08:00"
+  },
+  "球球滚滚滚": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:39+08:00"
+  },
+  "球你排好序": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:43+08:00"
+  },
+  "一路锤到底": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:47+08:00"
+  },
+  "今天搬砖没": {
+   "matched": false,
+   "fetched_at": "2026-12-11T19:46:51+08:00"
   }
  }
 }
