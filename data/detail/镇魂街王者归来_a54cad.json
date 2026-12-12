@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "name": "镇魂街王者归来",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "上海游碧曜网络科技有限公司",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6805339748"
+  },
+  "first_seen": "2026-07-06",
+  "appearances": 47,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（横屏 PBR 渲染，第三人称动作战斗）",
+  "art_style": "国潮复古 3D，罗刹街街景重制，高精度 PBR 角色建模",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 4,
+   "physics": 4,
+   "logic": 4,
+   "data": 4,
+   "server": 3,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "自研 3D ARPG 框架 + 多端互通，远超引擎模板能覆盖的量级；引擎名未见官方确认，按国产 3D ARPG 通行栈推断 Unity",
+   "art": "iOS 包 1.49GB、安卓 1.65GB，PBR 角色与整条罗刹街场景，素材是这类产品第一成本",
+   "anim": "连招、合击技、守护灵常驻战斗都要骨骼动画与顿帧，动作量级是休闲品类的十倍以上",
+   "physics": "打击判定、受击硬直、困龙火柱聚怪都在手感层磨，必须真机反复调",
+   "data": "抽卡 + 等级突破 + 魂印激活 + 羁绊共鸣四条养成线，另加「全局战力 + 三号位继承」"
+  },
+  "asset_notes": "素材为 3D 模型 + PBR 贴图 + 骨骼动画，AI 只能辅助概念图，模型与动作仍需外包或自建，素材层是硬成本不是瓶颈",
+  "notes": "整体是「IP 授权 + 3D 动作框架 + 抽卡养成」的标准漫改 ARPG 组合，技术风险集中在动作手感与包体，不在玩法",
+  "cost_score": 4.0,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "横屏操控寄灵人，守护灵常驻场上并行作战；普攻/格挡/闪避起手，武灵技充能满转爆发，抓到窗口按合击技打 BOSS。战斗外用抽卡与魂印养成推主线（剧情从千机黑刹开局），三人小队可随时换人。",
+  "highlights": [
+   "守护灵不是放完技能就消失的挂件：许褚会一直站在场上、有自己的血条和招式，你砍你的他砸他的，偶尔能合击，把单角色动作变成双单位协同",
+   "武灵技充能满后转爆发形态，困龙火柱这类技能自带聚怪，一次爆发清半屏，反馈密度正好够做短视频切片",
+   "养成走「全局战力 + 三号位继承」，抽到新角色放进去就能接上手感，不用从零喂，砍掉了漫改手游最常见的换人成本",
+   "连击计数常驻屏幕（截图里 107 Hits），把「我按得帅」做成可视进度条"
+  ],
+  "innovations": [
+   "把守护灵做成常驻第二单位而不是召唤技，战斗节奏变成双线操作 + 合击窗口，这是相对常规单角色 ARPG 的结构改动",
+   "养成资源绑「位置」而非「角色」，换人零成本，是对漫改手游角色海战术的一次修正"
+  ],
+  "target_user": "镇魂街漫画/动画受众（25-35 岁男性为主），叠加动作手游常规用户",
+  "monetization": "IAP 抽卡为主（登录送 400 抽做首日漏斗），叠月卡与养成礼包；纯数值向，基本不做激励视频",
+  "lifecycle": "长线运营，按版本追加角色与跨服竞技"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "三重壁垒叠在一起：镇魂街 IP 授权在版权方与游卡一侧，3D 动作客户端与手感调优是数十人年级别工程，1.5GB 的 PBR 资产决定了美术成本。拿不到 IP，抄战斗框架也只能得到一个没有灵魂的空壳。",
+  "suggestions": [
+   "只取「双单位常驻协同」这一层：把宠物从被动技能改成常驻战斗单位，用 2D 骨骼实现，不碰 3D 与 IP",
+   "把「养成绑位置不绑角色」搬进自有卡牌线，解决换卡即归零的老问题",
+   "合击技改成两人同按一键触发，天然适配双人小游戏与直播同屏场景"
+  ],
+  "risks": [
+   "镇魂街 IP 已分别授权给至少两条产品线（本作与《镇魂街:破晓》），第三方无授权空间",
+   "3D 动作手感是硬门槛，压成 2D 后爽点会掉一半，容易做成「看着像、玩着不像」"
+  ],
+  "effort": "不建议整款立项；若只做双单位协同原型，8–12 人日可验证"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "原作用户被锁在「IP 情怀 + 三人小队连招」这一环：4399 评论里反复出现「为于禁那句赴汤蹈火下载」，离开镇魂街的角色与台词，这套战斗对他们是空的"
+    },
+    {
+     "lens": "用户",
+     "text": "我们的存量用户不缺横屏动作，缺的是三分钟内有反馈的东西；照搬它的格挡/闪避/充能门槛反而会把轻度用户挡在首关"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒在 IP 与 3D 工程两侧，拿不到授权就得自造世界观，投入量级从「一个活动位」直接跳到「一整条产品线」"
+    },
+    {
+     "lens": "业务",
+     "text": "现在把资源押在动作 ARPG 上，与自有产品线的轻量节奏冲突，会把排期和美术产能一起拖走"
+    }
+   ],
+   "how": [
+    "只把「守护灵常驻 + 合击窗口」抽成通用双单位组件，做成 2D 活动位的战斗小模块，一周内出可玩版看首日留存",
+    "把「养成绑位置不绑角色」做成自有卡牌线的换卡继承规则，A/B 对比换卡后的次日留存"
+   ],
+   "gain": [
+    "规避掉的投入：3D 动作框架、PBR 资产、动作调优，保守是数十人月加一条美术线",
+    "拿到一个可复用组件：「常驻第二单位 + 合击窗口」抽出来后，任何战斗型活动位都能挂",
+    "明确不做的依据：IP 授权与包体量级已把这条路封死，省掉一轮可行性争论",
+    "可迁移的方法：用「登录送 400 抽 + 三号位继承」压首日流失的漏斗设计，能直接套到自有新品冷启动"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发与发行都在游卡一侧（研发上海游碧曜、发行杭州游卡），自研自发，没有代理或联运入口",
+    "镇魂街 IP 已分给多条产品线，第三方谈授权或换皮都没有空间"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "IP 联动活动位",
+     "how": "把「三人小队轮换 + 合击」压成三卡轮换的 2D 活动关卡，用自有 IP 角色替换镇魂街阵容"
+    },
+    {
+     "scene": "直播同屏互动",
+     "how": "合击技改成观众点按钮触发，主播与观众各控一个单位，只做表现层"
+    }
+   ]
+  },
+  "summary": "IP 与 3D 双重壁垒不建议立项，只可取双单位协同"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/84/72/f6847258-c837-6cdd-c494-71f597019284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/48/b7/8e48b72c-5e02-ff05-fbae-c1fe8c2c50c2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9996_U56fe.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/d0/de/0fd0de47-2ddc-8fbb-91e6-1de115f9f66e/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9ad8_U71c3_U6218_U6597.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/fa/24/d6fa247b-877c-05ff-ea4d-aa0546697de2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U56de_U5fc6_U76f4_U51fb.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/ea/4e/86ea4efa-342f-b8d6-1f87-95bfe41ef885/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7834_U754c_U7f8e_U5b66.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/19/3e/f5193ee4-173a-11b3-f676-9c5e3fd96004/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7ec4_U961f_U96c6_U7ed3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/d2/6f/d2d26f5c-aac2-05d7-9214-50e0624d08e9/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9996_U56fe_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ee/92/19ee9258-fd4c-30d8-6da2-2f1d25f63c73/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9ad8_U71c3_U6218_U6597_2732x2048.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a0/cc/62a0cc3c-9964-4e41-b79c-7f420cd1001d/_U9547_U9b42_U8857IOS_U4e94_U56fe__U56de_U5fc6_U76f4_U51fb_2732x2048.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/6d/e7/c26de7ed-64f8-dc9b-12ff-16aa7064f7ef/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7834_U754c_U7f8e_U5b66_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/01/85/0601858c-63de-ba60-5e6c-9f1cfa13ac78/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7ec4_U961f_U96c6_U7ed3_2752x2064.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 1.49GB、安卓 1.65GB，含大量 3D 与 PBR 角色资源",
+   "level": "confirmed"
+  },
+  {
+   "claim": "研发为上海游碧曜网络科技，发行为杭州游卡网络技术，2026-12-11 全平台公测，2026-03 获版号",
+   "level": "confirmed"
+  },
+  {
+   "claim": "战斗为三人小队切换 + 守护灵常驻共斗，截图可见连击计数与右侧三格头像切换",
+   "level": "confirmed"
+  },
+  {
+   "claim": "PVP 数值拉平、后续跨服竞技在规划中，来自宣发口径，未实机验证",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎推断为 Unity，未找到官方确认",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6805339748",
+  "https://baike.baidu.com/item/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/67310735",
+  "https://www.taptap.cn/app/792753/all-info?platform=android",
+  "https://a.4399.cn/game-id-382193.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（横屏 PBR 渲染，第三人称动作战斗）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "镇魂街王者归来",
+  "country": "cn",
+  "track_id": 6805339748,
+  "seller": "Shanghai Aurora Technology Co., Ltd.",
+  "genres": [
+   "游戏",
+   "动作",
+   "角色扮演"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/84/72/f6847258-c837-6cdd-c494-71f597019284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/48/b7/8e48b72c-5e02-ff05-fbae-c1fe8c2c50c2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9996_U56fe.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/d0/de/0fd0de47-2ddc-8fbb-91e6-1de115f9f66e/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9ad8_U71c3_U6218_U6597.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/fa/24/d6fa247b-877c-05ff-ea4d-aa0546697de2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U56de_U5fc6_U76f4_U51fb.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/ea/4e/86ea4efa-342f-b8d6-1f87-95bfe41ef885/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7834_U754c_U7f8e_U5b66.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/19/3e/f5193ee4-173a-11b3-f676-9c5e3fd96004/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7ec4_U961f_U96c6_U7ed3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/d2/6f/d2d26f5c-aac2-05d7-9214-50e0624d08e9/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9996_U56fe_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ee/92/19ee9258-fd4c-30d8-6da2-2f1d25f63c73/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9ad8_U71c3_U6218_U6597_2732x2048.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a0/cc/62a0cc3c-9964-4e41-b79c-7f420cd1001d/_U9547_U9b42_U8857IOS_U4e94_U56fe__U56de_U5fc6_U76f4_U51fb_2732x2048.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/6d/e7/c26de7ed-64f8-dc9b-12ff-16aa7064f7ef/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7834_U754c_U7f8e_U5b66_2752x2064.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/01/85/0601858c-63de-ba60-5e6c-9f1cfa13ac78/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7ec4_U961f_U96c6_U7ed3_2752x2064.jpg/626x1112bb.jpg"
+  ],
+  "description": "《镇魂街王者归来》是一款基于热门国漫IP授权的动作手游。游戏以国潮复古美术重塑灵域大世界，经典场景罗刹街焕新再现，视觉表现全面升级！在这里，玩家将沉浸式重温高光剧情，亲历守护灵觉醒的震撼瞬间，再续那段“赴汤蹈火”的热血羁绊！您可以化身曹焱兵、夏铃等寄灵人，携手许褚、李轩辕等守护灵并肩作战，体验“人灵共斗”的畅快连招与专属合击技。\n灵域战场已经开启，期待各位镇魂将在此重燃守护之魂，共同守护这条街！",
+  "release_notes": "预约现已开启，敬请期待。",
+  "file_size_bytes": 1487338496,
+  "min_os": "15.0",
+  "version": "1.1",
+  "release_date": "2026-12-11",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=4",
+  "fetched_at": "2026-11-15T12:43:43+08:00"
+ },
+ "slug": "镇魂街王者归来_a54cad"
+}

@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "name": "芙娅之魂",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "方尖碑",
+  "category_l1": "魂系",
+  "category_l2": "硬核、开放世界、角色扮演",
+  "boards": [
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 6
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-07-06",
+  "appearances": 41,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（手绘箱庭探索 + 立绘对话）",
+  "art_style": "暗黑哥特手绘，二次元立绘对话 cut-in，全语音",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 3,
+   "physics": 4,
+   "logic": 4,
+   "data": 3,
+   "server": 2,
+   "audio": 5
+  },
+  "dim_notes": {
+   "art": "iOS 包 2.28GB，16 张无缝大地图 + 200+ 武器 + 全套立绘，手绘资产是主成本",
+   "audio": "官方明确所有美少女全程配音，配乐与语音均为全定制",
+   "physics": "卖点是闪避、格挡与架势破坏的时机判定，受击硬直要逐帧调，这块比美术更难压缩",
+   "engine": "箱庭加载 + 多阶段 BOSS + 合作联机，需要成熟引擎与自研战斗框架；引擎名未确认，按二次元动作品类通行栈推断 Unity",
+   "logic": "16 张箱庭 + 多阶段 BOSS + 海量隐藏区域，关卡与 BOSS 设计是内容成本"
+  },
+  "asset_notes": "手绘场景与立绘可用 AI 辅助批量出稿再人工修，但全语音与 BOSS 动作无法批量；素材层是硬成本",
+  "notes": "「魂系手感 + 二次元陪伴 + 探索即获取」的组合，技术难点在战斗判定与内容量，不在引擎",
+  "cost_score": 3.75,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "在 16 张无缝箱庭大地图里自由探索，所有武器道具都靠在地图里捡；遇敌进魂系战斗，靠翻滚、格挡与架势破坏把敌人打崩，多阶段 BOSS 要背招；死亡回篝火重来，同伴与剧情在探索途中解锁。",
+  "highlights": [
+   "「所有装备都在地图里捡」：没有抽卡没有商城，开宝箱就是变强唯一路径，探索本身即奖励",
+   "架势破坏 + 弹反的判定窗口，把每场战斗变成读招游戏，高风险高回报",
+   "200+ 武器各带专属技能、可镶嵌 300 组合技，BD 自由度是长线动力",
+   "美少女同伴全语音 + 高品质立绘，把硬核魂系和二次元审美缝在一起，是最独特的传播点"
+  ],
+  "innovations": [
+   "把魂系高难度与二次元美少女陪伴做组合，用角色魅力对冲挫败感",
+   "用「无抽卡、无体力、全靠探索获取」反着做长线，把付费点从数值上挪开"
+  ],
+  "target_user": "硬核动作玩家与二次元受众的交集，TapTap 预约榜长期在榜",
+  "monetization": "官方口径不做抽卡与数值售卖，推测为外观/剧情向付费或买断",
+  "lifecycle": "长线内容型，安卓 12-17 首发，iOS 档期按媒体口径要到 2027-01"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "魂系判定手感 + 2.28GB 手绘箱庭 + 全语音，是三个人做不出来的量级；核心卖点「难度与美少女」是内容资产不是机制。可取的只有「地图即背包、不做抽卡」这条产品哲学。",
+  "suggestions": [
+   "只借「探索即获取」：把活动位奖励全部藏进可探索角落，用「捡到就是你的」替代抽奖转盘",
+   "把「一次完美格挡 = 全屏顿帧 + 音效」压成 2D 单键玩法，做 60 秒一局的弹反小游戏",
+   "美少女陪伴改成 2D 立绘 + AI 语音，别碰全定制配音"
+  ],
+  "risks": [
+   "魂系难度与轻度小游戏用户结构冲突：降难度会失去卖点，留难度会赶走用户",
+   "16 张手绘箱庭 + 全语音的内容成本极高，且难以用 AI 批量补齐质量",
+   "尚未正式上线，玩法与商业化只有官方口径，没有留存数据可参照"
+  ],
+  "effort": "不建议整款；单键弹反小游戏原型约 10–15 人日"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "它打中的是「我靠读招打赢了」的掌控感加「有人陪我走这条路」的陪伴感，官方把所有装备放进地图，等于把成就感绑在探索上"
+    },
+    {
+     "lens": "用户",
+     "text": "但硬核难度和碎片化小游戏用户天然冲突：去掉难度只剩立绘，保留难度首关就开始赶人"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒是 2.28GB 手绘资产 + 全语音 + 逐帧判定的战斗框架，任何一项都不是活动位量级"
+    },
+    {
+     "lens": "业务",
+     "text": "与自有产品线的轻量节奏冲突：魂系要求长时间沉浸，我们的场景是几十秒一次的回访"
+    }
+   ],
+   "how": [
+    "只把「完美格挡 = 顿帧 + 音效 + 镜头轻推」抽成单键弹反小游戏，60 秒一局挂活动位，一周内验证留存",
+    "把「奖励藏在可探索角落」做成活动地图：不用转盘，玩家自己点开场景找，A/B 看点击深度"
+   ],
+   "gain": [
+    "规避掉手绘箱庭与全语音的投入（保守数十人月）",
+    "拿到两个可复用组件：单键弹反的手感模板、探索式发奖的地图组件",
+    "明确不做的依据：难度与用户结构的冲突由产品定位写死，省掉一轮讨论",
+    "可迁移的方法：用「捡到就是你的」替代抽奖，能直接降抽奖类活动位的合规与口碑风险"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "研发广州方尖碑、发行海南龙晴游戏，是研发与运营分工的中小编队，理论上存在联运空间",
+    "尚未上线，现在谈合作没有可定价的标的，等首发数据再看"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "私域探索式发券",
+     "how": "优惠券藏在场景角落，用户点开地图自己找，找到即领取"
+    },
+    {
+     "scene": "教育机构背单词",
+     "how": "弹反窗口改成「听音辨词」的时机判定，答对触发顿帧反馈"
+    }
+   ]
+  },
+  "summary": "魂系重内容不建议搬，只取单键弹反与探索发奖"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/fc/22/e5fc221c-3c8a-d8e4-9a88-d74443dfc272/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/32/3d/63323d2d-263c-7e67-8c46-473b093b852d/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/3e/21963e66-4572-8454-d571-76d209ceb278/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/63/cf/0963cfdf-b314-91e7-5215-de1720b1aea5/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/74/29/9f7429b3-f41a-ad89-e9e2-89ab68ab63e4/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/14/d0/b814d0b1-b8d4-d1fa-4e4d-32c34ed9b46e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ea/0f/25ea0f0d-949b-dc39-ba3f-36ca0069faad/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/98/16/d998165c-7c2d-1206-9bbc-be803d7282f3/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/c4/29/85c429a2-6602-403d-88c8-43bc6997e254/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/74/91/fc749175-2cb0-d8d9-52ae-0b1dfe23a75e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/aa/64/beaa646e-cf47-7ca8-e4da-63e97777c51e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/86/bf/6986bfd9-ad2b-a594-94b9-1f78f31353c2/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/26/b6/2926b69c-1d3c-6e64-7578-f4367de25497/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 2.28GB，App Store 标注 2026-12-17 上架，版本 2.1.9",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方口径：200+ 武器带专属技能、可镶嵌 300+ 组合技、美少女全程配音、无抽卡无体力",
+   "level": "confirmed"
+  },
+  {
+   "claim": "研发为广州方尖碑网络科技（Guangzhou Obelisk），发行/运营为海南龙晴游戏科技",
+   "level": "confirmed"
+  },
+  {
+   "claim": "游戏媒体口径为 2D 手绘风格、安卓 12-17 首发、iOS 2027-01-15 推出，与商店页 release_date 不一致",
+   "level": "inferred"
+  },
+  {
+   "claim": "引擎推断 Unity，未找到官方确认",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6785353852",
+  "http://www.gamelook.com.cn/2026/12/607724",
+  "https://mumu.163.com/games/51210.html",
+  "http://m.1666.com/az/v891524.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（手绘箱庭探索 + 立绘对话）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "芙娅之魂",
+  "country": "cn",
+  "track_id": 6785353852,
+  "seller": "Guangzhou Obelisk Network Technology Co., LTD",
+  "genres": [
+   "游戏",
+   "角色扮演",
+   "动作"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/fc/22/e5fc221c-3c8a-d8e4-9a88-d74443dfc272/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/32/3d/63323d2d-263c-7e67-8c46-473b093b852d/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/3e/21963e66-4572-8454-d571-76d209ceb278/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/63/cf/0963cfdf-b314-91e7-5215-de1720b1aea5/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/74/29/9f7429b3-f41a-ad89-e9e2-89ab68ab63e4/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/14/d0/b814d0b1-b8d4-d1fa-4e4d-32c34ed9b46e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ea/0f/25ea0f0d-949b-dc39-ba3f-36ca0069faad/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/98/16/d998165c-7c2d-1206-9bbc-be803d7282f3/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/c4/29/85c429a2-6602-403d-88c8-43bc6997e254/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/74/91/fc749175-2cb0-d8d9-52ae-0b1dfe23a75e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/aa/64/beaa646e-cf47-7ca8-e4da-63e97777c51e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/86/bf/6986bfd9-ad2b-a594-94b9-1f78f31353c2/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/26/b6/2926b69c-1d3c-6e64-7578-f4367de25497/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-6.png/626x1112bb.jpg"
+  ],
+  "description": "《芙娅之魂》是一款魂系开放世界美少女游戏。\n最核心的玩法是【探索】，对我们而言，开放世界游戏的乐趣本应来自探索二字，因此游戏内的一切武器、道具都能够在开放世界的每一角落中获取。\n所以，请你随心所欲地去自由探索吧！\n我们将带着一路上跌跌撞撞得来的游戏开发经验，回归自己的初心，去做一款真正好玩的、我们真正想玩到的那款——魂味十足的开放世界游戏。\n\n“故事发生在终焉地衰败失序，六神相互分食之后——\n你将扮演无数谒魂者中的一员，追随着芙娅的指引抵达曾被誉为世界中心的终焉地。”\n\n〓极致的魂系开放世界体验〓\n没有体力限制，请尽情自由探索魂系开放世界吧~\n在风土各异的破败国度间，每个角落都可能会带给你惊喜与惊吓——是装着格斯巨剑的宝箱？还是拐角处偷袭的小恶魔？这一切都皆由你亲自感受。\n\n〓惊险刺激的战斗系统〓\n高风险高回报的战斗风格，各类魂系Boss带来的压迫感，\n定会为你带来一场场紧张刺激又趣味满满的战斗体验！\n\n〓构成仅属于你的BD体系〓\n200+件武器都有独特的专属技能，并能够随意镶嵌300+组合技能。\n除此之外，还有丰富的装备库与海量的词缀，加以不同角色提供的独特机制，你将搭配属于你的独特build组合~\n\n〓邂逅性格迥异的美少女〓\n在终焉地的旅途之中，你还会邂逅到性格迥异的美少女们，其中还有一些将成为与你并肩作战的同伴。\n为了更好的沉浸感，她们都无一例外拥有高品质的立绘以及全程拥有配音！\n\n〓碎片化的宏大史诗叙事〓\n终焉地走向衰落，神明互相分食，秩序已然破坏——\n你从神弃之地醒来，直面这个破败的世界。\n去探索终焉地衰败最深处的真相吧，直至夺回自己的权柄，重归神位。",
+  "release_notes": "游戏稳定性更新优化",
+  "file_size_bytes": 2277291008,
+  "min_os": "16.0",
+  "version": "2.1.9",
+  "release_date": "2026-12-17",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/cn/app/%E8%8A%99%E5%A8%85%E4%B9%8B%E9%AD%82/id6785353852?uo=4",
+  "fetched_at": "2026-12-10T22:33:55+08:00"
+ },
+ "slug": "芙娅之魂_cc970a"
+}

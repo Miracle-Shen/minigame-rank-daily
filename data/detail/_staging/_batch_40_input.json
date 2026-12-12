@@ -1,0 +1,223 @@
+{
+ "batch": 40,
+ "total_batches": 40,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_40.json",
+ "games": [
+  {
+   "name": "镇魂街王者归来",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 2
+   },
+   "category_l1": "游戏",
+   "category_l2": "",
+   "publisher": "上海游碧曜网络科技有限公司",
+   "first_seen": "2026-07-06",
+   "appearances": 47,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "镇魂街王者归来",
+    "country": "cn",
+    "track_id": 6805339748,
+    "seller": "Shanghai Aurora Technology Co., Ltd.",
+    "genres": [
+     "游戏",
+     "动作",
+     "角色扮演"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/84/72/f6847258-c837-6cdd-c494-71f597019284/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/48/b7/8e48b72c-5e02-ff05-fbae-c1fe8c2c50c2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9996_U56fe.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/d0/de/0fd0de47-2ddc-8fbb-91e6-1de115f9f66e/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U9ad8_U71c3_U6218_U6597.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/fa/24/d6fa247b-877c-05ff-ea4d-aa0546697de2/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U56de_U5fc6_U76f4_U51fb.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/ea/4e/86ea4efa-342f-b8d6-1f87-95bfe41ef885/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7834_U754c_U7f8e_U5b66.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/19/3e/f5193ee4-173a-11b3-f676-9c5e3fd96004/_U9547_U9b42_U8857IOS_U4e94_U56fe_2622x1206__U7ec4_U961f_U96c6_U7ed3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/d2/6f/d2d26f5c-aac2-05d7-9214-50e0624d08e9/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9996_U56fe_2752x2064.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/ee/92/19ee9258-fd4c-30d8-6da2-2f1d25f63c73/_U9547_U9b42_U8857IOS_U4e94_U56fe__U9ad8_U71c3_U6218_U6597_2732x2048.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a0/cc/62a0cc3c-9964-4e41-b79c-7f420cd1001d/_U9547_U9b42_U8857IOS_U4e94_U56fe__U56de_U5fc6_U76f4_U51fb_2732x2048.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/6d/e7/c26de7ed-64f8-dc9b-12ff-16aa7064f7ef/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7834_U754c_U7f8e_U5b66_2752x2064.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/01/85/0601858c-63de-ba60-5e6c-9f1cfa13ac78/_U9547_U9b42_U8857IOS_U4e94_U56fe__U7ec4_U961f_U96c6_U7ed3_2752x2064.jpg/626x1112bb.jpg"
+    ],
+    "description": "《镇魂街王者归来》是一款基于热门国漫IP授权的动作手游。游戏以国潮复古美术重塑灵域大世界，经典场景罗刹街焕新再现，视觉表现全面升级！在这里，玩家将沉浸式重温高光剧情，亲历守护灵觉醒的震撼瞬间，再续那段“赴汤蹈火”的热血羁绊！您可以化身曹焱兵、夏铃等寄灵人，携手许褚、李轩辕等守护灵并肩作战，体验“人灵共斗”的畅快连招与专属合击技。\n灵域战场已经开启，期待各位镇魂将在此重燃守护之魂，共同守护这条街！",
+    "release_notes": "预约现已开启，敬请期待。",
+    "file_size_bytes": 1487338496,
+    "min_os": "15.0",
+    "version": "1.1",
+    "release_date": "2026-12-11",
+    "rating": 0,
+    "rating_count": 0,
+    "price": "",
+    "advisory": "17+",
+    "url": "https://apps.apple.com/cn/app/%E9%95%87%E9%AD%82%E8%A1%97%E7%8E%8B%E8%80%85%E5%BD%92%E6%9D%A5/id6805339748?uo=4",
+    "fetched_at": "2026-11-15T12:43:43+08:00"
+   }
+  },
+  {
+   "name": "谁在偷偷搞奇遇",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "广州冰尔信息科技有限公司",
+   "first_seen": "2026-08-08",
+   "appearances": 4,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-12T12:10:59+08:00"
+   }
+  },
+  {
+   "name": "宗师之上",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 4
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "广州灵犀互动娱乐有限公司",
+   "first_seen": "2026-12-12",
+   "appearances": 1,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "宗师之上",
+    "country": "cn",
+    "track_id": 6755095931,
+    "seller": "Lingxi Games Inc.",
+    "genres": [
+     "游戏",
+     "冒险",
+     "角色扮演"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/89/74/a7897438-3c02-38fb-b623-2f3b85c7a4b1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/b7/b6/cab7b639-8ee5-7bdd-43ce-f7c5b9ae9777/0.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/6f/24/de6f2404-2036-c8ce-9ca6-b4839ae81f8c/1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/f9/93/fbf9930f-276d-ce4d-e958-13a2a4a8fa18/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/90/e7/6b90e7eb-1087-287f-e63e-31d38b6a49ce/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/fc/53/befc534f-add2-5567-6a80-06ed63f8c56b/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/28/e0/0528e029-6696-0d91-c783-60c5874b9dee/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/5e/b2/3d5eb276-c692-87be-5113-35723084a6ec/6.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/d8/c4/c6d8c4ac-4deb-589a-ae18-7f8ed9060094/0.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/76/82/51768206-056d-f59e-f87d-26148fce603b/1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/67/24/d06724dc-4915-9833-35ea-86c33bfb262e/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/18/d6/5518d629-d3f4-e672-ad58-12bd667de840/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/2a/18/c32a180c-8036-9ef0-1e27-023bf2efe212/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/5f/37/855f37a5-c3ac-0324-5747-8afb9b288691/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f5/59/d4f559bd-3043-af65-f44a-85333f7954aa/6.jpg/626x1112bb.jpg"
+    ],
+    "description": "灭世之后，仙人无踪，上界成谜\n唯有南天仙域的传说仍在流传：灵气如雨，宝物遍地。 可通道已断，无人能往\n直到你追尾了那只熊猫\n它叫糯米，自称来自南天仙域，却找不到回家的路\n在一番“友好协商”（疯狂利诱）后，你与这个头顶顶着草（据说有很多隐藏功能）的熊猫结成伙伴\n从此，一人一熊，游历东方异世界\n（当然后面还有人间无敌的师姐，未知体质的师妹，就先不剧透了）\n目标是：找到去南天仙域的路—— 发财？不，是回家。真的 \n\n3步就上手：\n创建角色，结伴神兽熊猫\n离线探索，自动战斗收集\n上线收宝，合成隐藏大招\n\n玩家评论\n“内测玩过，放置游戏里的细糠” —玩家@今晚玩点啥\n“相亲对象也在玩，女的”——玩家@狗皇阿杰\n“终于有东方异世界题材的游戏了，冲题材玩一波”——玩家@清夜无风\n“跟着群里老哥来玩两次了，内测体验不错，成长很爽，开搞开搞”——玩家@kkk\n“第一次见公测福利比内测爽的...”——玩家@风起\n\n游戏特色\n— 轻松放置  离线成长 —\n你在吹风吃宵夜，你的角色爆出了新的红装\n你在陪家里人逛街，你的角色又攒了267本功法\n刷装备攒资源的苦活累活交给离线放置，你只管上线挑挑挑\n灵气、装备、功法，三件套打包备好，随时上线，随时出发\n\n— 自由搭配 创造流派 — \n六个功法槽，随便怎么填。唯一限制：最多六个功法，其余没有\n极致纯破防，可；一攻五回血，可；火毒双暴击，可。一个角色，无损切换，全流派通玩\n八竿子打不着的功法混搭，反而有奇效，隔壁区榜一就是蓝品搭红品\n\n— 任意合成  变废为宝 — \n合成改变命运\n吃灰功法+吃灰功法=？可能还是吃灰功法，但也可能——叮，顶阶隐藏功法\n你手上的每一本功法，都是待刮的“彩票”，区里下一本红色功法， 就从你的背包里诞生\n\n—  东方幻想  萌趣世界 — \n重金求你的“反派”，打瞌睡的绝世大妖...一路故事不断，收获不断\n如果在山上碰见了他们，恭喜你，又获得一次翻身的机会\n从下界到上界，一路收获不断\n\n下载游戏  熊猫等你！",
+    "release_notes": "一、全新境界：仙君\n二、全新养成系统：法像\n三、玄渊探秘玩法\n四、宗门对决玩法\n五、神识系统开放",
+    "file_size_bytes": 2613914624,
+    "min_os": "13.0",
+    "version": "1.3.12",
+    "release_date": "2026-05-18",
+    "rating": 4.78831,
+    "rating_count": 28211,
+    "price": "免费",
+    "advisory": "17+",
+    "url": "https://apps.apple.com/cn/app/%E5%AE%97%E5%B8%88%E4%B9%8B%E4%B8%8A/id6755095931?uo=4",
+    "fetched_at": "2026-12-12T12:11:01+08:00"
+   }
+  },
+  {
+   "name": "芙娅之魂",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 6
+   },
+   "category_l1": "魂系",
+   "category_l2": "硬核、开放世界、角色扮演",
+   "publisher": "方尖碑",
+   "first_seen": "2026-07-06",
+   "appearances": 41,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "芙娅之魂",
+    "country": "cn",
+    "track_id": 6785353852,
+    "seller": "Guangzhou Obelisk Network Technology Co., LTD",
+    "genres": [
+     "游戏",
+     "角色扮演",
+     "动作"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/fc/22/e5fc221c-3c8a-d8e4-9a88-d74443dfc272/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/32/3d/63323d2d-263c-7e67-8c46-473b093b852d/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/3e/21963e66-4572-8454-d571-76d209ceb278/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/63/cf/0963cfdf-b314-91e7-5215-de1720b1aea5/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/74/29/9f7429b3-f41a-ad89-e9e2-89ab68ab63e4/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/14/d0/b814d0b1-b8d4-d1fa-4e4d-32c34ed9b46e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ea/0f/25ea0f0d-949b-dc39-ba3f-36ca0069faad/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2778x1284-6.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/98/16/d998165c-7c2d-1206-9bbc-be803d7282f3/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/c4/29/85c429a2-6602-403d-88c8-43bc6997e254/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/74/91/fc749175-2cb0-d8d9-52ae-0b1dfe23a75e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/aa/64/beaa646e-cf47-7ca8-e4da-63e97777c51e/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/86/bf/6986bfd9-ad2b-a594-94b9-1f78f31353c2/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/26/b6/2926b69c-1d3c-6e64-7578-f4367de25497/20260702_U4e94_U56fe-_U6539_U5c0f_U4eba-2732x2048-6.png/626x1112bb.jpg"
+    ],
+    "description": "《芙娅之魂》是一款魂系开放世界美少女游戏。\n最核心的玩法是【探索】，对我们而言，开放世界游戏的乐趣本应来自探索二字，因此游戏内的一切武器、道具都能够在开放世界的每一角落中获取。\n所以，请你随心所欲地去自由探索吧！\n我们将带着一路上跌跌撞撞得来的游戏开发经验，回归自己的初心，去做一款真正好玩的、我们真正想玩到的那款——魂味十足的开放世界游戏。\n\n“故事发生在终焉地衰败失序，六神相互分食之后——\n你将扮演无数谒魂者中的一员，追随着芙娅的指引抵达曾被誉为世界中心的终焉地。”\n\n〓极致的魂系开放世界体验〓\n没有体力限制，请尽情自由探索魂系开放世界吧~\n在风土各异的破败国度间，每个角落都可能会带给你惊喜与惊吓——是装着格斯巨剑的宝箱？还是拐角处偷袭的小恶魔？这一切都皆由你亲自感受。\n\n〓惊险刺激的战斗系统〓\n高风险高回报的战斗风格，各类魂系Boss带来的压迫感，\n定会为你带来一场场紧张刺激又趣味满满的战斗体验！\n\n〓构成仅属于你的BD体系〓\n200+件武器都有独特的专属技能，并能够随意镶嵌300+组合技能。\n除此之外，还有丰富的装备库与海量的词缀，加以不同角色提供的独特机制，你将搭配属于你的独特build组合~\n\n〓邂逅性格迥异的美少女〓\n在终焉地的旅途之中，你还会邂逅到性格迥异的美少女们，其中还有一些将成为与你并肩作战的同伴。\n为了更好的沉浸感，她们都无一例外拥有高品质的立绘以及全程拥有配音！\n\n〓碎片化的宏大史诗叙事〓\n终焉地走向衰落，神明互相分食，秩序已然破坏——\n你从神弃之地醒来，直面这个破败的世界。\n去探索终焉地衰败最深处的真相吧，直至夺回自己的权柄，重归神位。",
+    "release_notes": "游戏稳定性更新优化",
+    "file_size_bytes": 2277291008,
+    "min_os": "16.0",
+    "version": "2.1.9",
+    "release_date": "2026-12-17",
+    "rating": 0,
+    "rating_count": 0,
+    "price": "",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/cn/app/%E8%8A%99%E5%A8%85%E4%B9%8B%E9%AD%82/id6785353852?uo=4",
+    "fetched_at": "2026-12-10T22:33:55+08:00"
+   }
+  }
+ ]
+}

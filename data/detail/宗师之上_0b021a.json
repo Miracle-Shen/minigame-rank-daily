@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "name": "宗师之上",
+ "updated_at": "2026-12-12",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "广州灵犀互动娱乐有限公司",
+  "category_l1": "1",
+  "category_l2": "",
+  "boards": [
+   "douyin/新游榜"
+  ],
+  "ranks": {
+   "douyin/新游榜": 4
+  },
+  "platform_app_ids": {
+   "douyin": "tt9980ef3d07e7d80f07"
+  },
+  "first_seen": "2026-12-12",
+  "appearances": 1,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D（竖屏，轻国风卡通渲染）",
+  "art_style": "3D 轻国风 + 卡通渲染，明快清新的年轻化配色",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 3,
+   "physics": 2,
+   "logic": 4,
+   "data": 5,
+   "server": 3,
+   "audio": 3
+  },
+  "dim_notes": {
+   "art": "iOS 包 2.61GB，3D 大世界 + 高品质卡渲 + 大量立绘，是这款产品的主要成本",
+   "data": "境界、功法、宝物、心法、法像、神识至少六条养成线，叠加工挂机经济循环与赛季活动",
+   "engine": "3D 大世界 + 多人同屏 + PC 端，需要成熟工程与热更管线；引擎名未官方确认，按灵犀客户端岗口径推断 Unity",
+   "logic": "功法两两合成随机进阶 + 六槽 BD + 爬塔推图，组合爆炸但单局规则极简",
+   "physics": "战斗自动结算，物理只做表现，手感不是卖点"
+  },
+  "asset_notes": "3D 场景 + 角色 + 卡渲材质，AI 可补立绘与宣传图，模型与地形仍需专业美术；素材层是大头",
+  "notes": "「离线挂机 + 开箱合成 + 多线养成」的标准放置 RPG，技术风险低，成本与数值设计是核心",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "离线挂机自动产出灵气、装备、功法；上线收成，把吃灰功法两两合成赌出高阶甚至隐藏神功，再把六本功法装进六个槽位调 BD；卡关就挂一天再回来推图或爬塔。核心爽点是开箱那一刻。",
+  "highlights": [
+   "合成即开奖：两本闲置功法合一次，可能直接出顶阶隐藏功法，把背包垃圾变成彩票",
+   "六个功法槽无职业限制，纯破防、一攻五回血、火毒双暴击都能组，隔壁区榜一用蓝品搭红品成了社区话题",
+   "离线也产出，回来一次性收成百上千本功法，「睡一觉变强」直接对准上班族",
+   "宝物升星优先于强化这条被玩家总结成攻略，说明数值分层清晰到能自发传播"
+  ],
+  "innovations": [
+   "把「技能」做成可合成、可赌的消耗品，替代传统技能书解锁，给放置 RPG 加了一层开箱循环",
+   "无职业 + 六槽自由搭配，把 BD 自由度当唯一差异化，绕开职业平衡的长期成本"
+  ],
+  "target_user": "25-45 岁男性放置 RPG 用户，通勤与睡前碎片时间，偏好国风修仙",
+  "monetization": "混合：6 元首月月卡 + 养成礼包 + 功法/宝物抽取为主，辅以激励视频换挂机加速",
+  "lifecycle": "长线运营，2026-05-20 上线，半年庆典仍在更新境界与玩法"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "3D 大世界 + 2.6GB 资产 + 六条养成线，是灵犀这个体量才养得起的结构；上线半年 2.8 万条评分 4.79 说明留存已跑通，后进者拼的是资产与数值运营而不是机制。真正能拿走的是「合成当开奖」这一层。",
+  "suggestions": [
+   "只搬「合成 = 开奖」：闲置道具两两合成、有概率跃升品质，做成活动位的每日一次刮彩票",
+   "六槽 BD 压成三槽，槽位随进度解锁，首日别让用户面对六个空槽",
+   "离线收益改成按时长结算并生成可分享的收获卡片，用轻量 2D 替代 3D 挂机场景"
+  ],
+  "risks": [
+   "3D 与多线养成的资产量在 2.6GB 量级，小团队入场即被成本拖死",
+   "功法合成概率就是核心付费点，照搬数值会被玩家一眼看穿「氪金才是好武学」",
+   "放置修仙在抖音侧已有数十款同品类，题材无差异化空间"
+  ],
+  "effort": "不建议整款立项；合成开奖 + 三槽 BD 的 2D 活动版约 20–30 人日"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户动机是「开箱那一刻」：功法两两合成赌出红品，本作上线半年 2.8 万条评分 4.79，说明随机奖励这套耐得住长期玩"
+    },
+    {
+     "lens": "用户",
+     "text": "迁移接受度好，但门槛在槽位：六槽 BD 讲不清就变复杂，搬进自有产品必须压到三槽并给预设推荐"
+    },
+    {
+     "lens": "业务",
+     "text": "「离线攒 → 上线开箱 → 合成跃升」与题材解耦，能整块塞进活动位，不需要 3D 大世界与六条养成线"
+    },
+    {
+     "lens": "业务",
+     "text": "现在缺的正是「不用推送、玩家自己回来收成」的每日理由，收益到期比签到更能拉回访"
+    }
+   ],
+   "how": [
+    "把「合成 = 有概率跃升」做成活动位每日一次开奖：两件闲置道具合成，出高阶则全服播报，一周内看 DAU 与分享率",
+    "离线收益改按时长结算并出收获卡片，A/B 对比「推送召回」与「收益到期召回」的次日回访"
+   ],
+   "gain": [
+    "拿到可复用的「离线结算 + 合成开奖」活动框架，换题材即可复用，边际成本递减",
+    "补齐不依赖推送的每日回访钩子，可量化看次日与 7 日回访",
+    "规避掉 3D 大世界与六线养成的重投入，只留规则层",
+    "省掉一轮概率实验：它的合成跃升曲线可直接当活动位定价标尺"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发与发行都在灵犀互娱体系内，自研自发，没有对外代理空间",
+    "唯一可谈的是《牧神记》这类 IP 联动的素材授权，与产品机制无关"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "会员体系每日开箱",
+     "how": "把「两件闲置合成一件高阶」改成「两张过期券合成一张高面额券」，每日一次"
+    },
+    {
+     "scene": "电商积分兑换",
+     "how": "六槽改成六个兑换位，凑齐同品类触发额外折扣"
+    }
+   ]
+  },
+  "summary": "重资产放置 RPG 不建议立项，可搬合成开奖与离线结算"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/89/74/a7897438-3c02-38fb-b623-2f3b85c7a4b1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/b7/b6/cab7b639-8ee5-7bdd-43ce-f7c5b9ae9777/0.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/6f/24/de6f2404-2036-c8ce-9ca6-b4839ae81f8c/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/f9/93/fbf9930f-276d-ce4d-e958-13a2a4a8fa18/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/90/e7/6b90e7eb-1087-287f-e63e-31d38b6a49ce/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/fc/53/befc534f-add2-5567-6a80-06ed63f8c56b/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/28/e0/0528e029-6696-0d91-c783-60c5874b9dee/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/5e/b2/3d5eb276-c692-87be-5113-35723084a6ec/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/d8/c4/c6d8c4ac-4deb-589a-ae18-7f8ed9060094/0.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/76/82/51768206-056d-f59e-f87d-26148fce603b/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/67/24/d06724dc-4915-9833-35ea-86c33bfb262e/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/18/d6/5518d629-d3f4-e672-ad58-12bd667de840/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/2a/18/c32a180c-8036-9ef0-1e27-023bf2efe212/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/5f/37/855f37a5-c3ac-0324-5747-8afb9b288691/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f5/59/d4f559bd-3043-af65-f44a-85333f7954aa/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 包体 2.61GB，4.79 分 28211 条评分，2026-05-20 上线，版本 1.3.12",
+   "level": "confirmed"
+  },
+  {
+   "claim": "研发与发行均为广州灵犀互动娱乐，3D 轻国风竖屏放置 RPG，六功法槽 + 功法合成 + 离线放置",
+   "level": "confirmed"
+  },
+  {
+   "claim": "抖音侧 2026-12-11 首进畅销榜 #164、12-12 新游榜 #4，应为渠道版本首发",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断 Unity（灵犀客户端岗面经口径为 Unity3D + Lua），未找到本作官方确认",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6755095931",
+  "https://www.taptap.cn/app/774700",
+  "https://www.3839.com/a/190060.htm",
+  "https://m.doyo.cn/game/555112.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（竖屏，轻国风卡通渲染）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "宗师之上",
+  "country": "cn",
+  "track_id": 6755095931,
+  "seller": "Lingxi Games Inc.",
+  "genres": [
+   "游戏",
+   "冒险",
+   "角色扮演"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/89/74/a7897438-3c02-38fb-b623-2f3b85c7a4b1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/b7/b6/cab7b639-8ee5-7bdd-43ce-f7c5b9ae9777/0.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/6f/24/de6f2404-2036-c8ce-9ca6-b4839ae81f8c/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/f9/93/fbf9930f-276d-ce4d-e958-13a2a4a8fa18/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/90/e7/6b90e7eb-1087-287f-e63e-31d38b6a49ce/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/fc/53/befc534f-add2-5567-6a80-06ed63f8c56b/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/28/e0/0528e029-6696-0d91-c783-60c5874b9dee/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/5e/b2/3d5eb276-c692-87be-5113-35723084a6ec/6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/d8/c4/c6d8c4ac-4deb-589a-ae18-7f8ed9060094/0.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/76/82/51768206-056d-f59e-f87d-26148fce603b/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/67/24/d06724dc-4915-9833-35ea-86c33bfb262e/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/18/d6/5518d629-d3f4-e672-ad58-12bd667de840/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/2a/18/c32a180c-8036-9ef0-1e27-023bf2efe212/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/5f/37/855f37a5-c3ac-0324-5747-8afb9b288691/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f5/59/d4f559bd-3043-af65-f44a-85333f7954aa/6.jpg/626x1112bb.jpg"
+  ],
+  "description": "灭世之后，仙人无踪，上界成谜\n唯有南天仙域的传说仍在流传：灵气如雨，宝物遍地。 可通道已断，无人能往\n直到你追尾了那只熊猫\n它叫糯米，自称来自南天仙域，却找不到回家的路\n在一番“友好协商”（疯狂利诱）后，你与这个头顶顶着草（据说有很多隐藏功能）的熊猫结成伙伴\n从此，一人一熊，游历东方异世界\n（当然后面还有人间无敌的师姐，未知体质的师妹，就先不剧透了）\n目标是：找到去南天仙域的路—— 发财？不，是回家。真的 \n\n3步就上手：\n创建角色，结伴神兽熊猫\n离线探索，自动战斗收集\n上线收宝，合成隐藏大招\n\n玩家评论\n“内测玩过，放置游戏里的细糠” —玩家@今晚玩点啥\n“相亲对象也在玩，女的”——玩家@狗皇阿杰\n“终于有东方异世界题材的游戏了，冲题材玩一波”——玩家@清夜无风\n“跟着群里老哥来玩两次了，内测体验不错，成长很爽，开搞开搞”——玩家@kkk\n“第一次见公测福利比内测爽的...”——玩家@风起\n\n游戏特色\n— 轻松放置  离线成长 —\n你在吹风吃宵夜，你的角色爆出了新的红装\n你在陪家里人逛街，你的角色又攒了267本功法\n刷装备攒资源的苦活累活交给离线放置，你只管上线挑挑挑\n灵气、装备、功法，三件套打包备好，随时上线，随时出发\n\n— 自由搭配 创造流派 — \n六个功法槽，随便怎么填。唯一限制：最多六个功法，其余没有\n极致纯破防，可；一攻五回血，可；火毒双暴击，可。一个角色，无损切换，全流派通玩\n八竿子打不着的功法混搭，反而有奇效，隔壁区榜一就是蓝品搭红品\n\n— 任意合成  变废为宝 — \n合成改变命运\n吃灰功法+吃灰功法=？可能还是吃灰功法，但也可能——叮，顶阶隐藏功法\n你手上的每一本功法，都是待刮的“彩票”，区里下一本红色功法， 就从你的背包里诞生\n\n—  东方幻想  萌趣世界 — \n重金求你的“反派”，打瞌睡的绝世大妖...一路故事不断，收获不断\n如果在山上碰见了他们，恭喜你，又获得一次翻身的机会\n从下界到上界，一路收获不断\n\n下载游戏  熊猫等你！",
+  "release_notes": "一、全新境界：仙君\n二、全新养成系统：法像\n三、玄渊探秘玩法\n四、宗门对决玩法\n五、神识系统开放",
+  "file_size_bytes": 2613914624,
+  "min_os": "13.0",
+  "version": "1.3.12",
+  "release_date": "2026-05-18",
+  "rating": 4.78831,
+  "rating_count": 28211,
+  "price": "免费",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E5%AE%97%E5%B8%88%E4%B9%8B%E4%B8%8A/id6755095931?uo=4",
+  "fetched_at": "2026-12-12T12:11:01+08:00"
+ },
+ "slug": "宗师之上_0b021a"
+}
