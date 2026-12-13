@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "name": "咸鱼之王",
+ "updated_at": "2026-12-13",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "北京豪腾嘉科科技有限公司",
+  "category_l1": "角色",
+  "category_l2": "卡牌",
+  "boards": [
+   "wx/畅销榜"
+  ],
+  "ranks": {
+   "wx/畅销榜": 3
+  },
+  "platform_app_ids": {
+   "wx": "wx0840558555a454ed"
+  },
+  "first_seen": "2026-06-30",
+  "appearances": 57,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Cocos Creator",
+  "engine_evidence": "confirmed",
+  "dimension": "2D",
+  "art_style": "Q 版卡通：三国武将「咸鱼化」造型，搞怪表情 + 高饱和配色",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 4,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "Cocos 官方客户案例明确列出本作为 Cocos Creator 作品，但已在引擎上自建了整套放置卡牌框架，不是改配置就能出",
+   "art": "iOS 包 1.49GB，数百名武将立绘 + 皮肤 + 场景 + 大量 UI，且咸鱼化造型需要逐将重绘，包体已属「很重」档",
+   "anim": "回合制战斗要逐技能做演出（骨骼动画 + 大字 + 顿帧 + 屏震），四周年还在加皮肤，动画产能是长期投入",
+   "logic": "五人阵容 + 羁绊触发 + 克制关系 + 关卡爬楼，策略在校验阵容而非操作，难度曲线靠数值",
+   "data": "七八条养成线并行（等级 / 星级 / 鱼灵 / 鱼珠淬炼 / 功法绝学 / 皮肤 / 俱乐部科技），且有 28 天一季的赛季重置，是本作最重的部分",
+   "server": "俱乐部、盐场争霸赛、黄金联赛、逐鹿盐山跨服组队 PVP 全靠服务端，强社交竞速"
+  },
+  "asset_notes": "美术是绝对瓶颈：1.49GB 里绝大部分是武将立绘、皮肤与技能演出资源，且「咸鱼化三国」这个视觉设定本身就是它最强的辨识度，换皮等于重做",
+  "notes": "2022-04 上线、微信畅销长期前三的老产品，靠「宝箱套娃开箱」的超高反馈密度做新手留存，再用多线养成与赛季做商业深度；同厂还有《疯狂骑士团》《道天录》两款微信畅销榜前三产品",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "挂机自动爬关 → 开宝箱（开箱得积分，积分再换宝箱，形成套娃）→ 抽卡与养成升战力 → 五人布阵打下一个卡关，循环回到挂机；一局没有「局」，只有每天上线收菜与推进关卡。",
+  "highlights": [
+   "宝箱套娃：开箱给积分、积分换箱子、箱子再开出新箱子，上手十分钟内就能连续开几十次，反馈密度极高",
+   "战力以千万甚至亿为单位跳涨，十级、五十级一跳的升级幅度让「变强」看得见",
+   "咸鱼化三国武将（吕布、张飞、诸葛亮都成了一条鱼）自带梗，截图即可分享",
+   "俱乐部盐场争霸与跨服组队 PVP 把个人养成接上集体排名，给长期目标"
+  ],
+  "innovations": [
+   "把「开箱」从一次性奖励做成自循环系统（箱→积分→箱），替代了同类产品的新手礼包链",
+   "只有最高稀有度红将才触发队伍羁绊，既保证新手快速凑齐一队，又把长期比拼锁在红将属性上"
+  ],
+  "target_user": "25-40 岁男性为主，放置卡牌与三国题材用户，接受每日上线收菜与长线养成",
+  "monetization": "混合以 IAP 为主：抽卡、礼包、月卡、赛季通行证；IAA 仅作补充（加速、额外收益）",
+  "lifecycle": "长线运营，2022 年上线至今已办到五周年，28 天一赛季滚动更新，微信畅销榜 57 天在榜最好第 3"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是一款用四年时间和 1.49GB 素材、七八条养成线、跨服赛季堆出来的重度放置卡牌，护城河是数值调控与内容产能，不是机制创意。抄机制没用，抄内容量不现实；且开箱套娃 + 多线养成的组合已被同类产品锁死，进入即拼长线运营能力。",
+  "suggestions": [
+   "只取「宝箱套娃」这一环当活动位：开箱给积分、积分换箱、箱再出箱，做成一个 7 天的自循环开箱活动",
+   "把「十级/五十级一跳」的升级幅度用到自有产品的新手期，把前期成长感做陡，替代繁琐的单级点击",
+   "若要碰放置卡牌，先把养成线压到 2 条以内（等级 + 一个专精），验证留存后再加线，别一次铺七条"
+  ],
+  "risks": [
+   "三国 + 咸鱼类搞笑设定已被本作占满认知，任何近似题材都会被当作换皮，平台侧也易判混淆",
+   "重度放置卡牌的买量成本极高（其小游戏版投放素材超 2 万组），小团队进入等于给平台交学费",
+   "多线养成 + 赛季重置的数值调控需要长期运营团队，缺人就是持续挖坑"
+  ],
+  "effort": "150+ 人日（不含长线运营与数值团队，不建议立项）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "它的用户被锁在「每天上线收菜 + 赛季排名」的长线节奏里：微信畅销 57 天在榜、iOS 21.6 万条评分 4.59，这批人要的是长期变强，不是一次活动的新鲜感"
+    },
+    {
+     "lens": "用户",
+     "text": "我们的用户不缺卡牌与养成选项，缺的是低门槛、当日可完成的正反馈；搬它的七条养成线只会把用户推走"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒在数值与内容产能：1.49GB 素材、28 天一赛季、跨服争霸赛，等于一整套长线运营班底，量级远超活动位能承担的投入"
+    },
+    {
+     "lens": "业务",
+     "text": "搬重养成会把产品带偏：一旦引入赛季与战力攀比，主线排期、客服、赛事运营都要跟着改，代价不可逆"
+    }
+   ],
+   "how": [
+    "只拆「宝箱套娃」一个模块：开箱得积分、积分换箱、箱再开箱，做成 7 天自循环活动，入口挂活动位，看参与率与广告渗透",
+    "把「十级一跳」的成长幅度借到新手期：把自有产品的单级点击改成阶段式大跳，A/B 看首日留存与新手完播"
+   ],
+   "gain": [
+    "规避掉的投入：省下整条养成线与赛季系统的研发与运营预算，这是同类产品最主要的沉没成本",
+    "拿走可迁移的方法：箱→积分→箱的自循环设计，可套用到任何有消耗品的活动位，边际成本近乎为零",
+    "省掉一轮新手期调优：阶段式大幅升级的节奏参数可直接当起点，不用从零试",
+    "明确边界：不碰放置卡牌与跨服竞技，避免团队在被头部锁死的赛道反复投入"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "北京豪腾嘉科自研自发，同厂《疯狂骑士团》《道天录》曾同时占据微信畅销前三，无对外代理动机",
+    "其买量素材（超 2 万组）公开可查，做竞品投放研究直接取用即可，无需商务通道"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "会员成长体系",
+     "how": "把「宝箱套娃」改成「积分开宝箱—宝箱出更多积分」，用于会员任务奖励的自循环，替代单次发券"
+    }
+   ]
+  },
+  "summary": "重度放置卡牌不可搬，只取宝箱套娃与阶段式升级两件"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/87/c1/a587c1fb-eaf6-d29b-0272-704aa7d00650/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/6b/88/a56b8871-6876-a8fd-136c-db40598b9472/7e426049-7b10-417a-a521-2bb01db4f7d0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/ca/b7/30cab7a1-c73c-da76-6d9f-02e48d94fc17/543a9c4f-5776-4e77-ae8b-519ee75c9794__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e9/6d/1ce96df6-d862-db65-6857-49a6ff11463c/cf7eb53e-5539-4eac-a419-569b6b24a1c0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/fc/b000fc82-f4b9-c7b2-9757-8afec0264e2e/c4a4b35e-2de6-4adf-a3b5-578066ecc467__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/8a/70/d68a7007-3ad7-d4be-2920-e5b832332473/c75db303-f977-4f23-bd77-d33bde024a65__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/e3/0d/31e30daf-e746-c599-3313-d41da7753e20/7e12401d-1cfc-433a-88da-f9dc57581f96__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "Cocos 官方客户案例将本作列为 Cocos Creator 作品",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 包 1.49GB、4.59 分 21.6 万条评分、2022-04-01 上线，现为 2.2.2 版并已办五周年庆",
+   "level": "confirmed"
+  },
+  {
+   "claim": "核心为宝箱套娃开箱 + 招募抽卡 + 放置挂机 + 五人回合制布阵，红将才触发羁绊",
+   "level": "confirmed"
+  },
+  {
+   "claim": "微信畅销榜 57 天在榜、最好第 3；同厂《疯狂骑士团》《道天录》曾列微信畅销第 2、3",
+   "level": "confirmed"
+  },
+  {
+   "claim": "赛季 28 天一轮、功法需阿咸 6000 级与主线 8001 关解锁（玩家实测口径）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id1579028199",
+  "https://www.cocos.com/post/6450f04a5ab484a056d9f0f8d9bd2fbe",
+  "http://www.youxixinzhi.com/?p=7304"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "咸鱼之王",
+  "country": "cn",
+  "track_id": 1579028199,
+  "seller": "Beijing Haotengchuangxiang Technology Co., Ltd.",
+  "genres": [
+   "游戏",
+   "卡牌",
+   "策略"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/87/c1/a587c1fb-eaf6-d29b-0272-704aa7d00650/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/6b/88/a56b8871-6876-a8fd-136c-db40598b9472/7e426049-7b10-417a-a521-2bb01db4f7d0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/ca/b7/30cab7a1-c73c-da76-6d9f-02e48d94fc17/543a9c4f-5776-4e77-ae8b-519ee75c9794__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e9/6d/1ce96df6-d862-db65-6857-49a6ff11463c/cf7eb53e-5539-4eac-a419-569b6b24a1c0__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/00/fc/b000fc82-f4b9-c7b2-9757-8afec0264e2e/c4a4b35e-2de6-4adf-a3b5-578066ecc467__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/8a/70/d68a7007-3ad7-d4be-2920-e5b832332473/c75db303-f977-4f23-bd77-d33bde024a65__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/e3/0d/31e30daf-e746-c599-3313-d41da7753e20/7e12401d-1cfc-433a-88da-f9dc57581f96__U54b8_U9c7c_U4e4b_U738b-app_U5ba3_U4f20_U56fe6.png/626x1112bb.jpg"
+  ],
+  "description": "注意！这不是氪金至强的世界，而是脑力的较量，灵活变阵以弱胜强！！\n“……在这个世界里，咸鱼为王……RUA！”\n\n【游戏特色】\n- 宝箱套娃，疯狂开箱无压力，一直开一直有！\n- 招募抽卡不要停，轻松集齐稀有武将！\n- 全新放置卡牌+回合制玩法，不肝不氪，挂机养成！\n- 策略为王，没有最强的咸鱼，只有最强的组合！\n\n【创作灵感】\n故事讲述一位「不想努力患者」的逆袭之路，从无知的乐观群众成为咸鱼之王。\n我便是阿咸，阿咸便是我！\n主角：阿咸\n性格：从摆烂到热血，从青涩到睿智，不被左右，无谓西东！\n擅长：无用发明\n喜好：熟读《三国演义》。「摸鱼、划水」专家，自创编写了《咸鱼的自我修养》\n\n【故事背景】\n某天，阿咸又在自己的客厅躺平冥想，构思自己在这个世界里的宏大梦想，半睡半醒之间，梦入深处……\n一些咸鱼奇奇怪怪地出现，他们穿上衣服画好了妆容，长出了手脚，疯疯癫癫地在自己的厨房为了什么目标前赴后继。有的像吕布，有的像张飞，哈哈哈哈，显得怪诞又奇异，但似乎不愿意让外人左右他们的结局。\n也许，在咸鱼的世界里稍稍努点力也就翻身了吧！生活在这个微缩的世界未尝不是一件好事，可以带领我们的三国咸鱼咸将，杀伐疆场一统咸国。",
+  "release_notes": "新增内容：\n\n五载同行，今朝同庆！\n五周年庆典即将开启，让我们不见不散！",
+  "file_size_bytes": 1489000448,
+  "min_os": "13.0",
+  "version": "2.2.2",
+  "release_date": "2022-04-01",
+  "rating": 4.59114,
+  "rating_count": 216092,
+  "price": "免费",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E5%92%B8%E9%B1%BC%E4%B9%8B%E7%8E%8B/id1579028199?uo=4",
+  "fetched_at": "2026-12-11T19:46:35+08:00"
+ },
+ "slug": "咸鱼之王_8f09a7"
+}
