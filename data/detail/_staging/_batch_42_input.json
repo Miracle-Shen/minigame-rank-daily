@@ -1,0 +1,156 @@
+{
+ "batch": 42,
+ "total_batches": 42,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_42.json",
+ "games": [
+  {
+   "name": "最强解环王",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 2,
+    "wx/畅玩榜": 11
+   },
+   "category_l1": "休闲",
+   "category_l2": "消除",
+   "publisher": "杭州同趣科技有限公司",
+   "first_seen": "2026-12-05",
+   "appearances": 10,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-07T19:57:30+08:00"
+   }
+  },
+  {
+   "name": "道友来挖宝",
+   "boards": [
+    "douyin/畅销榜",
+    "wx/畅销榜"
+   ],
+   "ranks": {
+    "wx/畅销榜": 2,
+    "douyin/畅销榜": 18
+   },
+   "category_l1": "角色",
+   "category_l2": "回合",
+   "publisher": "深圳雷霆信息技术有限公司",
+   "first_seen": "2026-06-29",
+   "appearances": 65,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-15T12:43:13+08:00"
+   }
+  },
+  {
+   "name": "解忧游戏铺",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 16
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆宸启互娱科技有限公司",
+   "first_seen": "2026-12-13",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-13T12:21:14+08:00"
+   }
+  },
+  {
+   "name": "リング回転 (Rotate Rings)",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 14
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Nebula Studio",
+   "first_seen": "2026-09-29",
+   "appearances": 21,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 0.952,
+    "match_name": "Rotate Rings",
+    "country": "us",
+    "track_id": 6793924927,
+    "seller": "HURELAX PTE. LTD.",
+    "genres": [
+     "Games",
+     "Entertainment",
+     "Casual",
+     "Puzzle"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/60/76/5c607632-3c44-fbc0-d554-b24e0064ed16/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b2/79/acb27915-07e8-0c00-b9f2-bf0e4e513af4/1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/3e/52/e23e52b5-d9e3-0b92-9bf3-885bd8c880ef/3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/a9/b0/48a9b056-974d-f6aa-3bac-04dfc3ef88e5/4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/27/a3/0127a327-b759-82ce-d2fc-aedd268c4c16/2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/20/80/1e2080cc-24fe-8665-a82b-41297aa4e5b0/5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/e9/44/27e944de-5217-a0ed-d704-94e9b2dfe8f0/6.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/d6/c5/16d6c52e-c7d6-b5a6-e4ab-608c0c3a0720/7.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/d1/1c/00d11cd4-279a-53aa-80c5-b02fc29f3813/7.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/a2/0a/84a20ace-cd43-14df-edd1-90d905fe585f/1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/10/0e/78100e21-e6cd-643f-1bb0-5eebd7e87c54/3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/2c/fa/922cfa92-ff26-d288-4a58-0d4244e958f9/4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/72/9d/70729dcd-7902-005c-d8df-5b7fcef5395f/2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/a6/a5/c0a6a5fc-dc6c-2261-3603-2e18a2f95a82/5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/5a/3a/8c5a3a74-d915-67bb-8187-9b04be24c470/6.png/626x1112bb.jpg"
+    ],
+    "description": "Spin, align, and unlock! Welcome to Rotate Rings — the ultimate spatial logic puzzle designed to relax your mind and sharpen your brain.\nObserve the interlocked structures, rotate each ring, and line up the hidden gaps to break the locks layer by layer. Simple to learn, deeply satisfying to master.\nHOW TO PLAY\n• Rotate: Tap and drag to spin rings to the target angle.\n• Align: Match the open gaps across multiple layers.\n• Untangle: Free the interlocking loops one by one.\n• Solve: Plan your moves carefully to clear stages efficiently.\nKEY FEATURES\n• Satisfying Tactile Feel: Smooth physics, fluid animations, and crisp unlock feedback.\n• Clever Mechanics: Master diverse shapes — C-locks, D-rings, S-flex links, and triangle frames.\n• Hundreds of Levels: Thoughtfully handcrafted puzzles with a smooth difficulty curve.\n• Smart Boosters: Stuck on a complex knot? Use hints to reveal the next move.\n\nReady to untangle the chaos?Download Rotate Rings today and test your spatial logic!",
+    "release_notes": "Gameplay is now smoother and more stable. Bug fixes included!",
+    "file_size_bytes": 346313728,
+    "min_os": "15.1",
+    "version": "1.1.4",
+    "release_date": "2026-08-05",
+    "rating": 4.81422,
+    "rating_count": 136288,
+    "price": "Free",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/us/app/rotate-rings/id6793924927?uo=4",
+    "fetched_at": "2026-12-13T12:21:16+08:00"
+   }
+  }
+ ]
+}

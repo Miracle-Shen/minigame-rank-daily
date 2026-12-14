@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "name": "リング回転 (Rotate Rings)",
+ "updated_at": "2026-12-14",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Nebula Studio",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 14
+  },
+  "platform_app_ids": {
+   "ios": "6793924927"
+  },
+  "first_seen": "2026-09-29",
+  "appearances": 21,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断，未找到官方信息）",
+  "engine_evidence": "inferred",
+  "dimension": "3D 圆环渲染 + 平面解结逻辑（无角色无场景）",
+  "art_style": "极简高饱和色块，圆环用渐变与描边，碎裂粒子做反馈",
+  "dims": {
+   "engine": 2,
+   "art": 1,
+   "anim": 2,
+   "physics": 1,
+   "logic": 4,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "art": "素材只有圆环、长条、卡扣几种几何体，靠颜色与渐变区分，可程序化生成，素材成本接近于零",
+   "logic": "难点在关卡：要判断「谁扣着谁」的依赖图、保证每关可解、还要按难度交替编排，数百关是纯手工设计",
+   "engine": "解结判定与拖拽旋转手感要自己写，但都是 2D 数学，不需要改造引擎能力",
+   "anim": "只有拆开时的碎裂与轻微震动，常规 Tween 加少量粒子，无骨骼动画",
+   "data": "只有关卡进度、道具存量与签到，单线无经济循环",
+   "server": "纯单机，无排行榜与云存档依赖"
+  },
+  "asset_notes": "几何形状为主，可程序化生成；346MB 包体来自多语言、关卡与资源打包体积，不代表美术量级",
+  "notes": "与既有档案「Rotate Rings」（美区，slug Rotate_Rings_94b1df）为同一产品：trackId 均为 6793924927，seller 同为新加坡 HURELAX PTE. LTD.，按同一产品给分。本次日区条目匹配到的正是该版（346MB、4.81 分 136,288 条），纠正了 11-01 建档时误配荷兰 Lumi Software B.V. 同名应用的旧问题",
+  "cost_score": 1.88,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "拖动旋转互相套住的圆环与长条，把缺口对准卡扣让环脱离，整盘清空即过关；没有计时也没有步数限制，卡住时用提示或激光道具，一关 1–3 分钟。",
+  "highlights": [
+   "环脱开瞬间碎裂消失并伴随轻震，一次看对能连着拆掉好几个，反馈密度足以顶替刷短视频",
+   "「看着能拆、其实被别的环扣着」的顺序陷阱，逼玩家先判断谁锁着谁，想通那一刻是主要爽点",
+   "C 形锁、D 形环、S 形柔性链与三角框几种构件轮换，关卡的「形状语言」本身就是新鲜感",
+   "无计时无失败，解不开可以放着明天再来，降低中途放弃成本"
+  ],
+  "innovations": [
+   "把 2023 年就存在的拉环玩法做成「纯净化」版本：去掉计时与失败状态，用关卡节奏替代压力",
+   "借 Block Blast 这类大 DAU 产品做交叉推广入口，把成熟玩法直接推到千万下载，创新在发行不在玩法"
+  ],
+  "target_user": "日本区 25–55 岁泛休闲解谜用户，通勤与睡前的碎片时间",
+  "monetization": "纯 IAA：插屏延后到约 30 关之后，提示与辅助道具接激励视频，支持离线游玩",
+  "lifecycle": "短平快起量型，靠关卡包持续更新维持长尾；日区 9 月底进榜、21 次在榜、最好第 4"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "机制一句话讲得清、素材是几何图形、代码量极小，是小游戏团队最能承的成本量级；美区与日区两套榜都已跑出验证，说明跨文化成立。但纯拉环三个月内已挤进 PixOn、SayGames、Tripledot 等多家，原样照抄只是加入混战，胜负完全落在题材与买量素材上。",
+  "suggestions": [
+   "把题材换成「拆缠绕的绳结／拆线头」，用布料与麻绳质感替代塑料圆环，视觉上彻底区分",
+   "把「关卡包」升级成「每日一结」，用当日限定结形做回访钩子，接进自有签到体系",
+   "首 10 关压到 3 个环以内，第一个顺序陷阱放到第 6 关，接住低耐心用户"
+  ],
+  "risks": [
+   "拉环品类被多家头部发行商同时押注，跟进买量成本会被迅速抬高",
+   "玩法无版权，但圆环配色与关卡编排照抄仍会撞脸，素材层可能被投诉",
+   "纯 IAA 依赖 eCPM，国内激励视频单价与欧美差距大，照搬收益模型会算错账"
+  ],
+  "effort": "10–15 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "解环规则不用教学，看一眼就知道要转环对齐缺口；本作 4.81 分、13.6 万条评分、日区 21 次在榜说明这条无教学曲线在亚洲市场同样成立"
+    },
+    {
+     "lens": "用户",
+     "text": "爽点偏静，靠想通而不是刺激，适合睡前与通勤；它扛不起日活，只能当补充位而非主玩法"
+    },
+    {
+     "lens": "业务",
+     "text": "判定只有「依赖图 + 角度对齐」，可抽成组件接进活动位，只换关卡数据表，不动主玩法排期"
+    },
+    {
+     "lens": "业务",
+     "text": "「每日一关 + 无失败」正好补上不需要推送的每日回访理由，而这正是现成活动位缺的一块"
+    }
+   ],
+   "how": [
+    "把依赖图与角度对齐判定抽成模块，先做 20 关「每日一结」活动，入口挂一号位，两周看次日回访",
+    "道具发放接激励视频，按它「插屏延后约 30 关」的节奏设频次，跑 A/B 看广告渗透与留存能否同时成立"
+   ],
+   "gain": [
+    "一周级开发量换一个可长期复用的「每日解结」活动框架，之后每期只换关卡数据",
+    "拿到无失败型玩法的广告节奏标尺（插屏延后 N 关、道具挂激励视频），省掉一轮频次实验",
+    "关卡生成器沉淀后可批量产出，素材成本接近零，能当低成本填充位长期跑",
+    "明确不追它的买量打法：千万下载是两万余条创意堆出来的，我们只取机制"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "Nebula Studio 自持本作与十余款休闲产品，商店销售主体为新加坡 HURELAX PTE. LTD.，属自研自发体系",
+    "唯一可谈的是日区／亚洲区域的代理，但对方正在全球放量期，短期没有让出区域的动机"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌私域签到",
+     "how": "每日一结改成「每日一个绳结」，解开得积分，接进会员任务体系"
+    },
+    {
+     "scene": "电商大促拆券",
+     "how": "把圆环换成层叠优惠券，按正确顺序拆开才能解锁对应满减"
+    }
+   ]
+  },
+  "summary": "机制可整块搬做每日活动位，题材必须换；别复制买量模型"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/60/76/5c607632-3c44-fbc0-d554-b24e0064ed16/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b2/79/acb27915-07e8-0c00-b9f2-bf0e4e513af4/1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/3e/52/e23e52b5-d9e3-0b92-9bf3-885bd8c880ef/3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/a9/b0/48a9b056-974d-f6aa-3bac-04dfc3ef88e5/4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/27/a3/0127a327-b759-82ce-d2fc-aedd268c4c16/2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/20/80/1e2080cc-24fe-8665-a82b-41297aa4e5b0/5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/e9/44/27e944de-5217-a0ed-d704-94e9b2dfe8f0/6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/d6/c5/16d6c52e-c7d6-b5a6-e4ab-608c0c3a0720/7.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/d1/1c/00d11cd4-279a-53aa-80c5-b02fc29f3813/7.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/a2/0a/84a20ace-cd43-14df-edd1-90d905fe585f/1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/10/0e/78100e21-e6cd-643f-1bb0-5eebd7e87c54/3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/2c/fa/922cfa92-ff26-d288-4a58-0d4244e958f9/4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/72/9d/70729dcd-7902-005c-d8df-5b7fcef5395f/2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/a6/a5/c0a6a5fc-dc6c-2261-3603-2e18a2f95a82/5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/5a/3a/8c5a3a74-d915-67bb-8187-9b04be24c470/6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "与既有档案「Rotate Rings」（美区）为同一产品：trackId 6793924927、seller HURELAX PTE. LTD.、12+",
+   "level": "confirmed"
+  },
+  {
+   "claim": "日区商店数据：346MB、v1.1.4、4.81 分 136,288 条评分、release_date 2026-08-05",
+   "level": "confirmed"
+  },
+  {
+   "claim": "日区榜单：2026-09-29 首见、21 次在榜、最好第 4，本次快照 ios/日区免费榜 #14",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity，属推断（无官方声明）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/rotate-rings/id6793924927",
+  "https://apps.apple.com/jp/app/id6793924927",
+  "https://app.sensortower.com/overview/6793924927"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D 圆环渲染 + 平面解结逻辑（无角色无场景）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 0.952,
+  "match_name": "Rotate Rings",
+  "country": "us",
+  "track_id": 6793924927,
+  "seller": "HURELAX PTE. LTD.",
+  "genres": [
+   "Games",
+   "Entertainment",
+   "Casual",
+   "Puzzle"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/60/76/5c607632-3c44-fbc0-d554-b24e0064ed16/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b2/79/acb27915-07e8-0c00-b9f2-bf0e4e513af4/1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/3e/52/e23e52b5-d9e3-0b92-9bf3-885bd8c880ef/3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/a9/b0/48a9b056-974d-f6aa-3bac-04dfc3ef88e5/4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/27/a3/0127a327-b759-82ce-d2fc-aedd268c4c16/2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/20/80/1e2080cc-24fe-8665-a82b-41297aa4e5b0/5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/e9/44/27e944de-5217-a0ed-d704-94e9b2dfe8f0/6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/d6/c5/16d6c52e-c7d6-b5a6-e4ab-608c0c3a0720/7.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/d1/1c/00d11cd4-279a-53aa-80c5-b02fc29f3813/7.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/a2/0a/84a20ace-cd43-14df-edd1-90d905fe585f/1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/10/0e/78100e21-e6cd-643f-1bb0-5eebd7e87c54/3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/2c/fa/922cfa92-ff26-d288-4a58-0d4244e958f9/4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/72/9d/70729dcd-7902-005c-d8df-5b7fcef5395f/2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/a6/a5/c0a6a5fc-dc6c-2261-3603-2e18a2f95a82/5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/5a/3a/8c5a3a74-d915-67bb-8187-9b04be24c470/6.png/626x1112bb.jpg"
+  ],
+  "description": "Spin, align, and unlock! Welcome to Rotate Rings — the ultimate spatial logic puzzle designed to relax your mind and sharpen your brain.\nObserve the interlocked structures, rotate each ring, and line up the hidden gaps to break the locks layer by layer. Simple to learn, deeply satisfying to master.\nHOW TO PLAY\n• Rotate: Tap and drag to spin rings to the target angle.\n• Align: Match the open gaps across multiple layers.\n• Untangle: Free the interlocking loops one by one.\n• Solve: Plan your moves carefully to clear stages efficiently.\nKEY FEATURES\n• Satisfying Tactile Feel: Smooth physics, fluid animations, and crisp unlock feedback.\n• Clever Mechanics: Master diverse shapes — C-locks, D-rings, S-flex links, and triangle frames.\n• Hundreds of Levels: Thoughtfully handcrafted puzzles with a smooth difficulty curve.\n• Smart Boosters: Stuck on a complex knot? Use hints to reveal the next move.\n\nReady to untangle the chaos?Download Rotate Rings today and test your spatial logic!",
+  "release_notes": "Gameplay is now smoother and more stable. Bug fixes included!",
+  "file_size_bytes": 346313728,
+  "min_os": "15.1",
+  "version": "1.1.4",
+  "release_date": "2026-08-05",
+  "rating": 4.81422,
+  "rating_count": 136288,
+  "price": "Free",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/us/app/rotate-rings/id6793924927?uo=4",
+  "fetched_at": "2026-12-13T12:21:16+08:00"
+ },
+ "slug": "リング回転_Rotate_Rings_63a6db"
+}

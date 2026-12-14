@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T12:21:56+08:00",
+ "updated_at": "2026-12-14T22:27:30+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -11167,6 +11167,96 @@
   "疯狂开宝盒": {
    "matched": false,
    "fetched_at": "2026-12-13T12:21:55+08:00"
+  },
+  "指尖大挪移": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:26:43+08:00"
+  },
+  "智商狂飙": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:26:47+08:00"
+  },
+  "约定之日": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:26:51+08:00"
+  },
+  "点点小将": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:26:56+08:00"
+  },
+  "航运大亨模拟器": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:01+08:00"
+  },
+  "モンスターサバイバル": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:06+08:00"
+  },
+  "解压超解压": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:10+08:00"
+  },
+  "光之谜题": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:14+08:00"
+  },
+  "Shoot & Hide": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Shoot & Hide",
+   "country": "us",
+   "track_id": 6747033069,
+   "seller": "CRAZY LABS BY TABTALE , G.P.",
+   "genres": [
+    "Games",
+    "Entertainment",
+    "Simulation",
+    "Action"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/6b/66/316b663a-0828-fdc5-ab49-87f0d1b341ed/1290x2796_Screenshot1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/46/fe/1d46fe65-3bd9-5376-9237-edb64b986262/ShootAndHide_SS1_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/16/18/21161890-d90d-c5ba-b017-8407ac394749/ShootAndHide_SS8_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/8b/3b/6f8b3bf7-f7e4-515b-657d-83ebe45715be/ShootAndHide_SS7_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/18/ed/af18edfa-8434-20ff-02d2-0cf45f06120c/ShootAndHide_SS6_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/9e/04/619e0421-1fe9-b855-d7f8-a92f97311994/ShootAndHide_SS12_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/48/3d/14483d44-214d-3290-d01c-445759858b0d/ShootAndHide_SS2_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/bf/93/87bf9313-f517-d851-dd55-dba95aa355e6/ShootAndHide_SS5_iPhone14ProMax_ShootHide_storescreenshot_A0_1290x2796_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/c8/8f/14c88f28-2c24-6790-12df-3c01754e160a/2048x2732_Screenshot1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/a6/70/9ca6706b-9052-ed6d-3278-a4563a253ece/ShootAndHide_SS1_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/98/60/5398606e-8b25-ff89-f60b-8ba79dc9369a/ShootAndHide_SS8_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/58/3e/34583e7e-5a9b-da5a-cc8f-4d0d472d15ef/ShootAndHide_SS7_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/40/7f/7c407f6c-7d0e-0845-4b89-d3a696198e9d/ShootAndHide_SS6_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/3c/da/823cdae5-6ad5-1924-0b5b-54922bd8a860/ShootAndHide_SS12_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/1f/d6/da1fd68a-8cb8-5edc-3f94-61cb99876016/ShootAndHide_SS2_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/b1/50/c4b150d5-3fb2-84b5-cae3-84c754c7b6ec/ShootAndHide_SS5_iPadPro_ShootHide_storescreenshot_A0_2048x2732_.jpg/626x1112bb.jpg"
+   ],
+   "description": "Test your timing and reflexes in a fast, satisfying game of risk and precision. In Shoot & Hide, every move is a choice — step out, take your shot, then hide before danger hits.\n\nThis is not about running through maps. It’s about perfect timing, quick decisions, and knowing when to act.\n\nTAKE TURNS: SHOOT OR HIDE\n\nStep out of cover to attack — but stay too long and you’re done.\nEnemies react fast, so you must shoot, then instantly hide to survive.\n\nTIMING IS EVERYTHING\n\nEach moment matters.\nWait for the right opening, take the shot, and return to safety before enemies strike back.\n\nSATISFYING SHOTS & IMPACT\n\nLand precise hits with clear, rewarding feedback.\nExplosions, reactions, and clean visuals make every successful move feel great.\n\nSIMPLE CONTROLS, SKILL-BASED GAMEPLAY\n\nEasy to pick up, but challenging to master.\nThe better your timing and decision-making, the further you go.\n\nUNLOCK & UPGRADE\n\nProgress through levels to unlock new weapons, gear, and characters.\nImprove your setup and handle tougher challenges with better tools.\n\nINCREASING CHALLENGE\n\nFace smarter enemies and tighter timing windows.\nEach level pushes your reflexes and decision-making further.\n\nFEATURES\nUnique shoot-and-hide gameplay\nTiming-based action and reflex challenges\nSimple tap controls\nWeapon and gear upgrades\nCharacter customization\nShort, engaging levels\nPlay anytime, anywhere\n\nWHY PLAY SHOOT & HIDE\n\nIf you enjoy reflex games, timing games, and hyper-casual challenges, Shoot & Hide delivers a simple but tense experience where every move matters.\n\nStep out. Take the shot. Get back to cover.\n\nTo opt out of CrazyLabs sales of personal information as a California resident, please visit the settings page within this app. For more information visit our privacy policy: https://crazylabs.com/app",
+   "release_notes": "Say goodbye to bugs and hello to fun! We improved your gameplay experience, made the graphics even cooler, and fixed tiny glitches. Everything feels fresh and exciting—update now and play on!",
+   "file_size_bytes": 353352704,
+   "min_os": "15",
+   "version": "1.13.2",
+   "release_date": "2025-06-17",
+   "rating": 4.66566,
+   "rating_count": 14874,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/shoot-hide/id6747033069?uo=4",
+   "fetched_at": "2026-12-14T22:27:17+08:00"
+  },
+  "不要点错": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:21+08:00"
+  },
+  "猫猫的快乐生活": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:25+08:00"
+  },
+  "疯狂卡车司机": {
+   "matched": false,
+   "fetched_at": "2026-12-14T22:27:29+08:00"
   }
  }
 }
