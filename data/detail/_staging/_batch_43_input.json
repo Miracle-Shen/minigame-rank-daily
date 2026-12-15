@@ -1,0 +1,112 @@
+{
+ "batch": 43,
+ "total_batches": 43,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_43.json",
+ "games": [
+  {
+   "name": "没那么容易",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "个人开发者",
+   "first_seen": "2026-12-13",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-13T12:21:20+08:00"
+   }
+  },
+  {
+   "name": "火影格斗超人对战",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 3
+   },
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "publisher": "",
+   "first_seen": "2026-12-15",
+   "appearances": 1,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-15T19:34:28+08:00"
+   }
+  },
+  {
+   "name": "白銀の城",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 3
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "ELEMENTA GAMES PTE. LTD.",
+   "first_seen": "2026-12-12",
+   "appearances": 4,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-12T12:11:17+08:00"
+   }
+  },
+  {
+   "name": "暴爽征途",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 5
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆苍玄科技有限公司",
+   "first_seen": "2026-11-06",
+   "appearances": 5,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-15T19:34:32+08:00"
+   }
+  }
+ ]
+}

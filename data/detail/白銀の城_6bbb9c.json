@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "name": "白銀の城",
+ "updated_at": "2026-12-15",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ELEMENTA GAMES PTE. LTD.",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 3
+  },
+  "platform_app_ids": {
+   "ios": "6758292278"
+  },
+  "first_seen": "2026-12-12",
+  "appearances": 4,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unreal Engine 5",
+  "engine_evidence": "confirmed",
+  "dimension": "3D",
+  "art_style": "19世纪维多利亚风格幻想都市（シルバニア），写实二次元；高精度角色建模、材质、灯光与街景生态",
+  "dims": {
+   "engine": 5,
+   "art": 5,
+   "anim": 4,
+   "physics": 4,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 5
+  },
+  "dim_notes": {
+   "engine": "UE5 大世界 + 多端（PC/PS5/iOS/Android）全球同步发行，需自建大世界流送、多平台管线与内容工具链，属最高档",
+   "art": "iOS 包体达 3.69GB，维多利亚都市街景、可交互 NPC 与角色全形态建模，是海量 3D 长线内容资产",
+   "anim": "四人小队即时动作战斗含奇袭、弹反、失衡、致命一击与角色专属动作，另有侦探待机/观察细节演出",
+   "physics": "即时战斗的命中判定、弹反时机、骑乘「液态白银天马」的漂移与空中气流飞行需要专门物理与手感调校",
+   "logic": "单元式侦探案件（线索收集、证据板推理、多结局支线）+ 开放世界探索 + 4 人队伍战斗 + 房产经营/咖啡工坊等休闲玩法，系统复杂度高",
+   "data": "二次元抽卡养成（限定五星基础概率 0.4%、100 抽限定保底/80 抽动机保底）+ 动机卡/角色/房产/店铺多条养成线，长线版本经济",
+   "server": "免费抽卡 ARPG 需要账号、云存档、版本活动与服务端数值/经济调控，多端同服",
+   "audio": "全语音剧情演出与定制管弦/氛围配乐，日文版由 Fami通等媒体以制作人级别规格报道"
+  },
+  "asset_notes": "3D 资产、动捕（上海自有动捕中心）、全语音与维多利亚都市场景是核心壁垒；美术产能是长线版本的关键成本，非 AI 批量出图可替代",
+  "notes": "本条目是乐元素（Elementa Games）《白银之城》的日区 iOS 版本（bundleId com.elementagames.silverpalace.apple，trackId 6758292278），全球同一产品；日区 2026-12-10 上架、12-14 全球公测。与库内《白银之城》为同一产品，按同产品给分",
+  "cost_score": 4.5,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "扮演双胞胎侦探之一回到维多利亚风都市希尔瓦尼亚：在开放世界跑图接案，用「洞察」观察角色与现场的细节、收集线索与证据，在证据板上推演还原案发现场；遇到战斗则率 4 人小队即时动作作战，靠奇袭起手、弹反敌人攻击、将其打至失衡后接致命一击；同时养成角色、经营房产与咖啡工坊，推进主线与多结局支线。",
+  "highlights": [
+   "「思维空间」把线索还原成可回放的案发现场，推理不是选选项而是看过程，解谜成功有侦探顿悟的爽感",
+   "「洞察」既能看穿嫌疑人身上的隐藏信息，也能识别伪装怪物的居民，把侦探身份贯穿到日常玩法",
+   "弹反→失衡→致命一击的即时战斗，配合四人小队聚怪/辅助/输出切换，给侦探生活补上情绪高峰",
+   "维多利亚街景 + 童话原型解构（灰姑娘、小红帽等）的多结局支线，内容密度构成持续追更动力"
+  ],
+  "innovations": [
+   "把侦探推理（证据收集 + 现场还原 + 多结局判断）作为开放世界主玩法而非副本小系统，区别于战斗/收集驱动的二次元大世界",
+   "用经典童话作叙事原型重构角色与案件，让玩家带着预装认知被反转，降低悬疑题材的理解门槛",
+   "角色养成材料「动机卡」与案件线索互为表里，养成内容同时承担叙事功能"
+  ],
+  "target_user": "二次元开放世界 ARPG 玩家与悬疑推理题材爱好者，重视剧情、角色与美术品质，接受长线抽卡付费",
+  "monetization": "免费下载 + 角色抽卡（限定五星基础 0.4%、综合 1.4%，限定角色 100 抽/动机 80 抽保底）+ 外观与房产等，IAP 为主",
+  "lifecycle": "长线版本运营：公测前全平台预约超 3500 万，12-14 全球同步上线当天累计下载破 1100 万，多端 + 多结局支线提供持续版本内容"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是乐元素自研自发的 UE5 多端大世界侦探 ARPG，iOS 包体 3.69GB、动捕与全语音、数百人级内容产能、抽卡长线经济，完全不在小游戏复刻的成本量级与产品结构内；且首周抽卡口碑已因 0.4% 基础概率承压，照搬连同商业模式一起复制风险。唯一可迁移的是「线索板→现场还原」这一推理交互，应拆成轻量活动而非产品。",
+  "suggestions": [
+   "只把「线索板 + 思维空间」抽成 2D/纯文字的「每日一案」：每天 1 个 3–5 分钟案件，收集 4–6 条线索后拖拽还原，接进现成活动位",
+   "把「洞察观察」做成找茬/找细节玩法，用在品牌/会员的每日任务里，不碰 3D 大世界",
+   "若要做战斗，只取「弹反→失衡→处决」这一条判定链做单机节奏小游戏，原创角色，不碰四人小队与抽卡"
+  ],
+  "risks": [
+   "UE5 大世界 + 3.69GB 包体 + 多端适配对设备与团队都是重资本门槛，小团队照搬必死",
+   "抽卡概率（0.4% 基础）已引发玩家争议，照抄商业化会同时继承口碑风险",
+   "侦探题材内容消耗快，需要持续的案件与剧本产能，单靠机制无法留住用户",
+   "「白银之城」IP 与美术资产属乐元素，任何相近设定与角色都有版权风险"
+  ],
+  "effort": "原产品为数百人年量级；不建议整体复刻。只做「每日一案」推理活动约 10–15 人日（1 前端 + 1 策划/文案）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家被吸住的是「当侦探破案 + 追角色故事」的内容供给：上线当天全球下载破 1100 万、日区 4.43 分 218 条，靠的是持续案件与全语音演出，不是某个可拆的按钮"
+    },
+    {
+     "lens": "用户",
+     "text": "把大世界和剧情去掉只剩「线索板拖拽」时，用户新鲜感撑不过 3 天，没有广播剧式的角色陪伴与剧情钩子，复访不成立"
+    },
+    {
+     "lens": "业务",
+     "text": "产品结构与我方产品线冲突：UE5 多端、3.69GB、动捕与长线抽卡经济，属于重资本内容型项目，不是小游戏团队能承接的轻量模块"
+    },
+    {
+     "lens": "业务",
+     "text": "可迁移的只有「每日一案」的线索板交互，投入产出比最高；整包复刻既无版权也无产能，不做才是对的"
+    }
+   ],
+   "how": [
+    "把「线索板 + 现场还原」抽成 3–5 分钟的每日一案活动，挂现成活动位灰度两周，重点看次日回访与完成率",
+    "把「洞察观察」改成找茬式每日挑战接进会员任务，A/B 看任务完成率与广告/积分消耗，不动主玩法排期"
+   ],
+   "gain": [
+    "避开重资本投入：明确不碰 UE5 大世界与抽卡长线，省下无法估量的人员与数年周期",
+    "沉淀一个可复用活动组件：每日一案（线索收集→拖拽还原→多结局）能低成本提升互动与回访",
+    "拿到内容型产品的判读口径：靠剧情与内容供给冲榜的产品，只拆交互不仿产品",
+    "扩展互动叙事素材：童话原型解构的案件写法可直接借给品牌故事/会员剧情活动做脚本参考"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "乐元素（Elementa Games）自研自发、全球多端同步发行并自建主机发行能力，没有代理或联运需求",
+    "IP 与研发资源体量远超我方，唯一可谈的是活动联动/素材授权，但成本与流程不对等、短期无入口"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌私域签到",
+     "how": "把「每日一案」做成会员每日线索签到：收集 3 条线索还原当天小故事，答对得积分/优惠券"
+    },
+    {
+     "scene": "教育机构逻辑推理课",
+     "how": "把「线索板→结论」做成课堂练习：给出若干证据让学生拖拽排列并选择结论，系统判定多结局"
+    }
+   ]
+  },
+  "summary": "UE5大世界侦探ARPG，不搬；只借每日一案推理"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/fc/90/43fc90ee-062d-efc7-a7e2-71325f51437e/shot_2622.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/f7/47/c7f7470f-2318-cf56-edcd-9f9bdd1ef83f/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/88/97/65889760-da19-1784-913f-08a4624a1929/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/18/56/59185688-97bf-aa40-f291-b78d8e8c8655/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/f3/04/a2f304dc-2091-16fa-e9d6-c467c7856507/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/af/2a/53af2a64-de24-db18-6e6f-24c2f0291e13/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/09/f8/d809f87b-bc6c-605e-a4f7-8e36ff23cba3/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/ee/28/4cee2886-8d3e-522d-aaaf-94efeb0920a8/shot_ipad.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/29/dc/4a29dc78-c1f2-3bb9-bff1-ef2037a4c68b/1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/64/64/14646460-e7da-874b-c2c9-39372d82dd74/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/e2/ae/0ee2ae90-7b37-f10a-6108-1aced8223006/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/27/d8/9027d87d-2c7b-a00f-dda9-f9fa2eca0f7b/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/8d/b4/fd8db4c7-918c-6123-5886-088a246516d3/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/b2/1b/46b21b39-db28-5e4a-14de-eb1ab4e2835d/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "日区 App Store 上架名「白銀の城」，seller ELEMENTA GAMES PTE. LTD.，bundleId com.elementagames.silverpalace.apple，trackId 6758292278，版本 1.0.2，2026-12-10 上架，4.43 分 218 条评价，iOS 包体 3,687,102,464 字节（约 3.69GB）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "本作即乐元素《白银之城》的日区版本，UE5 开发，2026-12-14 全球公测，同步登陆 PC/PS5/iOS/安卓，公测首日全球累计下载破 1100 万、公测前全平台预约超 3500 万",
+   "level": "confirmed"
+  },
+  {
+   "claim": "玩法含维多利亚风开放都市希尔瓦尼亚、洞察与思维空间推理、四人小队即时战斗（奇袭/弹反/失衡/致命一击）、房产经营与咖啡工坊等休闲内容、多结局支线",
+   "level": "confirmed"
+  },
+  {
+   "claim": "限定五星基础概率 0.4%、综合 1.4%，100 抽限定角色保底、80 抽动机保底；TapTap 评分 5.2 分、1.6 万条评价，争议集中在抽卡与优化",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unreal Engine 5（多家媒体报道与官方商店描述一致），团队在上海自建动捕中心",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/id6758292278",
+  "https://news.qq.com/rain/a/20261214A0GAXX00",
+  "https://m.163.com/game/article/LE40AJIC0526K1KN.html",
+  "https://cj.sina.com.cn/articles/view/1850649324/6e4eaaec02002occ3"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "白銀の城",
+  "country": "jp",
+  "track_id": 6758292278,
+  "seller": "ELEMENTA GAMES PTE. LTD.",
+  "genres": [
+   "ゲーム",
+   "ロールプレイング"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/fc/90/43fc90ee-062d-efc7-a7e2-71325f51437e/shot_2622.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/f7/47/c7f7470f-2318-cf56-edcd-9f9bdd1ef83f/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/88/97/65889760-da19-1784-913f-08a4624a1929/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/18/56/59185688-97bf-aa40-f291-b78d8e8c8655/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/f3/04/a2f304dc-2091-16fa-e9d6-c467c7856507/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/af/2a/53af2a64-de24-db18-6e6f-24c2f0291e13/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/09/f8/d809f87b-bc6c-605e-a4f7-8e36ff23cba3/6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/ee/28/4cee2886-8d3e-522d-aaaf-94efeb0920a8/shot_ipad.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/29/dc/4a29dc78-c1f2-3bb9-bff1-ef2037a4c68b/1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/64/64/14646460-e7da-874b-c2c9-39372d82dd74/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/e2/ae/0ee2ae90-7b37-f10a-6108-1aced8223006/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/27/d8/9027d87d-2c7b-a00f-dda9-f9fa2eca0f7b/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/8d/b4/fd8db4c7-918c-6123-5886-088a246516d3/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/b2/1b/46b21b39-db28-5e4a-14de-eb1ab4e2835d/6.jpg/626x1112bb.jpg"
+  ],
+  "description": "さまざまな事件を追い、個性豊かな仲間たちと出会いながら、人と交わり、探り、推理し、そして戦う。不動産王を目指すも、お気に入りのカフェに入り浸るも、すべてはあなた次第。シルバニアで、かつてない出会いと冒険があなたを待っている。\n\nフェリアナ3年、探偵はこの街に帰ってきた。\nシルバニアは、繁栄と衰退の境目にある。\n現実と寓話が、ここで交差する。\n人と交わり、探り、推理し、そして戦う。\nあの銃弾は、いったいどこから放たれたのか。\nその答えが、あなた自身の――そして誰かの運命を決める。\n\nお帰りなさい、探偵さん。\n\n——ゲームの特徴——\n【極上の映像美で描かれる、ヴィクトリア朝の世界】\n『白銀の城』はヴィクトリア朝をモチーフに、独特なアートスタイルで幻想的な街並みを作り上げた。モデルの精度、テクスチャの質感、ライティング、そして街の生態に至るまで、細部までこだわり抜くことで、リアルで没入感あふれる体験を生み出している。\n\n【探偵となり、手がかりを追う】\n舞台は、陰謀が渦巻く街――シルバニア。シルバーリキッドの普及により繁栄を極める一方で、さまざまな勢力が互いに牽制し合っている。チャンスと危険が隣り合わせのこの街で、探偵の黄金時代が幕を開けた。かつて名を馳せた探偵であるあなたは、さまざまな勢力と関わりながら、街に隠された手がかりを追いかけていく。集めた情報を整理し、推理を重ね、事件の経緯をたどり、謎を解き明かそう。\n\n【強敵に挑み、勝機を掴む】\nシルバニアでは、思わぬところで戦いに巻き込まれることもある。「奇襲」で先手を取り、攻撃を「パリィ」して反撃に転じ、決定的な瞬間には「致命攻撃」で急所を突く。状況に応じてチームを編成し、各属性の「リアクター」を使いこなせば、戦いの幅はさらに広がる。\n\n【気の向くままに、街を駆ける】\nオープンワールドゲーム『白銀の城』で、専用の乗り物「シルバーリキッド・ペガサス」を呼び出し、華麗なドリフトで街を駆け抜けよう。さらに気流に乗って空を自由に飛べば、シルバニアの美しい街並みを一望できる。気ままに街を歩き回るのも、そこに暮らす人々の物語に触れるのも、すべてはあなた次第。\n\n【仲間と共に、真実を解き明かす】\n旧友との再会、そして未知なる出会い。個性豊かな仲間たちと、探偵であるあなたの運命は、この街で静かに交錯していく。それぞれが秘密を抱える中、あなたは彼らを導き、未知なる運命を切り開く光となる。ある者は協力者として、共にシルバニアでの日々を過ごし、ある者はアシスタントとして、共に事件と陰謀の裏に隠された真相を暴いていく。やがて寓話が現実となる瞬間、おなじみの顔ぶれが次々と舞台に上がり、新たなおとぎ話が幕を開ける。今回、その物語を紡ぐのは――あなただ。",
+  "release_notes": "今こそ、探偵の黄金時代だ。",
+  "file_size_bytes": 3687102464,
+  "min_os": "15.0",
+  "version": "1.0.2",
+  "release_date": "2026-12-10",
+  "rating": 4.42661,
+  "rating_count": 218,
+  "price": "無料",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278?uo=4",
+  "fetched_at": "2026-12-15T19:37:11+08:00",
+  "source": "manual-itunes-search",
+  "note": "日区 iTunes search 精确命中；enrich_media 自动匹配未命中"
+ },
+ "slug": "白銀の城_6bbb9c"
+}
