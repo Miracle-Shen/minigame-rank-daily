@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T19:38:42+08:00",
+ "generated_at": "2026-12-16T12:16:40+08:00",
  "source": "today",
  "total": 150,
- "pending": 54,
- "done": 96,
+ "pending": 50,
+ "done": 100,
  "with_icon": 33,
  "entries": [
   {
@@ -73,99 +73,6 @@
    }
   },
   {
-   "name": "火影格斗超人对战",
-   "slug": "火影格斗超人对战_8d5a37",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "wx/人气榜"
-   ],
-   "ranks": {
-    "wx/人气榜": 3
-   },
-   "platform_app_ids": {
-    "wx": "wxf813942f787086b8"
-   },
-   "publisher": "",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-12-15",
-   "appearances": 1,
-   "best_rank": 3,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "没那么容易",
-   "slug": "没那么容易_e25825",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 3
-   },
-   "platform_app_ids": {
-    "douyin": "tt0da57b1893defe1107"
-   },
-   "publisher": "个人开发者",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-12-13",
-   "appearances": 2,
-   "best_rank": 3,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "白銀の城",
-   "slug": "白銀の城_6bbb9c",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 3
-   },
-   "platform_app_ids": {
-    "ios": "6758292278"
-   },
-   "publisher": "ELEMENTA GAMES PTE. LTD.",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-12-12",
-   "appearances": 4,
-   "best_rank": 3,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
    "name": "球你排好序",
    "slug": "球你排好序_b3fd91",
    "status": "pending",
@@ -183,37 +90,6 @@
    "category_l1": "休闲",
    "category_l2": "消除",
    "first_seen": "2026-12-11",
-   "appearances": 5,
-   "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "暴爽征途",
-   "slug": "暴爽征途_1429e8",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 5
-   },
-   "platform_app_ids": {
-    "douyin": "ttb3cdc5702da82a9b07"
-   },
-   "publisher": "重庆苍玄科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-11-06",
    "appearances": 5,
    "best_rank": 4,
    "seen_days": 1,
@@ -3908,6 +3784,37 @@
    }
   },
   {
+   "name": "火影格斗超人对战",
+   "slug": "火影格斗超人对战_8d5a37",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 3
+   },
+   "platform_app_ids": {
+    "wx": "wxf813942f787086b8"
+   },
+   "publisher": "",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-12-15",
+   "appearances": 1,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "永远的蔚蓝星球",
    "slug": "永远的蔚蓝星球_f94380",
    "status": "done",
@@ -3927,6 +3834,37 @@
    "category_l2": "塔防",
    "first_seen": "2026-06-29",
    "appearances": 135,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "没那么容易",
+   "slug": "没那么容易_e25825",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "platform_app_ids": {
+    "douyin": "tt0da57b1893defe1107"
+   },
+   "publisher": "个人开发者",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-13",
+   "appearances": 2,
    "best_rank": 3,
    "seen_days": 1,
    "profile_value": "",
@@ -4123,6 +4061,37 @@
    }
   },
   {
+   "name": "白銀の城",
+   "slug": "白銀の城_6bbb9c",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 3
+   },
+   "platform_app_ids": {
+    "ios": "6758292278"
+   },
+   "publisher": "ELEMENTA GAMES PTE. LTD.",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-12",
+   "appearances": 4,
+   "best_rank": 3,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "[777Real] スマスロ 獣王",
    "slug": "777Real_スマスロ_獣王_4c1249",
    "status": "done",
@@ -4172,6 +4141,37 @@
    "category_l2": "消除",
    "first_seen": "2026-11-25",
    "appearances": 16,
+   "best_rank": 4,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "暴爽征途",
+   "slug": "暴爽征途_1429e8",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 5
+   },
+   "platform_app_ids": {
+    "douyin": "ttb3cdc5702da82a9b07"
+   },
+   "publisher": "重庆苍玄科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-11-06",
+   "appearances": 5,
    "best_rank": 4,
    "seen_days": 1,
    "profile_value": "",

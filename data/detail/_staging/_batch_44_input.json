@@ -1,0 +1,150 @@
+{
+ "batch": 44,
+ "total_batches": 44,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_44.json",
+ "games": [
+  {
+   "name": "狩",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 10
+   },
+   "category_l1": "动作",
+   "category_l2": "PVP、多人联机、吃鸡、高画质、竞技",
+   "publisher": "腾讯",
+   "first_seen": "2026-11-25",
+   "appearances": 4,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-27T22:33:02+08:00"
+   }
+  },
+  {
+   "name": "球你排好序",
+   "boards": [
+    "wx/人气榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 5
+   },
+   "category_l1": "休闲",
+   "category_l2": "消除",
+   "publisher": "",
+   "first_seen": "2026-12-11",
+   "appearances": 5,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-11T19:46:43+08:00"
+   }
+  },
+  {
+   "name": "球球滚滚滚",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 4
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆云威科技有限公司",
+   "first_seen": "2026-12-11",
+   "appearances": 5,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-11T19:46:39+08:00"
+   }
+  },
+  {
+   "name": "麻雀ブラスト (Mahjong Blast)",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 5
+   },
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "publisher": "Nebula Studio",
+   "first_seen": "2026-08-22",
+   "appearances": 51,
+   "best_rank": 4,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 0.954,
+    "match_name": "Mahjong Blast",
+    "country": "us",
+    "track_id": 6747492600,
+    "seller": "HURELAX PTE. LTD.",
+    "genres": [
+     "Games",
+     "Entertainment",
+     "Board",
+     "Puzzle"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/3f/ac/a93faca7-5a55-6734-ed81-a0231c46f0e0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/52/d1/2e52d1fa-c989-36c2-0747-167cb756f8e5/1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/d3/32/89d33264-aafd-c42d-6ba2-67aa9c1b7267/2.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/1f/c7/d81fc72a-7138-3edd-21a6-f91d64983e05/3.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/79/37/1a793734-2150-d771-b68f-31464171e68a/4.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/0f/a3/b00fa378-87a0-60f7-2048-c8b971fccb7a/5.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/8b/e8/868be823-5318-6f3b-c61e-8e988071f93d/6.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/2e/45/f52e45e1-ae9c-9f4e-cb70-3fbc5ee768bd/1.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/ae/07/fbae075c-1cf9-26ef-527d-c62cb98abe82/2.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/2f/4f/082f4fb5-df3f-d98d-d6af-33dc873fe786/3.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/42/ba/a942babd-66bf-7b48-f299-3eac6bb09627/4.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/c4/7e/70c47ed9-568e-13e3-1354-db8663ca2b79/5.jpeg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/0c/da5d0c0b-fc06-a8dd-0e6b-a155f1a6ebb5/6.jpeg/626x1112bb.jpg"
+    ],
+    "description": "Mahjong Blast is the best free mahjong tiles puzzle game for seniors and adults — a relaxing offline mahjong solitaire game designed for players who love matching games, tile games, brain games, casual games, and calming puzzle solving experiences. 100% ad free with no annoying pop-ups or interruptions, play anytime, anywhere — no WiFi or internet connection required.\n\nMatch identical tiles, clear satisfying boards, and enjoy smooth gameplay. Whether you enjoy classic mahjong solitaire, free matching games, relaxing brain training, or engaging mind puzzles, Mahjong Blast delivers large clear tiles, simple one-tap controls, and distraction-free fun.\n\nClassic Mahjong Solitaire & Tile Connect\nMahjong Blast combines traditional mahjong solitaire with modern board puzzle mechanics. Match identical tiles, unlock blocked pieces, and complete relaxing puzzle challenges. Fans of pair matching games, tile connect mechanics, and classic tile puzzles will enjoy the satisfying balance of relaxation and strategy. Every level provides fun brain-training gameplay and a rewarding puzzle journey.\n\nRelaxing Games for Stress Relief\nExperience a peaceful game with soft visuals, clean layouts, and smooth animations. Mahjong Blast is one of the top relaxing games created to help players unwind and reduce stress. If you enjoy calm games, stress relief games, satisfying games, casual games, or zen puzzles, we offer a soothing tile-matching experience with no pressure and no timers.\n\nBrain Games for Adults & Seniors\nA fun brain game for adults and seniors who enjoy memory games, logic puzzles, mind games, cognitive training challenges, and brain-training games. Matching tiles improves focus, observation, memory, and concentration. Designed for older adults, the game features large visible tiles and an easy interface. Whether you seek games for seniors, easy games, relaxing brain puzzles, or free tile games, enjoy a comfortable experience.\n\nOffline Games – No WiFi Needed\nA fully offline game that works without WiFi, mobile data, or internet access. Enjoy free offline games during travel or commutes. Unlike many online apps, Mahjong Blast supports true offline gameplay with uninterrupted tile matching. If you are looking for offline games, games without WiFi, internet-free games, offline puzzle games, or offline matching games, this is the perfect choice for any puzzle solver.\n\nDaily Puzzles & Endless Fun\nEnjoy daily puzzle challenges, relaxing matching gameplay, and satisfying tile-clearing fun. With thousands of handcrafted levels, Mahjong Blast offers endless entertainment for players who love casual games and relaxing logic puzzles.\n\nAmerican Mahjong Practice to Enjoy With Friends\nCan't get the group together for mahjong 4 friends? Relax with Mahjong Blast! While it’s not like american mahjong, our mahjong puzzles are the perfect way to unwind. Consider it a fun, stress-free mahjong practice to sharpen your eyes and clear your mind before your next real game night. \n\n100% Ad Free – No forced ads or pop-ups\nPlay Offline Anytime – Free games without WiFi or internet\nBrain Training Fun – Improve memory, focus, and cognitive skills\nRelaxing Gameplay – Calm visuals and stress-free puzzle mechanics\nDesigned for Seniors – Extra-large tiles and simple controls\nThousands of Levels – Daily puzzles and endless matching challenges\n\nMahjong Blast, formerly known as Mahjong Wonders, combines classic mahjong solitaire, relaxing matching gameplay, and reliable offline play. Whether you love matching games, tile games, brain games, relaxing games, casual games, free puzzle games, offline games, or free games for adults and seniors, play anytime, anywhere.\n\nDownload now and join millions of players in this ultimate mahjong puzzle classic!\n\nPrivacy policy: https://www.hurelax.com/privacy-policy \nTerms of Use: https://www.hurelax.com/term-service",
+    "release_notes": "Bug fixes & performance improvements\nEnjoy a smoother Mahjong experience designed to help you unwind and sleep better.",
+    "file_size_bytes": 550679552,
+    "min_os": "15.0",
+    "version": "2.2.5",
+    "release_date": "2025-06-24",
+    "rating": 4.86387,
+    "rating_count": 673345,
+    "price": "Free",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=4",
+    "fetched_at": "2026-11-20T12:13:26+08:00"
+   }
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "name": "麻雀ブラスト (Mahjong Blast)",
+ "updated_at": "2026-12-16",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Nebula Studio",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 5
+  },
+  "platform_app_ids": {
+   "ios": "6747492600"
+  },
+  "first_seen": "2026-08-22",
+  "appearances": 51,
+  "best_rank": 4,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "柔和扁平，大字号麻将牌，干净留白布局，多主题世界",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "art": "日区包体约 574MB（美区约 486MB），含数千手工关卡 + 多主题世界背景与麻将牌皮肤，素材量中等偏重",
+   "physics": "纯点击配对消除，无物理/刚体，1 分",
+   "server": "100% 离线单机（官方描述无需 Wi-Fi 或联网），无联网/排行榜/云存档，1 分",
+   "logic": "关卡可解性校验与数千关梯度设计需要算法支撑，但规则本身简单",
+   "engine": "同类麻将接龙手游常见技术栈，推断为 Unity，未见官方确认"
+  },
+  "asset_notes": "2D 麻将牌贴图 + 主题背景，皮肤可程序化换色；无 3D 资产，素材层轻，但 574MB 说明关卡与主题资源量不小",
+  "notes": "与已建档《Mahjong Blast》（美区，trackId 6747492600）为同一产品的日区版本：日区名「麻雀ブラスト (Mahjong Blast)」，seller HURELAX PTE. LTD.、品牌 Nebula Studio（新加坡实体，2024-06 注册，被报道为 Hungry Studio/北京迦游海外运营壳，与 Block Blast 同一体系）；日区 574MB、4.61 分 40,146 条评分、v2.3.4、2025-06-24 上线。技术栈与 8 维沿同一产品给分，不臆造差异。",
+  "cost_score": 2.0,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "经典麻将接龙（mahjong solitaire）：在立体堆叠的麻将牌里点选两张相同且未被压住的牌配对消除，清空整盘过关；无计时、无压力、纯离线，一局 1-3 分钟。",
+  "highlights": [
+   "大字号麻将牌 + 干净留白，对成年/老年与日区银发用户极友好",
+   "官方主打 100% 无广告、无需 Wi-Fi 可离线玩，低干扰体验（但媒体拆解称实际广告频次与承诺不符）",
+   "配对消除瞬间顺滑动画与清盘反馈，柔和视觉 + 无计时压力，主打放松解压",
+   "数千手工关卡 + 多主题世界与每日谜题，提供持续可玩内容"
+  ],
+  "innovations": [
+   "无实质玩法创新，属经典 mahjong solitaire 的现代美术与体验优化（大牌面、离线、以订阅替代看广告）"
+  ],
+  "target_user": "日本市场成年/老年为主的解压、脑训练、离线用户（日区 4 万+ 评分 4.61 分）",
+  "monetization": "商店页写免费；媒体拆解实际为广告 + 订阅双轮，去广告订阅约周 1.99 / 月 4.99 / 年 19.99 美元，另有内购与看视频换局数",
+  "lifecycle": "长线运营（2025-06 上线至今，日区 51 天在榜），靠关卡更新与订阅留存"
+ },
+ "clone": {
+  "verdict": "换肤",
+  "rationale": "经典麻将接龙机制零门槛、无版权壁垒；本作差异仅在美术风格、主题世界与离线体验，换皮即成立。日区 51 天在榜、4 万+ 评分说明银发解压人群有真实稳定需求，但要注意原作的广告承诺与实际体验矛盾。",
+  "suggestions": [
+   "针对日区银发用户保留大字号、无计时、离线，换主题到和风庭院/祭典或联动 IP 麻将牌皮肤",
+   "国内版换成国风/节气/生肖麻将牌皮肤，复用同一配对消除内核，走微信/抖音小游戏活动位",
+   "变现别踩原作的坑：若以纯净为卖点就别插打断式广告，只做过关后激励视频或写清订阅权益",
+   "补上原作的短板：加每日挑战与轻量全球排行榜，并做云存档（进度丢失是差评高频词）"
+  ],
+  "risks": [
+   "品类极老、同质化严重（Vita Mahjong 等头部已占位），差异化难",
+   "商店宣称 100% 无广告与实际广告频次不符，已被媒体报道存在合规/下架风险",
+   "无云存档导致进度丢失是差评高频词；纯订阅回收慢、买量成本高"
+  ],
+  "effort": "15–25 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "日区 4.61 分、40,146 条评分且 51 天在榜，证明「大字号麻将接龙 + 离线无压力」对银发与成年解压人群是真实刚需"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得清（两张相同且没被压住的牌配对即消），日区/国内存量用户零教学；若强插广告把离线纯净感破坏，体验会立刻掉档"
+    },
+    {
+     "lens": "业务",
+     "text": "麻将接龙属公共领域玩法，配对消除内核可整块搬进活动位或小游戏矩阵，无需授权，2D 贴图素材轻、可按主题快速复用"
+    },
+    {
+     "lens": "业务",
+     "text": "银发与成年人解压是可避开年轻人红海的差异化赛道，正好补现有产品线缺少的中老年低门槛留存钩子"
+    }
+   ],
+   "how": [
+    "搬配对消除内核做「节气/和风麻将牌」活动位：换主题皮肤即可上线，入口挂休闲频道，一周内看次日留存与 50+ 用户占比",
+    "复刻其「离线可玩 + 过关后激励视频」的广告节奏，A/B 对比插屏模式与纯净模式对评分和留存的影响"
+   ],
+   "gain": [
+    "沉淀「立体牌堆 + 配对消除」通用组件，可复用到其他消除/收集玩法",
+    "拿到一份银发解压赛道的变现参考（离线纯玩 vs 订阅去广告），省掉一轮广告实验",
+    "不占主玩法与主美术排期，纯 2D 点击、验证成本低",
+    "避开年轻人向休闲买量价格战，用中老年低门槛玩法低成本试水"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "品牌 Nebula Studio 的销售主体为新加坡 HURELAX PTE. LTD.，被报道为 Hungry Studio（北京迦游）海外运营实体，矩阵内 12+ 款 App 自研自发，无代理入口",
+    "麻将接龙属公共领域玩法，换皮无需授权，没有可谈的商务合作空间"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "银发会员每日签到",
+     "how": "把「每日谜题」做成每日一局麻将接龙，连续签到解锁限定牌皮肤，接入会员积分"
+    },
+    {
+     "scene": "节日营销活动",
+     "how": "把「清盘」目标改成集齐节日主题牌组，集齐后换节日优惠券"
+    }
+   ]
+  },
+  "summary": "麻将接龙公共玩法可搬，避开广告承诺陷阱；对外无空间"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/3f/ac/a93faca7-5a55-6734-ed81-a0231c46f0e0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/52/d1/2e52d1fa-c989-36c2-0747-167cb756f8e5/1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/d3/32/89d33264-aafd-c42d-6ba2-67aa9c1b7267/2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/1f/c7/d81fc72a-7138-3edd-21a6-f91d64983e05/3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/79/37/1a793734-2150-d771-b68f-31464171e68a/4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/0f/a3/b00fa378-87a0-60f7-2048-c8b971fccb7a/5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/8b/e8/868be823-5318-6f3b-c61e-8e988071f93d/6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/2e/45/f52e45e1-ae9c-9f4e-cb70-3fbc5ee768bd/1.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/ae/07/fbae075c-1cf9-26ef-527d-c62cb98abe82/2.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/2f/4f/082f4fb5-df3f-d98d-d6af-33dc873fe786/3.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/42/ba/a942babd-66bf-7b48-f299-3eac6bb09627/4.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/c4/7e/70c47ed9-568e-13e3-1354-db8663ca2b79/5.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/0c/da5d0c0b-fc06-a8dd-0e6b-a155f1a6ebb5/6.jpeg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "与美区《Mahjong Blast》为同一产品（trackId 6747492600），日区名「麻雀ブラスト (Mahjong Blast)」，seller HURELAX PTE. LTD.，品牌 Nebula Studio",
+   "level": "confirmed"
+  },
+  {
+   "claim": "日区包体约 574MB、4.61 分 40,146 条评分、v2.3.4、2025-06-24 上线；日区 51 天在榜、最好 #4、12-15 快照 #5",
+   "level": "confirmed"
+  },
+  {
+   "claim": "HURELAX PTE. LTD. 为 Nebula Studio 运营主体，被报道与 Hungry Studio（北京迦游 / Block Blast 团队）存在发行与运营交集",
+   "level": "confirmed"
+  },
+  {
+   "claim": "媒体拆解称商店宣称 100% 无广告但用户反馈广告频次高，订阅去广告约周 1.99 / 月 4.99 / 年 19.99 美元，开发者曾就误导印象致歉",
+   "level": "confirmed"
+  },
+  {
+   "claim": "无云存档、进度丢失是差评高频词；引擎推断为 Unity，未见官方确认",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=4",
+  "https://www.lightgame.cc/game/ios-e576df1d23.html",
+  "https://www.hurelax.com/term-service",
+  "https://apptrack.ninja/publisher/1795182714"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 0.954,
+  "match_name": "Mahjong Blast",
+  "country": "us",
+  "track_id": 6747492600,
+  "seller": "HURELAX PTE. LTD.",
+  "genres": [
+   "Games",
+   "Entertainment",
+   "Board",
+   "Puzzle"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/3f/ac/a93faca7-5a55-6734-ed81-a0231c46f0e0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/52/d1/2e52d1fa-c989-36c2-0747-167cb756f8e5/1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/d3/32/89d33264-aafd-c42d-6ba2-67aa9c1b7267/2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/1f/c7/d81fc72a-7138-3edd-21a6-f91d64983e05/3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/79/37/1a793734-2150-d771-b68f-31464171e68a/4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/0f/a3/b00fa378-87a0-60f7-2048-c8b971fccb7a/5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/8b/e8/868be823-5318-6f3b-c61e-8e988071f93d/6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/2e/45/f52e45e1-ae9c-9f4e-cb70-3fbc5ee768bd/1.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/ae/07/fbae075c-1cf9-26ef-527d-c62cb98abe82/2.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/2f/4f/082f4fb5-df3f-d98d-d6af-33dc873fe786/3.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/42/ba/a942babd-66bf-7b48-f299-3eac6bb09627/4.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/c4/7e/70c47ed9-568e-13e3-1354-db8663ca2b79/5.jpeg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/5d/0c/da5d0c0b-fc06-a8dd-0e6b-a155f1a6ebb5/6.jpeg/626x1112bb.jpg"
+  ],
+  "description": "Mahjong Blast is the best free mahjong tiles puzzle game for seniors and adults — a relaxing offline mahjong solitaire game designed for players who love matching games, tile games, brain games, casual games, and calming puzzle solving experiences. 100% ad free with no annoying pop-ups or interruptions, play anytime, anywhere — no WiFi or internet connection required.\n\nMatch identical tiles, clear satisfying boards, and enjoy smooth gameplay. Whether you enjoy classic mahjong solitaire, free matching games, relaxing brain training, or engaging mind puzzles, Mahjong Blast delivers large clear tiles, simple one-tap controls, and distraction-free fun.\n\nClassic Mahjong Solitaire & Tile Connect\nMahjong Blast combines traditional mahjong solitaire with modern board puzzle mechanics. Match identical tiles, unlock blocked pieces, and complete relaxing puzzle challenges. Fans of pair matching games, tile connect mechanics, and classic tile puzzles will enjoy the satisfying balance of relaxation and strategy. Every level provides fun brain-training gameplay and a rewarding puzzle journey.\n\nRelaxing Games for Stress Relief\nExperience a peaceful game with soft visuals, clean layouts, and smooth animations. Mahjong Blast is one of the top relaxing games created to help players unwind and reduce stress. If you enjoy calm games, stress relief games, satisfying games, casual games, or zen puzzles, we offer a soothing tile-matching experience with no pressure and no timers.\n\nBrain Games for Adults & Seniors\nA fun brain game for adults and seniors who enjoy memory games, logic puzzles, mind games, cognitive training challenges, and brain-training games. Matching tiles improves focus, observation, memory, and concentration. Designed for older adults, the game features large visible tiles and an easy interface. Whether you seek games for seniors, easy games, relaxing brain puzzles, or free tile games, enjoy a comfortable experience.\n\nOffline Games – No WiFi Needed\nA fully offline game that works without WiFi, mobile data, or internet access. Enjoy free offline games during travel or commutes. Unlike many online apps, Mahjong Blast supports true offline gameplay with uninterrupted tile matching. If you are looking for offline games, games without WiFi, internet-free games, offline puzzle games, or offline matching games, this is the perfect choice for any puzzle solver.\n\nDaily Puzzles & Endless Fun\nEnjoy daily puzzle challenges, relaxing matching gameplay, and satisfying tile-clearing fun. With thousands of handcrafted levels, Mahjong Blast offers endless entertainment for players who love casual games and relaxing logic puzzles.\n\nAmerican Mahjong Practice to Enjoy With Friends\nCan't get the group together for mahjong 4 friends? Relax with Mahjong Blast! While it’s not like american mahjong, our mahjong puzzles are the perfect way to unwind. Consider it a fun, stress-free mahjong practice to sharpen your eyes and clear your mind before your next real game night. \n\n100% Ad Free – No forced ads or pop-ups\nPlay Offline Anytime – Free games without WiFi or internet\nBrain Training Fun – Improve memory, focus, and cognitive skills\nRelaxing Gameplay – Calm visuals and stress-free puzzle mechanics\nDesigned for Seniors – Extra-large tiles and simple controls\nThousands of Levels – Daily puzzles and endless matching challenges\n\nMahjong Blast, formerly known as Mahjong Wonders, combines classic mahjong solitaire, relaxing matching gameplay, and reliable offline play. Whether you love matching games, tile games, brain games, relaxing games, casual games, free puzzle games, offline games, or free games for adults and seniors, play anytime, anywhere.\n\nDownload now and join millions of players in this ultimate mahjong puzzle classic!\n\nPrivacy policy: https://www.hurelax.com/privacy-policy \nTerms of Use: https://www.hurelax.com/term-service",
+  "release_notes": "Bug fixes & performance improvements\nEnjoy a smoother Mahjong experience designed to help you unwind and sleep better.",
+  "file_size_bytes": 550679552,
+  "min_os": "15.0",
+  "version": "2.2.5",
+  "release_date": "2025-06-24",
+  "rating": 4.86387,
+  "rating_count": 673345,
+  "price": "Free",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=4",
+  "fetched_at": "2026-11-20T12:13:26+08:00"
+ },
+ "slug": "麻雀ブラスト_Mahjong_Blast_06bd39"
+}
