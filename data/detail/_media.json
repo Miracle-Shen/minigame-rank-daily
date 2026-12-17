@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T19:35:15+08:00",
+ "updated_at": "2026-12-17T12:13:38+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -11612,6 +11612,250 @@
    "advisory": "4+",
    "url": "https://apps.apple.com/us/app/word-eden-relaxing-puzzles/id6813771955?uo=4",
    "fetched_at": "2026-12-15T19:35:14+08:00"
+  },
+  "一刀爆汁": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:02+08:00"
+  },
+  "Tidy House - そうじかたづけ収納アイテムルームズ": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Tidy House - そうじかたづけ収納アイテムルームズ",
+   "country": "jp",
+   "track_id": 6829605223,
+   "seller": "SUPLIFE PTE. LTD.",
+   "genres": [
+    "ゲーム",
+    "カジュアル",
+    "パズル"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/ca/32/a2ca3210-cf63-026f-c65a-a6718e28519d/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/0d/84/010d8474-d625-caad-b5fd-1912c921337e/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/4b/3e/a04b3ee4-b990-4aa8-67ad-ed94d7f85808/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/66/d9/6466d99f-dde8-d4c2-669a-6440abfcc3da/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/2c/85/972c85dc-7aa6-b2f7-91f6-d6903addc095/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/f1/14/edf11420-c406-ad14-2f38-d3328b20c224/6.9-1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/f2/d3/5ff2d364-c5a4-bfa5-af0b-0f73c3907c36/6.9-2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ab/90/3aab9071-a25d-f9ca-fe33-af57cd29619a/6.9-3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/34/ef/9134efd5-d969-265c-eaaa-49e479cf173c/6.9-4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/e2/8f/7de28f3e-0dac-af40-a0bc-15885b022cd0/6.9-5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/c4/6e/7cc46edf-e04a-7db7-bfc7-98e5c7188e57/ipad5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/d5/b9/40d5b968-1b00-a2e4-0c85-3b34e691a6e5/ipad4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/1e/23/3d1e23e8-6f8f-820b-ba6f-dffbb78d4bc6/ipad1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/07/d9/0c07d9df-9e5f-fd09-9795-4bdc347aefaf/ipad2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/ad/f2/99adf2f9-b8a9-b4cb-8c75-8f9496af907f/ipad3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/dc/c5/48dcc5a3-c903-c33b-974c-eb470b851c33/ipad-1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/b2/05/4ab20571-66d6-4f4a-77f2-43c57889e717/ipad-2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/73/51/15735164-7edc-7a4e-5a21-7f7f2472d204/ipad-3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/1a/e5/3a1ae5e4-a409-82e1-a754-d767212b7903/ipad-4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/e6/43/5ee6434e-8a56-ec9c-b124-31b82926aff9/ipad-5.png/626x1112bb.jpg"
+   ],
+   "description": "デスクの上が散らかっていますか？ 指先で10分間片付けて、すっきりした気分と達成感を取り戻しましょう。\n\n部屋中にアイテムが散らばっていたら、タップして上部のアイテムバーに集め、上に表示される対象カテゴリ――シャツ、スマートフォン、お菓子の袋など――に従って仕分けし、必要な数を集めましょう。完了すれば、ステージをクリアする満足感を得られます。ただし、一時保管場所がいっぱいになってこれ以上アイテムを置けなくなると、チャレンジは途中で終了します。こんなポイントをお楽しみください：\n- 直感的な操作：タップで集めるとすぐに視覚的なフィードバックが得られ、片付けるたびにリズムを感じられます；\n- 限られた一時スロットが戦略的な選択を生み出します：先に何を片付けるか、いつスペースを空けておくか――観察力と判断力の両方が試されます；\n- 短くテンポのよいラウンドは、細切れのプレイ時間にぴったり――1回の手軽なゲームで小さな目標を達成できます。\nこれは、リラックスしながら少しだけ挑戦できる、指先での片付け体験です：観察し、タップし、判断し、完了する。ステージは軽快なテンポで進むため、すき間時間にリラックスして達成感を味わいたい方に最適です。片付けを始めて、目に映るものも気分もすっきり整えませんか？",
+   "release_notes": "製品を徹底的にレビューし、さまざまな潜在的な問題を修正しました。",
+   "file_size_bytes": 456492032,
+   "min_os": "15.0",
+   "version": "1.4",
+   "release_date": "2026-11-18",
+   "rating": 4.68803,
+   "rating_count": 3276,
+   "price": "無料",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/jp/app/tidy-house-%E3%81%9D%E3%81%86%E3%81%98%E3%81%8B%E3%81%9F%E3%81%A5%E3%81%91%E5%8F%8E%E7%B4%8D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%BA/id6829605223?uo=4",
+   "fetched_at": "2026-12-17T12:13:38+08:00",
+   "source": "manual-itunes-lookup"
+  },
+  "桃源暗鬼 Crimson Inferno": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:10+08:00"
+  },
+  "齿轮合合合": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:13+08:00"
+  },
+  "解压通关王": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:17+08:00"
+  },
+  "房东模拟器": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "房东模拟器",
+   "country": "cn",
+   "track_id": 6443746197,
+   "seller": "Shimmer Games Co., Ltd.",
+   "genres": [
+    "游戏",
+    "休闲",
+    "模拟"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/61/cd/b561cda0-1a50-a529-e8fc-543c9cecdae8/_U7b80_U4f53_946x2048__U56fe1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/31/d2/3331d2fe-9331-f8b2-da9f-31890904b861/_U7b80_U4f53_946x2048__U56fe2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/89/5a/1e895a62-c504-e5c3-3956-6faae0ec774d/_U7b80_U4f53_946x2048__U56fe3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/a9/c2/3da9c203-9afc-51c8-f5a1-ed31c2df7b52/_U7b80_U4f53_946x2048__U56fe4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/ec/ec/2dececd3-5226-ae31-7f42-eac76e6c7610/_U7b80_U4f53_946x2048__U56fe5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/a7/39/35a73931-6122-0027-ccf5-84f6e7a1ff04/1242x2688bb.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f5/7c/5ff57cf8-5ea6-a6fa-6a6f-72a6f9dc3a85/1242x2688bb__U00281_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/01/6c/41016c4f-9d1b-39c4-c0e3-98fb2783ee35/_U7b80_U4f53__U5e73_U677f__U56fe1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b9/34/3db93450-c31c-62d8-7295-36e4ee448b26/_U7b80_U4f53__U5e73_U677f__U56fe2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/0a/6a/150a6a5b-30b3-6563-a615-d226d63c7f4c/_U7b80_U4f53__U5e73_U677f__U56fe3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/e7/81/0ae781b0-362c-95bb-3bc3-7d5a7d0adc7b/_U7b80_U4f53__U5e73_U677f__U56fe4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/93/2d/af932d57-c5a2-40a9-0a4c-03fc63154e2e/_U7b80_U4f53__U5e73_U677f__U56fe5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/4f/b3/b74fb3e4-06b0-b547-920c-1c3e907715a1/Screenshot_20251027-190910.png/626x1112bb.jpg"
+   ],
+   "description": "- 背景介绍\n在外漂泊多年饱受租房困扰的你终于决定回到家乡继承家业当一个靠谱的房东。回到熟悉的海滨小镇，你开始了充满挑战的房东之旅。\n一切挑战都要从单身公寓开始，作为一个有良心的房东，你应该怎么建设你的社区呢？\n\n当然，要成为一个好房东也不是那么简单！\n租客们的要求五花八门。\n面对他们的需求你将如何应对呢？\n满足他们的需求也许会带来意外的惊喜噢！\n\n- 游戏特色：\n· 体验土豪房东的快乐\n模拟土豪房东，掌管过亿地产，日进百万不是梦。躺着数钱的快乐，赶快来体验。\n\n· 遇见形形色色的租客\n在这个温馨的社区中，你不会感到孤单。 你是租客们的房东，也是他们的朋友。 在琐碎的生活中，你可以和租客交流分享他们的生活碎片。\n\n· 解锁各式各样的房型\n选择困难症？不存在的。不同风格的公寓别墅，丰富的房型随你解锁。随心所欲为你的租客提供舒适的居住环境。\n\n· 探索丰富多彩的地图\n你喜欢轻松舒适的海滨小镇还是夜生活丰富的时尚之都不夜城呢？这里的每张地图都有自己的特色和主题，你可以在不同的地图体验完全不同的生活方式。\n\n· 打造专属于你的家\n每个人都需要自己的私人空间，我们为房东开辟了专门的私人区域，独立的花园和宽敞的房间以及可以完全自定义的装修选择。你家的样子由你决定。",
+   "release_notes": "史诗级上新，开启全新房东生活！\n\n【全新地图】\n全新场景[花间小镇]正式开放！解锁更多公寓与店铺，探索全新的城市风光，开启你的下一站经营之旅！\n\n【全新系统】\n房东手机系统上线，新增邮件及玩家起名功能。\n租客养成系统全面升级，新增趣味互动事件，解锁更多租客故事！\n\n【全新家具】\n[哥特古堡]主题家具重磅登场！神秘与浪漫交织，打造属于你的梦幻古堡！\n\n【全新竞赛】\n[挥金如土个人赛]：会赚钱是本事，会花钱也是实力！\n[名满天下房东赛]：与其他房东同台竞技，争夺属于你的房东荣誉！\n\n【精彩活动】\n上线限时庆典即将开启，丰厚奖励等你来拿！\n全新拼图活动陆续开放，更多限定家具与服装等你收集！\n\n【体验优化】\n优化拼图、大富翁及竞赛活动体验。\n优化部分游戏界面及交互表现。\n修复已知问题，提升游戏体验。",
+   "file_size_bytes": 1796005888,
+   "min_os": "15.0",
+   "version": "3.8.45",
+   "release_date": "2022-10-27",
+   "rating": 4.73606,
+   "rating_count": 57347,
+   "price": "免费",
+   "advisory": "9+",
+   "url": "https://apps.apple.com/cn/app/%E6%88%BF%E4%B8%9C%E6%A8%A1%E6%8B%9F%E5%99%A8/id6443746197?uo=4",
+   "fetched_at": "2026-12-17T12:11:19+08:00"
+  },
+  "生存33天": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "生存33天",
+   "country": "cn",
+   "track_id": 6754961990,
+   "seller": "Guangzhou Longchang Network Technology Co.,Ltd",
+   "genres": [
+    "游戏",
+    "卡牌",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/a3/3f/36a33f16-35bf-5b91-6242-4c65d7d5f4d8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/88/65/5888659a-528b-4cbb-0159-7d91d0d5397e/_U9996_U56fe.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/d3/d5/58d3d55c-8917-9a3e-f89a-b3835a6d4b1d/_U641c.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/43/57/7f4357f4-f579-890c-faf6-1abffdb921e4/_U6253.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/0d/6c/770d6c72-83be-3e59-c0d0-a8d81233b0ee/_U64a4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d8/2c/71d82c6f-fe30-5440-729d-2bea86b20885/_U5e87_U62a4_U6240.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/ee/69/feee69bb-36f1-fe43-b12f-b2fd49401204/_U9996_U56fe_U2014_U20142732x2048_U6a2a_U5c4f.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/06/65/710665ff-75b5-1c96-5dc6-2a197c23dfc6/2732x2048-_U641c.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/f6/60/ebf66046-0bbc-920c-12f7-6ecd2bf2c4c8/2732x2048-_U6253.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/49/0c/50490cf2-f25f-b8e0-ad76-54a2c81159c3/2732x2048-_U64a4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/b8/95/83b8953e-01ac-fdc4-a1ea-d7ca607b8770/2732x2048-_U5e87_U62a4_U6240.png/626x1112bb.jpg"
+   ],
+   "description": "流浪地球齐启航，和大哥一起游太空！成龙代言《生存33天》，携手《流浪地球》漫画重磅联动——行星发动机轰鸣启动，限定幸存者皮肤、联动战机同步上线！全新太空版本，和大哥一起搜物资、打丧尸，集齐火种重启行星发动机，守护终极庇护所！\n\n“流浪地球”主题服限时上线，全新福利大放送：\n\n——上线领传说输出“警长”和神话输出“爱达”，末日开局不用愁\n——首充额外加赠“赛博剑圣”，为你的生存保驾护航\n——充值继承领宝箱，钞票、代金券领不停，更有指挥官皮肤、超级基因大奖等你来抽\n\n生存33天是一款高自由度的末日生存“搜打撤”手游，玩家需要扮演幸存者领袖，在丧尸横行的末日中拯救幸存者、探索废墟、组建联盟，让人类文明再次伟大。\n\n【末日降临，重建人类最后的希望】\n未来世界，未知病毒席卷全球。神秘迷雾笼罩大地，生态崩坏，变异怪物肆虐。作为幸存者领袖，你将在绝望中建立庇护所，探索危机四伏的废土，重建最后的希望。\n\n【物资搜索，食物装备全都要】\n资源是生存的唯一货币！你必须深入废墟与迷雾中搜寻每一份食物、弹药与关键零件。每一次探索都是与时间的赛跑，下一份物资，可能就是活下去的希望。\n\n【尸潮来袭，用火力杀出生路】\n丧尸永不停息，它们成群袭来。从街头游荡的感染者到恐怖的变异怪物，你必须依托地形，运用手中一切武器与策略，构筑防线，且战且退。是隐匿潜行，还是火力覆盖？每一次交锋，都是为了明天。\n\n【自由探索，挑战极限环境】\n穿越现代城市荒芜区：废弃医院、破旧高铁……在多样地形中搜集稀缺资源，迎战嗜血丧尸，解锁隐藏的末日真相。每一步探索都关乎生死存亡！\n\n【组建小队，制定生存策略】\n招募各怀绝技的幸存者，巧妙搭配角色技能，制定专属战斗方案。直面巨型丧尸首领，用智慧与勇气突破绝境！\n\n【联系我们】\n微信公众号：生存33天官方手游\nTap社区：生存33天",
+   "release_notes": "【全新赛季】废土争霸\n废土争霸全新赛季重磅开启！同日进行新分组匹配，全新对手、全新格局，末日争霸再启新篇！\n\n※恒星发动机：废土第二赛季全新养成系统登场！打造发动机部件，强化全队属性；恒星发动机运转，解锁全队技能！\n\n【全新联动】流浪地球\n流浪地球×末日联动，特色联名通服活动震撼来袭！\n\n1.太空寻宝：至臻皮肤限时返场，错过再等一年，手慢无！\n2.累充回馈：累充达标即领奖，指挥官专属皮肤等你带回家~\n3.文明火种：野外寻觅传送门，协助战机击退强敌，集齐字卡赢大奖！\n4.领航竞速：癞子牌机制回归！4人同步竞速出牌，3局冲线登顶瓜分大奖！\n5.行星环游：全新太空大富翁返场，共收集能量精矿齐赴地下城！\n6.签到补给：每日签到轻松领，流浪地球系列藏品收入囊中！\n\n【玩法优化】花园战争\n花园战争玩法表现全面优化，战斗体验更流畅！",
+   "file_size_bytes": 3102028800,
+   "min_os": "13.0",
+   "version": "2.0.24",
+   "release_date": "2026-01-01",
+   "rating": 4.74123,
+   "rating_count": 27631,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E7%94%9F%E5%AD%9833%E5%A4%A9/id6754961990?uo=4",
+   "fetched_at": "2026-12-17T12:11:21+08:00"
+  },
+  "菜得抠脚": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:25+08:00"
+  },
+  "真消不过你": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:29+08:00"
+  },
+  "战地王牌特工": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:33+08:00"
+  },
+  "开心找不停": {
+   "matched": false,
+   "fetched_at": "2026-12-17T12:11:37+08:00"
+  },
+  "Tether Up! - ロープで登る協力ゲーム": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Tether Up! - ロープで登る協力ゲーム",
+   "country": "us",
+   "track_id": 6814103261,
+   "seller": "IBUKI YOSHIDA",
+   "genres": [
+    "Games",
+    "Family",
+    "Adventure"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/a4/c8/88a4c800-baa9-c1f3-b3e3-1811b368d812/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/93/d3/6293d319-b777-c5ce-e58a-93e181e4439e/_U30b7_U30e7_Uff08_U30b9_U30de_U30db_Uff09_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc__U00286_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/04/4f/e3044f92-24bc-c690-5303-ffd2df7ee59c/_U30b7_U30e7_Uff08_U30b9_U30de_U30db_Uff09_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc__U00285_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/41/32/b341328a-4f76-4d3e-4970-1550adcceb78/_U30b7_U30e7_Uff08_U30b9_U30de_U30db_Uff09_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc_U306e_U30b3_U30d2_U309a_U30fc__U00283_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/f7/d7/ecf7d703-8258-9d77-6ae9-3ab461e02c34/_U30a2_U30d5_U309a_U30ea_U30b9_U30af_U30b7_U30e7_U0028ipad_U0029__U00284_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/fd/95/0cfd955e-8149-3692-e1f2-8bdd97ca7224/_U30a2_U30d5_U309a_U30ea_U30b9_U30af_U30b7_U30e7_U0028ipad_U0029__U00281_U0029.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/bb/6d/6fbb6d19-b223-cae5-9962-c9847b188946/_U30a2_U30d5_U309a_U30ea_U30b9_U30af_U30b7_U30e7_U0028ipad_U0029__U00282_U0029.png/626x1112bb.jpg"
+   ],
+   "description": "一本のロープで、ふたりはつながっている。\n\n「Tether Up!」は、相棒とロープで結ばれたまま、どこまでも高く登り続ける協力クライムアクションです。ステージの切り替えも、チェックポイントも、決められたゴールもありません。あるのは、足場と、風と、綱の向こう側にいるもうひとりだけ。\n\n◆ ロープが、味方にも敵にもなる\nロープはたるんでいる間は自由。でも、ピンと張った瞬間、相棒の重さも勢いもそのまま自分に伝わります。先に跳びすぎれば引き戻され、息が合えば届かなかった足場にも手が届く。引っぱるか、待つか、跳ぶか。そのたった一瞬の判断が、ふたりの高度を決めます。\n\n◆ 落ちても、終わらない\n何十メートル落ちても大丈夫。足場につかまり直して、また登ればいいだけです。途切れるのは、ふたりそろって谷底まで落ちたときだけ。だから何度でも笑って、何度でもやり直せます。\n\n◆ 空の色が、進んだ距離を教えてくれる\n渓谷、風の庭、雲上の遺跡、黄金の空へ。背景は登るほどに移り変わり、ロードも待ち時間もなく景色だけが変わっていきます。100mごとの到達表示が、静かに背中を押してくれます。\n\n◆ 10種類以上の仕掛けが待っている\n動く床、昇降リフト、ジャンプ台、崩れる足場、氷の床、沈む床、消える床、横風。さらにふたりでないと越えられない協力ギミックも。シーソーは重心で傾き、スイッチ橋はふたつのスイッチでつながり、回転床は40秒かけて一回転し、風の谷は10秒周期で吹き荒れます。同じ登り方は、二度とできません。\n\n◆ 相手は、世界のどこかの誰か\nオンラインならランダムマッチで見知らぬ相棒と、フレンド招待やパーティーコードなら友だちと。言葉は交わせなくても、ロープの引っぱり方だけで気持ちは伝わります。最高到達点はランキングに記録され、世界中の挑戦者と並びます。\n\n◆ まずは、ひとりで\n「一人テスト」なら、相棒なしで操作とギミックをじっくり練習できます。記録はオンラインとは別に保存されるので、気兼ねなく何度でも。\n\n■ 遊び方\n\n1. 画面の左側を好きな位置からドラッグして、左右に移動します。\n2. 画面の右側をタップしてジャンプ。スティックは触れている間だけ現れるので、画面をふさぎません。\n3. 右側を長押しすると、ロープを引き寄せられます（オンライン協力プレイ）。\n4. 足場に着地したら踏ん張って、相棒を引き上げましょう。空中では左右に振って足場へ戻れます。\n5. 高度は、ふたりのうち低いほうの足元で計測します。置いていかず、置いていかれず。\n6. 出発地点より45m下の谷底へふたりとも落ちると挑戦終了。結果を確認して、0mからもう一度。\n\nさあ、綱を結んで。行けるところまで、いっしょに。\n\n※サブスクリプションに関する規約は、以下のリンクをご参照ください。\nプライバシーポリシー：https://docs.google.com/document/d/1V4TKKgMDuiKV10nt33OYDSLpaeuARBPib4Rui06CnqM/preview\n利用規約 : https://docs.google.com/document/d/1bU2F59puS6ByM1uHiQdauddibmk4mdIzz7mKgFWEeBA/preview",
+   "release_notes": "軽微な修正をしました",
+   "file_size_bytes": 38438912,
+   "min_os": "17.6",
+   "version": "1.0.9",
+   "release_date": "2026-09-21",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "Free",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/us/app/tether-up-%E3%83%AD%E3%83%BC%E3%83%97%E3%81%A7%E7%99%BB%E3%82%8B%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0/id6814103261?uo=4",
+   "fetched_at": "2026-12-17T12:11:40+08:00"
+  },
+  "我的安吉拉2": {
+   "matched": true,
+   "match_score": 0.95,
+   "match_name": "我的安吉拉",
+   "country": "cn",
+   "track_id": 1643581545,
+   "seller": "Outfit7 Network Technology Co., Ltd",
+   "genres": [
+    "游戏",
+    "娱乐",
+    "模拟",
+    "家庭聚会"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/de/5e/19de5e10-d49c-b5ba-dedb-a3a112be21a7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/1e/74/f21e740e-bc2b-d1a3-aa9c-615df9cd435f/screenshot_iphone_large_zh-Hans_13347308555694957749.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/cd/8f/91cd8f20-d7cd-c1f6-5504-57dcb6b50037/screenshot_iphone_large_zh-Hans_21194338928092220066.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/91/9b/5b919b38-ad9d-fea2-1197-da0b2a03bfba/screenshot_iphone_large_zh-Hans_312768394343333156523.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/36/be/c936be11-d276-8da6-f583-9df70a412547/screenshot_iphone_large_zh-Hans_42760313714067308010.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/73/7f/b2737f8a-96e4-6e10-9306-78b6fd32a5ea/screenshot_iphone_large_zh-Hans_517145665966605813339.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/77/94/5a77945d-8e54-56fc-9932-8054a1274d6c/screenshot_iphone_large_zh-Hans_614451726037256368403.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/a0/790ba058-cff8-2102-a645-c746bcdd8e73/screenshot_iphone_large_zh-Hans_77347402463211815617.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/13/18/9d13181d-7334-dbf5-6f34-ccd844218fc5/screenshot_iphone_large_zh-Hans_89297582328978238809.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/cc/dd/69ccdd74-45f7-1605-0eec-ef9bd76ae9be/screenshot_ipad_zh-Hans_115834725445246692332.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/05/48/b105486e-0662-a12e-1049-8b7958899d87/screenshot_ipad_zh-Hans_212747619907421864658.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/02/2d/45022dd2-2882-de85-997f-6f85f90f1d9b/screenshot_ipad_zh-Hans_36288163174819050549.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/5e/a4/3c5ea4ac-2010-9c04-7d48-5cc4b6491bfa/screenshot_ipad_zh-Hans_48561356825623215584.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/a5/ce/fda5cee2-c297-b471-d1da-b18702f317e2/screenshot_ipad_zh-Hans_516689588594033209210.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/a8/a0/7da8a009-9a38-5a8d-afa1-e0dc9de16641/screenshot_ipad_zh-Hans_612735563385530928495.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/0f/de/580fde27-3723-b985-431e-150029897641/screenshot_ipad_zh-Hans_77080480956821323377.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/b1/bf/99b1bffe-ba17-a55b-7a9d-70612f868791/screenshot_ipad_zh-Hans_816770671618873143115.jpg/626x1112bb.jpg"
+   ],
+   "description": "欢迎来到《我的安吉拉》绚丽的世界！领养专属于你的虚拟宠物安吉拉，为她带来奇妙精彩的一生！你要悉心呵护她，帮她从猫咪宝宝成长为猫咪美女哦！为安吉拉穿戴上最新潮、最可爱的时装和服饰，还要为她配上最令人惊艳的发型。把她的家装饰的漂漂亮亮，还有别忘了喂她好吃的哦！你可以和她一起玩游戏，收集超酷的贴纸来和你的好友们相互出售，无穷的乐趣正在等着你。让安吉拉成为专属于你的超级巨星吧！\n\n1.抚养你的安吉拉长大：\n领养超萌的安吉拉宝宝，帮她成长为一只时尚的都市猫咪美女吧。从刷牙到逛街买衣服 – 她是完全属于你的！\n2.挥洒你的创意：\n你有着超凡魅力，那么也给安吉拉绚丽的生活吧！通过超多不同的方式升级并个性化她的小窝和衣橱。让一切都跟你向往的一样！\n3.玩变装：\n纵情装扮安吉拉，让你充分挥洒你对于时尚的超凡观感；用最新潮的时装和配饰为安吉拉好好打扮一番，并为她化妆来搭配服饰。\n4.选择她的住处：\n为安吉拉的家挑选你最喜爱的地点，你有超多选择，还能定制从她家超棒的露台上能欣赏到的美景。\n5.玩游戏：\n发现并畅玩炫酷的全新迷你游戏！ \n6.收集贴纸：\n寻找并收集数百张虚拟贴纸，每张都印有安吉拉的全新靓照，收藏到专属于你的超级特别专辑里吧。你甚至还能跟其他玩家相互出售贴纸来完成整本专辑。\n7.获得专享服装：\n收集特殊贴纸并解锁全新专享服装，让穿着它们的安吉拉闪耀动人光芒。\n8.同安吉拉一起玩：\n安吉拉有着真人般的情感，所以要好好待她！在屏幕上与她互动，看她如何回应你。你可以跟她说话，唱歌给她听，她会重复你说的每一句话哦！\n\n玩家帮助她在 3D 世界中进行日常活动，让她每天快乐又忙碌。\n- 时尚的彩妆\n- 精美的服装\n- 超级甜蜜的活动\n- 特别贴纸簿\n\n她能与人互动。她可以自定义。她风趣好玩。她一直渴望着结交新朋友。\n\n《我的汤姆猫》、《我的汤姆猫2》和《汤姆猫总动员》的原创团队为你带来正在冉冉升起的宠物新星。\n\n本应用包含：\n- Outfit7 产品推广与广告；\n- 将客户引导至 Outfit7 网站和其他应用程序的链接；\n- 鼓励用户再次使用应用的个性化内容；\n- 集成 YouTube，方便用户观看 Outfit7 动画角色的视频；\n- 进行应用内购买的选项；\n- 使用虚拟货币购买物品（有不同价格），具体取决于玩家的进度；\n- 不花费真钱进行任何应用内购买，访问应用所有功能的替代选项。\n\n\n使用条款：https://talkingtomandfriends.cn/eula-o7-networktech/zh\n欧洲经济区隐私政策：https://talkingtomandfriends.cn/o7-networktech-privacypolicy/zh\n客户支持：support@outfit7networktech.com",
+   "release_notes": "几处缺陷修复和小游戏改进。",
+   "file_size_bytes": 281272320,
+   "min_os": "15.0",
+   "version": "26.6.2",
+   "release_date": "2022-11-09",
+   "rating": 4.4551,
+   "rating_count": 40231,
+   "price": "免费",
+   "advisory": "4+",
+   "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E5%AE%89%E5%90%89%E6%8B%89/id1643581545?uo=4",
+   "fetched_at": "2026-12-17T12:11:42+08:00"
   }
  }
 }
