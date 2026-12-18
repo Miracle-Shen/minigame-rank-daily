@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:13:38+08:00",
+ "updated_at": "2026-12-18T12:12:56+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -11856,6 +11856,244 @@
    "advisory": "4+",
    "url": "https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E5%AE%89%E5%90%89%E6%8B%89/id1643581545?uo=4",
    "fetched_at": "2026-12-17T12:11:42+08:00"
+  },
+  "我要离开这": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:11:46+08:00"
+  },
+  "家园最后防线": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:11:50+08:00"
+  },
+  "追逐卡蕾多": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:11:54+08:00"
+  },
+  "未逢敌手": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:11:57+08:00"
+  },
+  "脑洞组装厂": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:01+08:00"
+  },
+  "Light Wars AR: Laser Tag Party": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Light Wars AR: Laser Tag Party",
+   "country": "us",
+   "track_id": 6508168951,
+   "seller": "Sunbird Creative Labs LLC",
+   "genres": [
+    "Games",
+    "Family",
+    "Entertainment",
+    "Action"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a9/b5/2ca9b589-c52b-564d-36d1-ac14ee73d576/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/8b/17/ff8b1734-53e2-e8f6-faad-e60a8bbbc362/01_squad_match.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/52/c6/0552c67e-1a52-361d-5bfd-3b8f6cb25661/02_squad_room.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/29/ed/2629ed04-7015-0fcf-43a0-6368e8eeb06d/03_drones.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/6f/19/826f1914-b4a6-d780-4ead-21f8ec453666/04_tag_card.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/9b/86/549b8692-fe23-99d0-c0c8-8e88e5494bca/05_podium.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/09/a8/b409a866-c6c9-7092-fe87-77aed6e8f8e4/06_boss.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/e4/84/33e484d4-d1f7-b39f-7c39-42bb4a29e103/07_grenade.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2f/79/5d2f7992-0166-5e41-2fdb-28346e37a6fd/08_gunsmith.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/9e/f0/d39ef03a-3084-e311-e71d-da6a1d2f2cab/09_supply_drop.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/2e/91/952e91fc-9ed6-8af7-e2d9-2b53e4e63b43/01_squad_match.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/3d/f4/f13df425-064b-ca1d-711d-2465cf7191cf/02_squad_room.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/4f/fb/b64ffb03-807c-82f5-46bf-47e969f5e343/03_drones.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/f6/4d/3ef64de8-8fab-dbc5-2980-67f3bf71acef/04_tag_card.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/63/95/c5639514-f639-3487-3ed1-1b41a66c187c/05_podium.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/4a/a6/2e4aa67b-497a-4b95-d8d5-bb58e5da8aed/06_boss.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/1b/85/3b1b852d-2b8c-1e81-a416-17a7856f8c7e/07_grenade.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/24/fd/dd24fd92-c404-cd9c-db79-39c78327c689/08_gunsmith.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/67/20/4d6720a1-7c47-cfeb-a474-feeea48ffd0b/09_supply_drop.png/626x1112bb.jpg"
+   ],
+   "description": "Light Wars AR: Transform Any Space into a Laser Tag Arena!\n\nTurn your living room, backyard, or park into a thrilling augmented reality (AR) laser tag battlefield with Light Wars AR! No clunky headsets or extra equipment needed – just your phone or tablet and your friends. This immersive AR party game brings the excitement of laser tag right to you, perfect for family game nights, birthday parties, or spontaneous fun with friends.\n\n---\n\nPersonalized Loadouts & Power-Ups:\nChoose your gear before the match, equip or unequip power-ups, and create your own battle strategy.\n\nRewarding Progression:\nEarn loot boxes when you rank up or log in daily. Each box comes in one of four rarities with unique rewards to enhance your game.\n\nSeamless Online Multiplayer;\nEach match gets its own private server room, so you can join friends instantly from anywhere — internet connection required.\n\nHigh-Tech AR Battles:\nYour phone becomes your blaster, with faster camera response and smoother 3D rendering for the most immersive experience yet.\n\nShow Off Your Skills:\nYour rank now appears next to your username on the leaderboard for all to see. Online leader board updates in real time on lightwarsar.com/leaderboard\n\nTactical Power-Ups:\nDeploy strategic tools like the new Cooldown Device to instantly cool your blaster, or use a Flash Bang to disrupt opponents.\n\nGame-modes:\nFree-for-all with up to 4 players and the last one standing wins! Or battle with your team and add up to 6 players! No friends yet? Play solo vs drones!\n\n---\n\n\nLight Wars AR is one of the coolest party games you could play when you have your friends over. This is the type of game that makes you move and might as well be your exercise. Enjoy :D",
+   "release_notes": "• More reliable connections to our servers.\n• Clearer messages when servers are busy or your phone can't be verified.\n• Bug fixes and performance improvements.",
+   "file_size_bytes": 545223680,
+   "min_os": "18.0",
+   "version": "8.0.1",
+   "release_date": "2024-07-14",
+   "rating": 4.72842,
+   "rating_count": 1193,
+   "price": "Free",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6508168951?uo=4",
+   "fetched_at": "2026-12-18T12:12:04+08:00"
+  },
+  "修仙王朝模拟器": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:08+08:00"
+  },
+  "我的心愿农场": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:12+08:00"
+  },
+  "雨のちハレ女": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:15+08:00"
+  },
+  "闲来玩一局": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:19+08:00"
+  },
+  "荣耀战将": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:23+08:00"
+  },
+  "掌上谈兵": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "掌上谈兵",
+   "country": "cn",
+   "track_id": 6768650035,
+   "seller": "Zhengzhou Linfan Network Technology Co., Ltd",
+   "genres": [
+    "游戏",
+    "策略",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/34/b6/c934b6e0-a862-9c76-2d53-87196639f88b/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/32/73/2c32738c-fb59-dfc7-915a-35a167a097a7/_U4e09_U56fd5_U56fe1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/82/01/6d820169-2cca-08f3-f17f-d2a8cb2f367c/_U4e09_U56fd_U4e94_U56fe3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/d1/60/36d16097-c6b0-c80a-4273-ac0264004f7e/_U4e09_U56fd_U4e94_U56fe2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/e2/41/64e24107-8341-11e2-bed8-42d3ebf90c48/_U4e09_U56fd_U4e94_U56fe5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/f8/40/a3f840b9-4aab-b3b8-ac68-bc82d540c8f9/_U4e09_U56fd_U4e94_U56fe4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/b3/1f/4ab31f93-ebd9-65b7-7352-b1a73dd5df31/_U4e09_U56fd5_U56fe1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/15/75/b9157565-4f40-89d0-3cf4-e935e9b3a5d9/_U4e09_U56fd_U4e94_U56fe3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/44/b1/8c44b1dc-ba7d-7dd2-d832-2ec74ede780b/_U4e09_U56fd_U4e94_U56fe4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/8e/5d/1b8e5d47-41f3-0097-d2af-0345d5ffcc75/_U4e09_U56fd_U4e94_U56fe2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/54/7d/78547d11-588e-4725-fe3d-c11e5198d03d/_U4e09_U56fd_U4e94_U56fe5.jpg/626x1112bb.jpg"
+   ],
+   "description": "《掌上谈兵》是一款全新的三国卡牌手游！玩家将作为出身于三国乱世的主公，在游戏内收集三国名将，推进关卡、收复城池，体验武将养成和推图的乐趣。玩家可以养成名将，体验打造强力武将军团的快感，同时也能体验三国知名的战场副本，赤壁之战等战力副本校验玩家成长，逐鹿中原，问鼎天下！上线送千抽，福利全拉满！",
+   "release_notes": "修复 一些问题",
+   "file_size_bytes": 383808512,
+   "min_os": "13.0",
+   "version": "1.0.6",
+   "release_date": "2026-06-08",
+   "rating": 4.3148,
+   "rating_count": 54,
+   "price": "免费",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/cn/app/%E6%8E%8C%E4%B8%8A%E8%B0%88%E5%85%B5/id6768650035?uo=4",
+   "fetched_at": "2026-12-18T12:12:25+08:00"
+  },
+  "全民打恐龙": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:29+08:00"
+  },
+  "Sausage Smash": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Sausage Smash",
+   "country": "us",
+   "track_id": 6845876443,
+   "seller": "Hiroto Koshida",
+   "genres": [
+    "Games",
+    "Sports",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/23/cb/9523cb98-c02e-c615-62c0-08db58f9d6c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/05/d9/3405d90c-9d3e-4c23-289b-6a1aec39cd9d/iphone_1match.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/36/12/ca361248-cd95-d021-2ee1-f2e64b4ac0a6/iphone_2home.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/62/d8/1f62d888-8872-a00c-eb3d-87ba9dd4509c/iphone_3chara.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/5f/a7/bd5fa7c0-94c4-c28e-c8db-b2cc3b3308d9/iphone_4gacha.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/ef/8e/6def8ed5-094d-23da-592f-ceeac3ccde6d/ipad_1match.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/99/2b/5b992bab-bf8f-6919-bb79-7665ee638f00/ipad_2home.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/a0/81/eea0819b-2262-4819-b454-d51395983ad4/ipad_3chara.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/c7/5c/7fc75c4f-4c34-cf5b-1943-bff0ec1d9f22/ipad_4gacha.jpg/626x1112bb.jpg"
+   ],
+   "description": "ソーセージがラケットを振る、本格バドミントンゲーム。\nアプリを開いて数秒で試合が始まります。\n\n■ すぐ遊べる\nログインも登録もいりません。開いたらすぐコートへ。\n\n■ 本格的な打ち合い\nスマッシュ、ドロップ、クリア、ヘアピン。打つタイミングと位置で球が変わります。\n\n■ ひとりでも、みんなでも\n・CPU戦：電波がなくても遊べます\n・オンライン対戦：世界中のプレイヤーとレート戦\n・フレンドと対戦、クランで交流\n\n■ 集めて、着せ替え\nキャラクター、ラケット、シューズ、被り物を集めて、自分だけのソーセージに。\n\n■ ブラウザ版のデータを引き継げます\nsausagesmash.com で遊んでいたデータを、アプリに移せます。\n\n【アプリ内課金について】\n基本プレイは無料です。ゲーム内通貨「ジェム」と、バトルパスのアップグレードを購入できます。ガチャの確率はゲーム内の「ガチャの確率」で確認できます。",
+   "release_notes": "・クリスマスイベント（12/19〜12/26）：毎日ゲームに来るだけでプレゼント。対戦で雪の結晶を集めるとコイン・ジェム・称号がもらえます。シューズとガットのクリスマスセールも。\n・衣装ガチャ：好きなキャラを選んで引けるガチャを追加しました。確率はガチャの画面の「くわしく」で見られます。\n・ランチボックス：対人戦でポイントをためると、ごほうびの箱がもらえます。\n・通信が切れた試合の勝ち負けとレートの表示を、サーバーで決まった結果に合わせるようにしました。\n・そのほかの不具合を修正しました。",
+   "file_size_bytes": 87624704,
+   "min_os": "16.0",
+   "version": "1.0.4",
+   "release_date": "2026-12-13",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/sausage-smash/id6845876443?uo=4",
+   "fetched_at": "2026-12-18T12:12:32+08:00"
+  },
+  "ブラッドオース -宿命の刃-": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:35+08:00"
+  },
+  "今天打怪没": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:39+08:00"
+  },
+  "解局达人": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:43+08:00"
+  },
+  "超级火柴人战": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:47+08:00"
+  },
+  "收纳整理大全": {
+   "matched": false,
+   "fetched_at": "2026-12-18T12:12:51+08:00"
+  },
+  "FanDuel Casino - Real Money": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "FanDuel Casino - Real Money",
+   "country": "us",
+   "track_id": 1506229470,
+   "seller": "FanDuel Limited",
+   "genres": [
+    "Games",
+    "Casino",
+    "Entertainment",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/1a/e4/5b1ae486-49db-a70e-c0b5-cbf29c5efc92/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/30/9e/c8309eff-3579-72ad-32d9-2f69049a4124/WC-5193_FD_ASO_Welcome_Offer_iPhone_1290x2796_01.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/de/39/e7de39e4-a996-0306-b4e2-cc3b1408aecf/WC-5193_FD_ASO_Welcome_Offer_iPhone_1290x2796_02.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/ea/72/96ea7274-20dd-2599-06e3-e9ea0151bb07/WC-3393_FD-APPLE-CPP-UpdateSlots_1290x2796_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/0c/18/b20c1870-f4fb-aa81-4773-563a29f16531/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/02/2b/98022bb6-98ae-4fa3-3b25-22bc966030a6/03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/b9/d1/8eb9d1d2-ad82-410b-9290-9911a6b4cc4a/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/21/39/2d2139f3-dcf7-60cb-16c8-d64ecbea0c5c/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/b9/19/b4b919fa-720d-e5e0-8b23-68fe9a1d6e85/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/06/e7/3506e72e-3cc1-3e39-57b3-7001af0653b2/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_8.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/d2/ed/73d2edf9-b108-496b-4c05-60bc620e6df2/WC-4929_FD-APPLE-CPP-UpdateSlots_1290x2796_9.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/2b/d8/ec2bd888-fb1e-b0f8-3e95-537239bc71a0/WC-5193_FD_ASO_Welcome_Offer_iPad_2048x2732_01.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/ab/2d/64ab2dd1-29c9-5d4f-6255-b29c297c762b/WC-5193_FD_ASO_Welcome_Offer_iPad_2048x2732_02.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/75/ae/1675ae97-736b-66fb-01e1-26f5d4362b09/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/ef/44/74ef4459-f89c-e96a-c402-38d8b0529986/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/d7/2a/44d72ab9-ddff-5a21-9a8e-ec8da1ec9f8f/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/e1/20/49e12087-555d-ebac-7375-44dc336029db/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/0d/6a/de0d6a18-6610-ae55-8214-10a84641c5df/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_6.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/cc/9f/06cc9f46-7303-c276-acaf-ff1b2b57e42a/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/96/80/9796809e-0d61-d50b-5f22-6f00dd89248d/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_8.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/36/79/b3367914-c1c2-f8c8-750a-8be3f17c5363/WC-4929_FD-APPLE-CPP-UpdateSlots_2048x2732_9.jpg/626x1112bb.jpg"
+   ],
+   "description": "FanDuel Casino is the #1 Rated Online Casino app, where you can play fully regulated online casino games for real money in Michigan, Pennsylvania, New Jersey, and West Virginia. \n\nEnjoy a superior online gaming experience and play all your favorite casino games like slots, blackjack, and video poker just like you would find on the casino floor - anywhere you have a signal! You can enjoy the same convenience, safety, and security you have come to know and expect from FanDuel.  \n \nGetting started at FanDuel Casino is quick and simple: \n• Download the app and create your account (or login with your existing FanDuel account) \n• Make your first deposit \n• Play it Again up to $50 if you're down after your first day! \n• Plus, now new players will get 500 Bonus Spins with their first deposit! \n \nWhy play with FanDuel Casino: \n• We play fair! With 1x Playthrough on EVERY Casino Promo, you can turn your bonus into cash faster. \n• Easy Payments: We offer simple deposits and fast, secure withdrawals \n• Best In Class customer support \n• To spin Reward Machine, your daily FREE chance to win prizes like Bonus Spins and Casino Bonus, including Jackpots of up to $3000! \n \nWhat games are on FanDuel Casino: \n• The top Exclusive slots from popular franchises like Huff N Puff & Samurai 888 \n• Hundreds of other casino favorites: Buffalo, Cash Eruption, Crazy Time & more! \n• America’s #1 Online Live Casino Experience! \n• All of your favorite table games: Blackjack, Roulette, Craps, Video Poker & Baccarat \n• and much, much more! \n \nDownload today for FREE and get in on the action today! \n \nGambling Problem? Call 1-800-GAMBLER. \n21+ and present in NJ, MI, PA or WV. #1 rating based on combined customer rating across top 2 US app stores. #1 online based on GGR data collected as of 09/24. For Play It Again offer: Must not have previously placed any wager on FanDuel Sportsbook, FanDuel Casino, Betfair Casino or Mohegan Sun Casino. Refund amount based on net loss after first 24 hours of play. Refund issued as non-withdrawable Casino site credit that expires 7 days after receipt. For Bonus Spins offer: $10 first deposit req. Bonus issued as non-withdrawable bonus spins that expire 7 days after receipt. Bonus spins are received in increments of 50 and may only be used in the state of first deposit and on select games. Restrictions apply. To see terms for both offers, including eligible games, visit fanduel.com/casino.",
+   "release_notes": "Refilled Reward Machine, fixed bugs, improved app performance.",
+   "file_size_bytes": 200005632,
+   "min_os": "15.1",
+   "version": "2.138.2",
+   "release_date": "2020-06-23",
+   "rating": 4.7702,
+   "rating_count": 214252,
+   "price": "Free",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/us/app/fanduel-casino-real-money/id1506229470?uo=4",
+   "fetched_at": "2026-12-18T12:12:54+08:00"
   }
  }
 }

@@ -1,0 +1,314 @@
+{
+ "schema_version": 1,
+ "name": "房东模拟器",
+ "updated_at": "2026-12-18",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shimmer Games Co., Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6443746197"
+  },
+  "first_seen": "2026-12-16",
+  "appearances": 2,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D（手绘剖面 + 卡通立绘）",
+  "art_style": "暖色系手绘卡通，公寓楼剖面构图，Q 版租客立绘与写实家具混搭",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 3,
+   "physics": 1,
+   "logic": 4,
+   "data": 5,
+   "server": 4,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "微光互动招聘以 Unity3D 客户端为主（U3D 客户端主程 / 中高级 Unity3D 客户端开发 / Unity RPG 岗位），未见 Cocos 岗；本作以 2D 剖面楼栋 + 长线活动系统为主，属成熟引擎上搭自有框架",
+   "art": "iOS 包体 1.796GB（安卓 646.98MB），四年累积多套房型/地块（单身公寓→成双公寓→别墅区→不夜城→花间小镇）、数百件家具皮肤、数十类租客立绘与限定主题，是典型的长线内容资产堆积",
+   "anim": "租客在房间/餐厅/快递摊之间有小走位与情绪图标，家具与活动有常规 Tween/序列帧，但无骨骼级精细动画",
+   "physics": "纯 UI 点击与数值结算，无物理引擎需求",
+   "logic": "多系统耦合：租客职业/作息 × 房间家具要求 × 商铺配套（容量/货品/效率）→ 满意度，再叠装修、繁荣度、招募、解约、竞赛与拼图活动",
+   "data": "五条以上并行：租客等级（小红花）、家具与房间等级、商铺三轴升级（排队容量/货品/效率）、繁荣度、钻石/金币双货币，外加周赛与限时活动",
+   "server": "长线联网手游：账号云存档、全服排行（名满天下房东赛）、限时活动与版本热更；非实时对战",
+   "audio": "有定制 BGM 与收租/点击/装修音效，量级常规，未到全语音配置"
+  },
+  "asset_notes": "素材几乎全是 2D 手绘：楼栋剖面底图 + 家具切片 + 租客立绘（含表情/服装/宠物）+ 商铺与地图背景。单品画幅小但数量极多，成本在「量」不在「技」；AI 生图可打底但风格一致性仍需美术统稿，1.8GB 说明直接照搬资产库不现实。",
+  "notes": "2022-10-27 上线、版本 3.8.45、4.74 分 57,347 条评价（iOS 国区），2023 年起出海（韩 Top1 / 日 Top2 / 美 Top15），是国内长线模拟经营的代表样本。引擎按公司招聘栈推定为 Unity（inferred），实际是否自研或用了第三方经营框架未获官方说明。",
+  "cost_score": 3.5,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "玩家继承一栋公寓当房东：点招募牌筛选租客（看职业、租金上限与家具要求）→ 装修房间、按职业作息配置餐厅/快递摊/洗衣房/健身房等商铺 → 定时收租 → 用租金解锁更多房间、地块与更高档房型，城市从单身公寓扩到别墅区与不夜城。",
+  "highlights": [
+   "剖面公寓的「活人感」：上班族固定钟点去餐厅、家里蹲高频取快递、模特挑装修，租客按作息真实走动，需求被满足时头顶冒出满意图标，像在看一栋自己养起来的楼",
+   "收租瞬间的金币跳字与大额入账，配合「挥金如土个人赛 / 名满天下房东赛」的周排行，把攒钱升级接到全服比较上",
+   "抽到高租金上限的明星租客（如 1600/小时、带斗牛犬、要求高级料理店与高规格家具）并一次性配齐配套，单房收益跃迁的匹配成就感",
+   "装修与家具升级立刻改变房间外观，玩家能肉眼看到钱变成了更好看的公寓，投入—反馈几乎零延迟"
+  ],
+  "innovations": [
+   "把单店经营扩成「整栋剖面公寓 + 多职业租客作息」的社区模拟：租客的生活动线反过来决定玩家该配哪些商铺，形成需求—配套的双向匹配",
+   "租客不是卡牌而是「带租金上限与设施要求的人」，招募前的性价比判断（租金上限 vs 装修成本）成为独有决策层"
+  ],
+  "target_user": "25-40 岁偏泛休闲/女性用户，喜欢布置、收集与低压力看数字增长，通勤、午休与睡前碎片时间游玩",
+  "monetization": "混合变现：IAP 为主（月卡/年卡、基金、首充、限时礼包、钻石买限定家具），辅以激励视频（加速、离线收益翻倍）；应用商店标注「有广告、授权内购」",
+  "lifecycle": "长线运营：2022-10 上线至今四年仍在更新（新地图花间小镇、哥特古堡主题家具、拼图/大富翁/竞赛活动），靠版本内容与活动排期维持复访"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "核心环（招租→收租→扩楼）本身不复杂，但本作真正的护城河是 1.8GB 的四年手绘内容库 + 长线活动排期，照搬资产量与更新节奏对中小团队不现实；模拟经营在小游戏侧供给也已充足，换皮即撞车。值得拿走的只有「租客职业需求 × 商铺配套」这层匹配——把它从长线游戏压成 7 天活动位才成立。",
+  "suggestions": [
+   "把内容压到 30 张图：1 栋 3 层 9 房、3 类租客、3 种商铺，7 天解锁一栋楼做赛季，不做完整家具自由装修",
+   "租客需求简化为两个标签（作息时段 / 必需设施），只保留「配错就掉满意度→租金打折」这一个冲突源",
+   "题材换成「夜市摊位招租」或「海岛民宿分配」，避开公寓装修红海与既有产品认知",
+   "把竞赛做成每周结算的轻排行（只比本周收租额），奖励发限定装饰而非数值"
+  ],
+  "risks": [
+   "1.8GB 内容量意味着轻量版容易被评「内容太薄」，需把公告口径定为活动玩法而非模拟经营大作",
+   "微信/抖音小游戏侧模拟经营买量成本已高，同类从装修到收租的产品供给密集",
+   "长线活动排期与数值经济需要专门运营，若只做一次性活动位则不存在此问题"
+  ],
+  "effort": "45–60 人日（2 前端 + 1 美术 + 0.5 策划）做 7 天活动位；完整长线版本需百人日级"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户要的是「我养的一栋楼活起来了」的掌控感与窥私感：灶台有人做饭、快递有人排队，叠加收租数字上涨；本作 4.74 分、5.7 万条评价、上线四年仍能冲到 iOS 国区免费榜第 2，说明这不是买量硬撑的一次性体验"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得清（招租客→按需求配设施→收租→开新楼），但爽点高度依赖大量租客故事与家具收集，若砍成 30 张图的活动位，必须保留「租客走动 + 满意/差评」的即时反馈，否则用户会觉得只是个无脑点数字的挂机"
+    },
+    {
+     "lens": "业务",
+     "text": "「租客职业需求 × 商铺配套」是可抽出复用的匹配组件，与自有产品线里若存在的收集/家园/经营位天然贴合，改动量在配置层而非引擎层，一周内能出可玩版本"
+    },
+    {
+     "lens": "业务",
+     "text": "模拟经营类玩家对小游戏里「每日收租 + 解锁新楼」的回访理由需求稳定，现在不占这个位置，用户时间会被同类买量产品吃掉；但必须走轻量活动位而非照搬 1.8GB 内容库，否则投入和运营成本会反噬"
+    }
+   ],
+   "how": [
+    "把「剖面公寓 + 招租 + 收租」做成 7 天赛季活动位：1 栋 3 层 9 房、3 类租客、3 种商铺，入口挂活动页一号位，首周看次日留存与人均参与次数",
+    "单点验证「满意度掉租金」这一冲突：A/B 对照把「配错设施」惩罚从租金 -10% 调到 -30%，观察用户是否会为看广告解锁正确商铺而主动付费/看视频"
+   ],
+   "gain": [
+    "可量化效果：以 30 张图成本换一个活动期的回访钩子，直接看次日留存与广告交互率，不需要拉长线长驻玩法",
+    "可沉淀资产：「租客需求标签 → 设施匹配 → 满意度上下限」匹配组件可复用到其他经营/收集活动，之后换题材只换配置",
+    "省下成本：明确不走 1.8GB 手绘内容库路线，把美术预算压到活动包量级，省掉长期 live-ops 排期人力",
+    "规避风险：提前排除「照抄长线经营」这条重资本路线，也避免团队被同类产品的高流水误导而反复立项讨论"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发与国内发行一体（成都微光互动，海外以 Shimmer Games 自发），代表作长线运营中，无对外代理或联运需求",
+    "其买量素材与活动节奏可公开参考，但无授权合作点；若需要模拟经营合作，转向中小研发团队更现实"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌会员签到盖楼",
+     "how": "把「招租→收租」改成每日签到领一位房客，集齐同一职业房客解锁楼层，楼层数兑换会员积分或优惠券"
+    },
+    {
+     "scene": "电商大促凑单建房",
+     "how": "把餐厅/快递/洗衣等配套设施改成消费额任务，凑齐配套才能解锁下一层，楼层进度对应满减档位"
+    }
+   ]
+  },
+  "summary": "长线内容库不可照搬，匹配组件可拆成活动位"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/61/cd/b561cda0-1a50-a529-e8fc-543c9cecdae8/_U7b80_U4f53_946x2048__U56fe1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/31/d2/3331d2fe-9331-f8b2-da9f-31890904b861/_U7b80_U4f53_946x2048__U56fe2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/89/5a/1e895a62-c504-e5c3-3956-6faae0ec774d/_U7b80_U4f53_946x2048__U56fe3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/a9/c2/3da9c203-9afc-51c8-f5a1-ed31c2df7b52/_U7b80_U4f53_946x2048__U56fe4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/ec/ec/2dececd3-5226-ae31-7f42-eac76e6c7610/_U7b80_U4f53_946x2048__U56fe5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/a7/39/35a73931-6122-0027-ccf5-84f6e7a1ff04/1242x2688bb.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f5/7c/5ff57cf8-5ea6-a6fa-6a6f-72a6f9dc3a85/1242x2688bb__U00281_U0029.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/01/6c/41016c4f-9d1b-39c4-c0e3-98fb2783ee35/_U7b80_U4f53__U5e73_U677f__U56fe1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b9/34/3db93450-c31c-62d8-7295-36e4ee448b26/_U7b80_U4f53__U5e73_U677f__U56fe2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/0a/6a/150a6a5b-30b3-6563-a615-d226d63c7f4c/_U7b80_U4f53__U5e73_U677f__U56fe3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/e7/81/0ae781b0-362c-95bb-3bc3-7d5a7d0adc7b/_U7b80_U4f53__U5e73_U677f__U56fe4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/93/2d/af932d57-c5a2-40a9-0a4c-03fc63154e2e/_U7b80_U4f53__U5e73_U677f__U56fe5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/4f/b3/b74fb3e4-06b0-b547-920c-1c3e907715a1/Screenshot_20251027-190910.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 13"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 国区包体 1,796,005,888 字节（约 1.8GB）、版本 3.8.45、2022-10-27 上线、4.74 分 57,347 条评价、seller 为 Shimmer Games Co., Ltd.",
+   "level": "confirmed"
+  },
+  {
+   "claim": "画面为 2D 手绘剖面公寓 + Q 版租客立绘，非 3D 渲染",
+   "level": "confirmed"
+  },
+  {
+   "claim": "安卓包名 com.shimmergames.tenants、版本 2.8.49、647MB，厂商为成都微光互动信息科技有限公司，备案主办方为广州市友趣科技有限公司",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity（公司招聘以 Unity3D 客户端为主，未见 Cocos 岗；未有官方明文确认本作用引擎）",
+   "level": "inferred"
+  },
+  {
+   "claim": "「国内上线半年流水破亿、海外 iOS 韩 Top1 / 日 Top2 / 美 Top15」出自微光互动招聘页的公司自述，未经第三方独立核实",
+   "level": "inferred"
+  },
+  {
+   "claim": "租客职业作息、商铺升级（排队上限/货品/效率）与满意度影响租金等机制细节来自公开攻略文与商店描述",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/%E6%88%BF%E4%B8%9C%E6%A8%A1%E6%8B%9F%E5%99%A8/id6443746197",
+  "https://www.3839.com/a/134838.htm",
+  "https://www.139y.com/android/504156.html",
+  "https://www.zhipin.com/job_detail/a4d09153800e3d7003d43dS6FlFV.html",
+  "https://www.vkxiazai.com/game/13238.html"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：2D（手绘剖面 + 卡通立绘）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "房东模拟器",
+  "country": "cn",
+  "track_id": 6443746197,
+  "seller": "Shimmer Games Co., Ltd.",
+  "genres": [
+   "游戏",
+   "休闲",
+   "模拟"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/61/cd/b561cda0-1a50-a529-e8fc-543c9cecdae8/_U7b80_U4f53_946x2048__U56fe1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/31/d2/3331d2fe-9331-f8b2-da9f-31890904b861/_U7b80_U4f53_946x2048__U56fe2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/89/5a/1e895a62-c504-e5c3-3956-6faae0ec774d/_U7b80_U4f53_946x2048__U56fe3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/a9/c2/3da9c203-9afc-51c8-f5a1-ed31c2df7b52/_U7b80_U4f53_946x2048__U56fe4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/ec/ec/2dececd3-5226-ae31-7f42-eac76e6c7610/_U7b80_U4f53_946x2048__U56fe5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/a7/39/35a73931-6122-0027-ccf5-84f6e7a1ff04/1242x2688bb.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f5/7c/5ff57cf8-5ea6-a6fa-6a6f-72a6f9dc3a85/1242x2688bb__U00281_U0029.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/01/6c/41016c4f-9d1b-39c4-c0e3-98fb2783ee35/_U7b80_U4f53__U5e73_U677f__U56fe1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b9/34/3db93450-c31c-62d8-7295-36e4ee448b26/_U7b80_U4f53__U5e73_U677f__U56fe2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/0a/6a/150a6a5b-30b3-6563-a615-d226d63c7f4c/_U7b80_U4f53__U5e73_U677f__U56fe3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/e7/81/0ae781b0-362c-95bb-3bc3-7d5a7d0adc7b/_U7b80_U4f53__U5e73_U677f__U56fe4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/93/2d/af932d57-c5a2-40a9-0a4c-03fc63154e2e/_U7b80_U4f53__U5e73_U677f__U56fe5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/4f/b3/b74fb3e4-06b0-b547-920c-1c3e907715a1/Screenshot_20251027-190910.png/626x1112bb.jpg"
+  ],
+  "description": "- 背景介绍\n在外漂泊多年饱受租房困扰的你终于决定回到家乡继承家业当一个靠谱的房东。回到熟悉的海滨小镇，你开始了充满挑战的房东之旅。\n一切挑战都要从单身公寓开始，作为一个有良心的房东，你应该怎么建设你的社区呢？\n\n当然，要成为一个好房东也不是那么简单！\n租客们的要求五花八门。\n面对他们的需求你将如何应对呢？\n满足他们的需求也许会带来意外的惊喜噢！\n\n- 游戏特色：\n· 体验土豪房东的快乐\n模拟土豪房东，掌管过亿地产，日进百万不是梦。躺着数钱的快乐，赶快来体验。\n\n· 遇见形形色色的租客\n在这个温馨的社区中，你不会感到孤单。 你是租客们的房东，也是他们的朋友。 在琐碎的生活中，你可以和租客交流分享他们的生活碎片。\n\n· 解锁各式各样的房型\n选择困难症？不存在的。不同风格的公寓别墅，丰富的房型随你解锁。随心所欲为你的租客提供舒适的居住环境。\n\n· 探索丰富多彩的地图\n你喜欢轻松舒适的海滨小镇还是夜生活丰富的时尚之都不夜城呢？这里的每张地图都有自己的特色和主题，你可以在不同的地图体验完全不同的生活方式。\n\n· 打造专属于你的家\n每个人都需要自己的私人空间，我们为房东开辟了专门的私人区域，独立的花园和宽敞的房间以及可以完全自定义的装修选择。你家的样子由你决定。",
+  "release_notes": "史诗级上新，开启全新房东生活！\n\n【全新地图】\n全新场景[花间小镇]正式开放！解锁更多公寓与店铺，探索全新的城市风光，开启你的下一站经营之旅！\n\n【全新系统】\n房东手机系统上线，新增邮件及玩家起名功能。\n租客养成系统全面升级，新增趣味互动事件，解锁更多租客故事！\n\n【全新家具】\n[哥特古堡]主题家具重磅登场！神秘与浪漫交织，打造属于你的梦幻古堡！\n\n【全新竞赛】\n[挥金如土个人赛]：会赚钱是本事，会花钱也是实力！\n[名满天下房东赛]：与其他房东同台竞技，争夺属于你的房东荣誉！\n\n【精彩活动】\n上线限时庆典即将开启，丰厚奖励等你来拿！\n全新拼图活动陆续开放，更多限定家具与服装等你收集！\n\n【体验优化】\n优化拼图、大富翁及竞赛活动体验。\n优化部分游戏界面及交互表现。\n修复已知问题，提升游戏体验。",
+  "file_size_bytes": 1796005888,
+  "min_os": "15.0",
+  "version": "3.8.45",
+  "release_date": "2022-10-27",
+  "rating": 4.73606,
+  "rating_count": 57347,
+  "price": "免费",
+  "advisory": "9+",
+  "url": "https://apps.apple.com/cn/app/%E6%88%BF%E4%B8%9C%E6%A8%A1%E6%8B%9F%E5%99%A8/id6443746197?uo=4",
+  "fetched_at": "2026-12-17T12:11:19+08:00"
+ },
+ "slug": "房东模拟器_ec386f"
+}
