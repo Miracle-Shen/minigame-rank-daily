@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "name": "Light Wars AR: Laser Tag Party",
+ "updated_at": "2026-12-19",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Sunbird Creative Labs LLC",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜",
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 2,
+   "ios/日区免费榜": 7
+  },
+  "platform_app_ids": {
+   "ios": "6508168951"
+  },
+  "first_seen": "2026-12-17",
+  "appearances": 2,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity + AR Foundation（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D AR（真实空间叠加渲染）",
+  "art_style": "低多边形科幻激光战场，霓虹光束与 HUD 叠加在手机摄像头实景上",
+  "dims": {
+   "engine": 4,
+   "art": 4,
+   "anim": 3,
+   "physics": 4,
+   "logic": 3,
+   "data": 3,
+   "server": 5,
+   "audio": 3
+  },
+  "dim_notes": {
+   "engine": "需在成熟引擎上深度集成 AR 空间追踪与实时多人同步，商店描述强调「摄像头响应更快、3D 渲染更顺」的持续优化，非模板级能力",
+   "art": "iOS 545MB / 安卓 402MB，含多把枪械、无人机、道具、皮肤与霓虹特效，3D 低模但资产量不小",
+   "anim": "射击、受击、道具与开箱动效为常规 3D 动画，无骨骼级高精演出",
+   "physics": "手机即枪口，依赖 AR 空间定位与准星稳定，需反复调追踪阻尼与命中判定手感",
+   "logic": "激光对战规则本身简单（命中扣血、闪光弹、冷却装置、存活获胜），复杂度在多人同步而非规则",
+   "data": "赛前配装 + 四档稀有度战利品箱 + 段位与实时排行榜，属轻养成",
+   "server": "每局独立私有服务器房间、最多 4 人混战或 6 人组队、实时在线排行榜，强联网且需常驻房间与低延迟同步",
+   "audio": "有命中/开火/道具音效与提示音，未提及全语音或定制配乐"
+  },
+  "asset_notes": "3D 低模枪械/无人机/道具 + 粒子光束 + HUD 贴图，全部为自持 3D 资产；战场复用真实空间，不需要大世界地图，成本集中在模型与特效而非关卡美术，但积累两年已成体系。",
+  "notes": "Sunbird Creative Labs LLC 自研自发。iOS 2024-07-14 上线，v8.0.1、545MB、4.73 分 1,193 条评价、17+、免费；安卓包 com.lasertag.lightwars、402MB、4.0 分 145 条、10 万+ 下载。2026-12-17 首次进入监测榜，美区免费 #2、日区免费 #7。玩法是手机摄像头把客厅/后院/公园变成 AR 激光枪战竞技场：赛前配装，单局独立私有房间，4 人混战或最多 6 人组队，也可单人打无人机。引擎无官方说明，按 AR 能力与渲染描述推断 Unity + AR Foundation。",
+  "cost_score": 3.62,
+  "cost_level": "高"
+ },
+ "play": {
+  "core_loop": "举起手机当激光枪：摄像头把客厅、后院或公园变成 AR 战场，玩家真实移动、瞄准对手扣血；赛前在军械库选枪与强化道具（冷却装置、闪光弹），每局进入独立私有房间，4 人混战或最多 6 人组队，最后存活者获胜；赛后升段位、开四档稀有度战利品箱解锁新枪与配装。",
+  "highlights": [
+   "自家客厅叠上霓虹激光和对手，跑动找掩体都是真动作，零硬件就能体验线下激光枪战的体感",
+   "每局独立私有房间，异地朋友输入房间就能开打，6 人组队的社交门槛比传统射击低",
+   "四档稀有度战利品箱开箱出枪械与道具，段位实时显示在排行榜用户名旁，胜负与收集双驱动",
+   "闪光弹与冷却装置让「打不准」变成战术选择，不只拼准度"
+  ],
+  "innovations": [
+   "零硬件的手机 AR 激光枪：不用头显、不用额外枪托，一部手机就是枪，把线下激光枪战压进家庭与公园场景",
+   "把线下派对玩法改成「私有房间 + 异地联机」的在线形态，解决了实体激光枪只能同场玩的人数限制"
+  ],
+  "target_user": "亲子家庭、生日派对与朋友聚会的青少年及年轻家长（17+ 分级），以及爱尝鲜的 AR 体感玩法用户",
+  "monetization": "免费下载 + 内购为主（战利品箱、枪械与道具皮肤），商店描述未提广告，广告不是主要收入",
+  "lifecycle": "长线运营：2024-07 上线两年多迭代到 v8.0.1，靠版本更新维持服务器稳定性与道具池，12-17 首进榜即美区 #2 属节日送礼/聚会场景的脉冲"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "壁垒不在规则而在平台能力：AR 摄像头空间追踪 + 每局独立私有房间的实时同步 + 两年积累的 3D 枪械道具库。小游戏端既没有 AR 空间定位能力，也撑不起这套实时联机基建；抄规则（激光枪战）没有意义，抄技术等于重做一款原生 AR 游戏团队。",
+  "suggestions": [
+   "不碰 AR 与实时联机；要借激光对战的爽点就压成 2D 单人计分靶场（60 秒打靶 + combo 充能），只复用冷却装置/闪光弹两件道具的节奏",
+   "把「段位 + 四档稀有度战利品箱」拆成轻收集线（四档枪模皮肤），挂到自有产品的收藏页",
+   "借它的「私有房间邀好友」话术，在自有产品做无需实时同步的异步好友挑战（分享成绩卡）"
+  ],
+  "risks": [
+   "AR 空间定位与摄像头标定在小游戏/H5 端不可用，方案直接不成立",
+   "实时多人加每局独立房间的服务器成本高，需常驻房间与弱网优化",
+   "线下真实跑动有受伤风险且为 17+ 分级，家庭场景也有合规与平台审核门槛",
+   "核心体验依赖真实空间，降级成 2D 后原有优势全部消失，只剩普通打靶小游戏"
+  ],
+  "effort": "不建议（AR + 实时联机按原样需 300+ 人日，远超小游戏团队预算）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户爽的是「真实空间 + 真动作」的线下体感（在客厅跑动、举手机当枪、4–6 人同场），这部分离开 AR 摄像头就不存在，用户不会为 2D 版买单"
+    },
+    {
+     "lens": "用户",
+     "text": "国内小游戏用户要的是即时低门槛的线上娱乐，而不是需要真实跑动的线下 AR；搬进来体验会掉一大截，用户侧没有迁移的必要"
+    },
+    {
+     "lens": "业务",
+     "text": "业务侧不能搬：核心依赖 AR 空间追踪与低延迟实时联机服务器，属于重资本技术基建，与以快速迭代小游戏/活动位为主的产品线结构不兼容"
+    },
+    {
+     "lens": "业务",
+     "text": "与产品线冲突：没有 AR 平台能力与海外 iOS 投放渠道，其量来自美日区节日榜单脉冲，不做也不会损失国内机会"
+    }
+   ],
+   "how": [
+    "若只取一层：把「四档稀有度战利品箱 + 段位显示在排行榜名旁」拆成活动位收集线，7 天开 4 档皮肤，量收藏页曝光与复访",
+    "把「冷却装置 / 闪光弹」的道具克制抽成 2D 轻对抗小游戏（点击对战 + 冷却条），两周内出原型看留存，不碰 AR"
+   ],
+   "gain": [
+    "规避掉的投入：明确不投入 AR 与实时联机基建，省下数百人日与常驻房间服务器成本",
+    "可沉淀的资产：「四档稀有度箱 + 段位榜名显示」可复用为自有活动的收集模板",
+    "省下的成本：不追线下派对场景与海外 iOS 投放，避免为不熟悉渠道单独组队",
+    "规避的风险：避开 AR 端平台审核与 17+ 分级合规风险，也避免团队被带偏去啃重技术"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Sunbird Creative Labs LLC 自研自发（iOS 与 Google Play 均署该公司名），没有对外代理或联运需求",
+    "唯一可谈点是 IP 联名皮肤，但其主战场在海外 iOS 派对场景，与国内渠道合作空间有限"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "亲子乐园线下活动",
+     "how": "把「手机当激光枪 + 私有房间」缩成场馆内固定靶位计分赛，用场馆 Wi-Fi 替代公网房间，只借节奏与道具"
+    }
+   ]
+  },
+  "summary": "AR+实时联机重技术品，只借道具与收集壳不搬本体"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a9/b5/2ca9b589-c52b-564d-36d1-ac14ee73d576/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/8b/17/ff8b1734-53e2-e8f6-faad-e60a8bbbc362/01_squad_match.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/52/c6/0552c67e-1a52-361d-5bfd-3b8f6cb25661/02_squad_room.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/29/ed/2629ed04-7015-0fcf-43a0-6368e8eeb06d/03_drones.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/6f/19/826f1914-b4a6-d780-4ead-21f8ec453666/04_tag_card.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/9b/86/549b8692-fe23-99d0-c0c8-8e88e5494bca/05_podium.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/09/a8/b409a866-c6c9-7092-fe87-77aed6e8f8e4/06_boss.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/e4/84/33e484d4-d1f7-b39f-7c39-42bb4a29e103/07_grenade.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2f/79/5d2f7992-0166-5e41-2fdb-28346e37a6fd/08_gunsmith.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/9e/f0/d39ef03a-3084-e311-e71d-da6a1d2f2cab/09_supply_drop.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/2e/91/952e91fc-9ed6-8af7-e2d9-2b53e4e63b43/01_squad_match.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/3d/f4/f13df425-064b-ca1d-711d-2465cf7191cf/02_squad_room.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/4f/fb/b64ffb03-807c-82f5-46bf-47e969f5e343/03_drones.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/f6/4d/3ef64de8-8fab-dbc5-2980-67f3bf71acef/04_tag_card.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/63/95/c5639514-f639-3487-3ed1-1b41a66c187c/05_podium.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 14"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/4a/a6/2e4aa67b-497a-4b95-d8d5-bb58e5da8aed/06_boss.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 15"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/1b/85/3b1b852d-2b8c-1e81-a416-17a7856f8c7e/07_grenade.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 16"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/24/fd/dd24fd92-c404-cd9c-db79-39c78327c689/08_gunsmith.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 17"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/67/20/4d6720a1-7c47-cfeb-a474-feeea48ffd0b/09_supply_drop.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 18"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 美区 id6508168951，2024-07-14 上线，v8.0.1、545MB、4.73 分 1,193 条、17+；2026-12-17 首进监测榜，美区免费 #2 / 日区免费 #7",
+   "level": "confirmed"
+  },
+  {
+   "claim": "每局独立私有服务器房间、4 人混战或最多 6 人组队、单人可打无人机；四档稀有度战利品箱与实时排行榜 lightwarsar.com/leaderboard",
+   "level": "confirmed"
+  },
+  {
+   "claim": "安卓包 com.lasertag.lightwars、402MB、4.0 分 145 条、10 万+ 下载，2026-12-17 更新 8.0.1",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity + AR Foundation（无官方说明，按 AR 追踪与 3D 渲染描述推断）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6508168951",
+  "https://play.google.com/store/apps/details?id=com.lasertag.lightwars",
+  "https://apkcube.com/light-wars-ar-laser-tag-party/com.lasertag.lightwars",
+  "https://www.appbrain.com/appstore/light-wars-ar-laser-tag-party/ios-6508168951"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D AR（真实空间叠加渲染）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Light Wars AR: Laser Tag Party",
+  "country": "us",
+  "track_id": 6508168951,
+  "seller": "Sunbird Creative Labs LLC",
+  "genres": [
+   "Games",
+   "Family",
+   "Entertainment",
+   "Action"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a9/b5/2ca9b589-c52b-564d-36d1-ac14ee73d576/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/8b/17/ff8b1734-53e2-e8f6-faad-e60a8bbbc362/01_squad_match.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/52/c6/0552c67e-1a52-361d-5bfd-3b8f6cb25661/02_squad_room.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/29/ed/2629ed04-7015-0fcf-43a0-6368e8eeb06d/03_drones.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/6f/19/826f1914-b4a6-d780-4ead-21f8ec453666/04_tag_card.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/9b/86/549b8692-fe23-99d0-c0c8-8e88e5494bca/05_podium.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/09/a8/b409a866-c6c9-7092-fe87-77aed6e8f8e4/06_boss.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/e4/84/33e484d4-d1f7-b39f-7c39-42bb4a29e103/07_grenade.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2f/79/5d2f7992-0166-5e41-2fdb-28346e37a6fd/08_gunsmith.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/9e/f0/d39ef03a-3084-e311-e71d-da6a1d2f2cab/09_supply_drop.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/2e/91/952e91fc-9ed6-8af7-e2d9-2b53e4e63b43/01_squad_match.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/3d/f4/f13df425-064b-ca1d-711d-2465cf7191cf/02_squad_room.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/4f/fb/b64ffb03-807c-82f5-46bf-47e969f5e343/03_drones.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/f6/4d/3ef64de8-8fab-dbc5-2980-67f3bf71acef/04_tag_card.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/63/95/c5639514-f639-3487-3ed1-1b41a66c187c/05_podium.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/4a/a6/2e4aa67b-497a-4b95-d8d5-bb58e5da8aed/06_boss.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/1b/85/3b1b852d-2b8c-1e81-a416-17a7856f8c7e/07_grenade.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/24/fd/dd24fd92-c404-cd9c-db79-39c78327c689/08_gunsmith.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/67/20/4d6720a1-7c47-cfeb-a474-feeea48ffd0b/09_supply_drop.png/626x1112bb.jpg"
+  ],
+  "description": "Light Wars AR: Transform Any Space into a Laser Tag Arena!\n\nTurn your living room, backyard, or park into a thrilling augmented reality (AR) laser tag battlefield with Light Wars AR! No clunky headsets or extra equipment needed – just your phone or tablet and your friends. This immersive AR party game brings the excitement of laser tag right to you, perfect for family game nights, birthday parties, or spontaneous fun with friends.\n\n---\n\nPersonalized Loadouts & Power-Ups:\nChoose your gear before the match, equip or unequip power-ups, and create your own battle strategy.\n\nRewarding Progression:\nEarn loot boxes when you rank up or log in daily. Each box comes in one of four rarities with unique rewards to enhance your game.\n\nSeamless Online Multiplayer;\nEach match gets its own private server room, so you can join friends instantly from anywhere — internet connection required.\n\nHigh-Tech AR Battles:\nYour phone becomes your blaster, with faster camera response and smoother 3D rendering for the most immersive experience yet.\n\nShow Off Your Skills:\nYour rank now appears next to your username on the leaderboard for all to see. Online leader board updates in real time on lightwarsar.com/leaderboard\n\nTactical Power-Ups:\nDeploy strategic tools like the new Cooldown Device to instantly cool your blaster, or use a Flash Bang to disrupt opponents.\n\nGame-modes:\nFree-for-all with up to 4 players and the last one standing wins! Or battle with your team and add up to 6 players! No friends yet? Play solo vs drones!\n\n---\n\n\nLight Wars AR is one of the coolest party games you could play when you have your friends over. This is the type of game that makes you move and might as well be your exercise. Enjoy :D",
+  "release_notes": "• More reliable connections to our servers.\n• Clearer messages when servers are busy or your phone can't be verified.\n• Bug fixes and performance improvements.",
+  "file_size_bytes": 545223680,
+  "min_os": "18.0",
+  "version": "8.0.1",
+  "release_date": "2024-07-14",
+  "rating": 4.72842,
+  "rating_count": 1193,
+  "price": "Free",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6508168951?uo=4",
+  "fetched_at": "2026-12-18T12:12:04+08:00"
+ },
+ "slug": "Light_Wars_AR_Laser_Tag_Party_c9f11b"
+}
