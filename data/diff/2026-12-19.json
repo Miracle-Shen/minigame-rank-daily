@@ -1,0 +1,824 @@
+{
+  "date": "2026-12-19",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 5,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0e6e04a2f9b661c9",
+          "publisher_id": 0
+        },
+        {
+          "rank": 17,
+          "name": "动物喂食模拟器",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx5d54a7e41eba0567",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "天天象棋",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "棋类",
+          "slogan": "",
+          "publisher": "深圳市腾讯天游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx9e44d62c7ab75740",
+          "publisher_id": 20002394
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 5,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 3,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0e6e04a2f9b661c9",
+          "publisher_id": 0
+        },
+        {
+          "rank": 17,
+          "name": "动物喂食模拟器",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx5d54a7e41eba0567",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 8,
+          "name": "原始征途",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "巨人网络集团股份有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxfd8da8f8efcda4a7",
+          "publisher_id": 20012407
+        },
+        {
+          "rank": 13,
+          "name": "王者征途",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "上海巨人统平网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxbfc89b084ad52a75",
+          "publisher_id": 20002338
+        },
+        {
+          "rank": 15,
+          "name": "我叫MT：崛起",
+          "category": "角色",
+          "category_rank": 5,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "海南祺曜互动娱乐有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx96d5cd65b58b13b2",
+          "publisher_id": 20302735
+        },
+        {
+          "rank": 18,
+          "name": "跃动小子",
+          "category": "休闲",
+          "category_rank": 10,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "波克科技集团有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx6cce8ac2ea74103e",
+          "publisher_id": 20052324
+        },
+        {
+          "rank": 20,
+          "name": "我在古代有座城",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxaeb2dc12ad2bc1b0",
+          "publisher_id": 20162307
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 20,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx9080125b3b6dafb4",
+          "publisher_id": 20232337
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx9080125b3b6dafb4",
+          "publisher_id": 20232337
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "解局达人",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx9080125b3b6dafb4",
+          "publisher_id": 20232337
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 13,
+          "name": "眼急手快",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd229a4944c52153e07",
+          "publisher_id": 20262413
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "大神也破防",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda5aace7443e7e2d07",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 12,
+          "name": "解锁迷局",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt98b0ee0d06d114db07",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 18,
+          "name": "每天玩一关吧",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt8e0df8b01069667f02",
+          "publisher_id": 20244255
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 13,
+          "name": "眼急手快",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd229a4944c52153e07",
+          "publisher_id": 20262413
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 20,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        }
+      ],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "不服来通关",
+          "category": "塔防",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙游品科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcaa6bc1b55adba2c02",
+          "publisher_id": 20092311
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        }
+      ]
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "这座城我拿定了",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt22855438bdb01c9607",
+          "publisher_id": 20122306
+        },
+        {
+          "rank": 5,
+          "name": "天赋异禀",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttea319c8c7448460507",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 10,
+          "name": "创意解密王",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "石家庄星辰大海科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcfadb91051d6d86102",
+          "publisher_id": 20244443
+        },
+        {
+          "rank": 14,
+          "name": "爬墙小能手",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州绿之洲科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd6e6a05b4880ae3802",
+          "publisher_id": 20062305
+        },
+        {
+          "rank": 17,
+          "name": "扯个儿毛线",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙指极星科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt78c50e78e6bc9d3107",
+          "publisher_id": 20232308
+        },
+        {
+          "rank": 18,
+          "name": "跳跳闯关王",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市积木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt8d18fba51366469007",
+          "publisher_id": 20122307
+        },
+        {
+          "rank": 19,
+          "name": "通通搞定了",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳奇象互动网络有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttaa0cdcb134751e9902",
+          "publisher_id": 20302366
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 10,
+          "name": "创意解密王",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "石家庄星辰大海科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcfadb91051d6d86102",
+          "publisher_id": 20244443
+        },
+        {
+          "rank": 17,
+          "name": "扯个儿毛线",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙指极星科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt78c50e78e6bc9d3107",
+          "publisher_id": 20232308
+        }
+      ],
+      "totals": {
+        "new_to_board": 7,
+        "returning": 0,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "这座城我拿定了",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt22855438bdb01c9607",
+          "publisher_id": 20122306
+        },
+        {
+          "rank": 5,
+          "name": "天赋异禀",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttea319c8c7448460507",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 10,
+          "name": "创意解密王",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "石家庄星辰大海科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcfadb91051d6d86102",
+          "publisher_id": 20244443
+        },
+        {
+          "rank": 14,
+          "name": "爬墙小能手",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州绿之洲科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd6e6a05b4880ae3802",
+          "publisher_id": 20062305
+        },
+        {
+          "rank": 17,
+          "name": "扯个儿毛线",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "长沙指极星科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt78c50e78e6bc9d3107",
+          "publisher_id": 20232308
+        },
+        {
+          "rank": 18,
+          "name": "跳跳闯关王",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市积木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt8d18fba51366469007",
+          "publisher_id": 20122307
+        },
+        {
+          "rank": 19,
+          "name": "通通搞定了",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳奇象互动网络有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttaa0cdcb134751e9902",
+          "publisher_id": 20302366
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "集合！浆果镇",
+          "category": "角色扮演",
+          "subcategory": "治愈、种田、建造、模拟、社交、派对游戏、多人联机、休闲"
+        },
+        {
+          "rank": 10,
+          "name": "应征入伍",
+          "category": "射击",
+          "subcategory": "FPS、竞技"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "Word Tiles - Relaxing Puzzle",
+          "publisher": "Agave Games",
+          "category": "Games",
+          "app_id": "6783815362",
+          "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/24/f5/0424f55f-5dbd-3157-a390-8637dba31f45/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Word Tiles is a relaxing word game designed for everyone!\n\nConnect the letter ti"
+        },
+        {
+          "rank": 19,
+          "name": "Fortnite",
+          "publisher": "Epic Games Inc.",
+          "category": "Games",
+          "app_id": "6483539426",
+          "url": "https://apps.apple.com/us/app/fortnite/id6483539426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Play and battle with friends in Fortnite. Be the last player standing in Battle "
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "算鸟算鸟-小鸟四季",
+          "publisher": "峻辰 狄",
+          "category": "游戏",
+          "app_id": "6844936087",
+          "url": "https://apps.apple.com/cn/app/%E7%AE%97%E9%B8%9F%E7%AE%97%E9%B8%9F-%E5%B0%8F%E9%B8%9F%E5%9B%9B%E5%AD%A3/id6844936087?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/d9/ce/6ad9ce9d-cd9a-3f07-0d15-b39a831648a1/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "春天围虫，夏天送信，秋天摇果，冬天藏羽。翻一页四季，陪小鸟过完这一年。\n 算了吧？不如算鸟吧。\n《算鸟算鸟-小鸟四季》是一本可以玩的手绘小鸟绘本。从春芽到冬雪，"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "迷你世界",
+          "publisher": "Miniwan Tech",
+          "category": "游戏",
+          "app_id": "1170455562",
+          "url": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E4%B8%96%E7%95%8C/id1170455562?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/0d/60/a00d60d5-01ab-4bc7-8602-5f6947ce40fa/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "【游戏介绍】\r\n《迷你世界》是一款高自由的精美3D沙盒游戏。\r\n这里没有规则限制，也没有特定的玩法，只有破坏和创造、生存与冒险的乐趣。\r\n可以通过双手和智慧完成"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "算鸟算鸟-小鸟四季",
+          "publisher": "峻辰 狄",
+          "category": "游戏",
+          "app_id": "6844936087",
+          "url": "https://apps.apple.com/cn/app/%E7%AE%97%E9%B8%9F%E7%AE%97%E9%B8%9F-%E5%B0%8F%E9%B8%9F%E5%9B%9B%E5%AD%A3/id6844936087?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/d9/ce/6ad9ce9d-cd9a-3f07-0d15-b39a831648a1/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "春天围虫，夏天送信，秋天摇果，冬天藏羽。翻一页四季，陪小鸟过完这一年。\n 算了吧？不如算鸟吧。\n《算鸟算鸟-小鸟四季》是一本可以玩的手绘小鸟绘本。从春芽到冬雪，"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "算鸟算鸟-小鸟四季",
+          "publisher": "峻辰 狄",
+          "category": "游戏",
+          "app_id": "6844936087",
+          "url": "https://apps.apple.com/cn/app/%E7%AE%97%E9%B8%9F%E7%AE%97%E9%B8%9F-%E5%B0%8F%E9%B8%9F%E5%9B%9B%E5%AD%A3/id6844936087?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/d9/ce/6ad9ce9d-cd9a-3f07-0d15-b39a831648a1/AppIcon-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "春天围虫，夏天送信，秋天摇果，冬天藏羽。翻一页四季，陪小鸟过完这一年。\n 算了吧？不如算鸟吧。\n《算鸟算鸟-小鸟四季》是一本可以玩的手绘小鸟绘本。从春芽到冬雪，"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 7,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "Roblox (ロブロックス)",
+          "publisher": "Roblox Corporation",
+          "category": "ゲーム",
+          "app_id": "431946152",
+          "url": "https://apps.apple.com/jp/app/roblox-%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9/id431946152?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Roblox（ロブロックス） – さまざまなジャンルのゲーム数百万種を無料でプレイ。\n\nRobloxには、どんなプレイヤーにも対応できるあらゆるゲームが揃ってい"
+        },
+        {
+          "rank": 20,
+          "name": "マジックソート (Magic Sort!)",
+          "publisher": "Grand Games A.Ş.",
+          "category": "ゲーム",
+          "app_id": "6499209744",
+          "url": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%88-magic-sort/id6499209744?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/ec/fa/60ecfa0f-125f-decc-a193-e8f409c08e74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "マジックソートを発見！ 色を混ぜて、水のひとしずくごとにミステリーの世界へと踏み出しましょう。\nこれはただのゲームではありません。魅力あふれるパズルを解きながら"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 7,
+          "name": "Base Demolish",
+          "publisher": "Voodoo",
+          "category": "ゲーム",
+          "app_id": "6797715356",
+          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding i"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
