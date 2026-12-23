@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-23",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "欢乐麻将",
+          "category": "棋牌",
+          "category_rank": 3,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx375c80123d32f83f",
+          "publisher_id": 20002309
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 17,
+          "name": "好友斗地主",
+          "category": "棋牌",
+          "category_rank": 2,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "广州港游科技有限公司",
+          "change": "2",
+          "change_direction": "up",
+          "app_id": "wx0fd499103a120630",
+          "publisher_id": 20302998
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 6,
+          "name": "青云诀之伏魔",
+          "category": "角色",
+          "category_rank": 2,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "海南元游信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxcdcbec6bf40d053a",
+          "publisher_id": 20002304
+        },
+        {
+          "rank": 19,
+          "name": "仙临九界",
+          "category": "角色",
+          "category_rank": 4,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "深圳盟趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxb81d1ca54ee06660",
+          "publisher_id": 20192379
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 5,
+          "name": "我要去修行",
+          "category": "角色",
+          "category_rank": 1,
+          "subcategory": "卡牌",
+          "slogan": "",
+          "publisher": "厦门玩兴网络科技有限公司",
+          "change": "2",
+          "change_direction": "up",
+          "app_id": "wx0ad978920a831b66",
+          "publisher_id": 20303000
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 15,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0e6e04a2f9b661c9",
+          "publisher_id": 20302767
+        }
+      ],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "掼蛋",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxb7d9498283885fb2",
+          "publisher_id": 20002420
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 15,
+          "name": "捞火锅咯",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx0e6e04a2f9b661c9",
+          "publisher_id": 20302767
+        }
+      ]
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "安静书手工",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte53b93867b5ee8c807",
+          "publisher_id": 20244613
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 17,
+          "name": "齿轮合合合",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt40a3361edec09ea607",
+          "publisher_id": 20122306
+        }
+      ],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "同学闯个关",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛发掘者网络技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt66c0107df8a6167607",
+          "publisher_id": 20302341
+        },
+        {
+          "rank": 6,
+          "name": "操作真牛",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf31285af6d720aa107",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 10,
+          "name": "解压的代码",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb179c7c42f1a3a3702",
+          "publisher_id": 20192350
+        },
+        {
+          "rank": 13,
+          "name": "天天大挑战",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt83d5f5681db01a9607",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 14,
+          "name": "这关难不难",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt9a2aec9705221d4f02",
+          "publisher_id": 20192442
+        },
+        {
+          "rank": 16,
+          "name": "谜局里藏巧思",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt50a3261ecec7a6d702",
+          "publisher_id": 20302300
+        },
+        {
+          "rank": 18,
+          "name": "滑雪大冒险",
+          "category": "跑酷",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南简晨科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt22f2544fbc8c72ec07",
+          "publisher_id": 20244669
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 7,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 17,
+          "name": "齿轮合合合",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt40a3361edec09ea607",
+          "publisher_id": 20122306
+        },
+        {
+          "rank": 20,
+          "name": "安静书手工",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门市晨曦光年科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte53b93867b5ee8c807",
+          "publisher_id": 20244613
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 12,
+          "name": "无尽冬日",
+          "category": "模拟经营",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海青笛科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcb0dbdb0543b8b2007",
+          "publisher_id": 20242351
+        },
+        {
+          "rank": 15,
+          "name": "奔奔王国",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "福州点点松禾科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda07acba4509937007",
+          "publisher_id": 20243810
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 8,
+          "name": "好玩不能停",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt35e0435dab98843e07",
+          "publisher_id": 20242567
+        },
+        {
+          "rank": 11,
+          "name": "斯诺克147训练营",
+          "category": "1",
+          "category_rank": 11,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc269b4d45c12fe9802",
+          "publisher_id": 20002390
+        },
+        {
+          "rank": 12,
+          "name": "又闯多一关",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt9537e38a0b4e8fc802",
+          "publisher_id": 20232337
+        },
+        {
+          "rank": 15,
+          "name": "小镇家园模拟器",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州易游互玩科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt261150acb86a884007",
+          "publisher_id": 20192447
+        },
+        {
+          "rank": 17,
+          "name": "烧脑你不行",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt319d4720afe4ffe902",
+          "publisher_id": 20302631
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "一战就上头",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt47983125d9e3927402",
+          "publisher_id": 20244255
+        },
+        {
+          "rank": 20,
+          "name": "跳跳闯关王",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市积木互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt8d18fba51366469007",
+          "publisher_id": 20122307
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 8,
+          "name": "好玩不能停",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州卿云网络有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt35e0435dab98843e07",
+          "publisher_id": 20242567
+        },
+        {
+          "rank": 11,
+          "name": "斯诺克147训练营",
+          "category": "1",
+          "category_rank": 11,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "个人开发者",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc269b4d45c12fe9802",
+          "publisher_id": 20002390
+        },
+        {
+          "rank": 12,
+          "name": "又闯多一关",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt9537e38a0b4e8fc802",
+          "publisher_id": 20232337
+        },
+        {
+          "rank": 15,
+          "name": "小镇家园模拟器",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州易游互玩科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt261150acb86a884007",
+          "publisher_id": 20192447
+        },
+        {
+          "rank": 17,
+          "name": "烧脑你不行",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市舒文岛网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt319d4720afe4ffe902",
+          "publisher_id": 20302631
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "仙境传说RO：守护永恒的爱2",
+          "category": "MMORPG",
+          "subcategory": "多人联机、冒险、角色扮演"
+        },
+        {
+          "rank": 10,
+          "name": "极限战场",
+          "category": "射击",
+          "subcategory": "竞技、高画质、多人联机、生存、动作、冒险、休闲、竞速、体育、策略、TPS、搜打撤、PVP、MMORPG、支持Steam家庭共享、合作、驾驶、MOBA、3D"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "Mahjong Blast",
+          "publisher": "Nebula Studio",
+          "category": "Games",
+          "app_id": "6747492600",
+          "url": "https://apps.apple.com/us/app/mahjong-blast/id6747492600?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/6b/4d/0d6b4d5c-e06d-702f-a405-559e71d11781/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "Mahjong Blast is the best free mahjong tiles puzzle game for seniors and adults "
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 13,
+          "name": "Light Wars AR Laser Tag Party",
+          "publisher": "MagicLabSolutions",
+          "category": "Games",
+          "app_id": "6849102977",
+          "url": "https://apps.apple.com/us/app/light-wars-ar-laser-tag-party/id6849102977?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "Turn any room into an AR laser arena. No vests, no gear, no account. Just your i"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "燕云十六声",
+          "publisher": "网易移动游戏",
+          "category": "游戏",
+          "app_id": "6475668638",
+          "url": "https://apps.apple.com/cn/app/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0/id6475668638?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/26/c6/5f26c6bc-1ebf-9558-78cd-c63cf2b4d0d3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《燕云十六声》首次实现了“中国特色武功”与开放世界品类的融合，玩家将在充满谜题的无缝地图中，众揽天下风光，探秘海量地宫，同时偷师百家武学，身兼十八般武器，学遍太"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        },
+        {
+          "rank": 7,
+          "name": "[777Real]CR牙狼XX",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6819115807",
+          "url": "https://apps.apple.com/jp/app/777real-cr%E7%89%99%E7%8B%BCxx/id6819115807?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/1e/c8/c01ec89b-ea92-7adf-acce-f7f3bfda3398/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nCR牙狼XX\n2008年/サンセイR＆D\n------------------"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 3,
+          "name": "Dual n-back 記憶力を鍛える脳トレゲーム",
+          "publisher": "GOKAKU SUPPLI, LIMITED LIABILITY CO.",
+          "category": "ゲーム",
+          "app_id": "1578693948",
+          "url": "https://apps.apple.com/jp/app/dual-n-back-%E8%A8%98%E6%86%B6%E5%8A%9B%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E8%84%B3%E3%83%88%E3%83%AC%E3%82%B2%E3%83%BC%E3%83%A0/id1578693948?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/12/81/f8128158-4df0-df65-d4e4-8a4e5bd299cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "『記憶力が上がる脳トレゲーム　Dual NBack』\ndual NBackで脳トレするなら『記憶力が上がる脳トレゲーム　Dual NBack』！\nゲームで楽しく"
+        },
+        {
+          "rank": 7,
+          "name": "[777Real]CR牙狼XX",
+          "publisher": "Sammy Networks Co., Ltd.",
+          "category": "ゲーム",
+          "app_id": "6819115807",
+          "url": "https://apps.apple.com/jp/app/777real-cr%E7%89%99%E7%8B%BCxx/id6819115807?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/1e/c8/c01ec89b-ea92-7adf-acce-f7f3bfda3398/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "slogan": "----------------------------------------\nCR牙狼XX\n2008年/サンセイR＆D\n------------------"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
