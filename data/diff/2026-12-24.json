@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-24",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "砖了个砖",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "消除",
+          "slogan": "",
+          "publisher": "北京简游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx1650bdeedb17dfea",
+          "publisher_id": 20002381
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 9,
+          "name": "千年老二",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta51dd3a03b66520307",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 16,
+          "name": "我能玩通关",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f97592ab1f0c42a07",
+          "publisher_id": 20282311
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "啤酒饮料矿泉水嘞",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京起跃文化有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta5acd3113bcdb7ab02",
+          "publisher_id": 20244280
+        },
+        {
+          "rank": 5,
+          "name": "我不是菜鸟",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc3b1b50c5c84031b07",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 8,
+          "name": "这把有点秀",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tte20894b57c692cb702",
+          "publisher_id": 20192350
+        },
+        {
+          "rank": 18,
+          "name": "再闯这一关",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州小贝科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttdca4aa1942de565502",
+          "publisher_id": 20192371
+        },
+        {
+          "rank": 19,
+          "name": "我在古代有座城",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f5659ebb12dfe7407",
+          "publisher_id": 20162307
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 9,
+          "name": "千年老二",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta51dd3a03b66520307",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 16,
+          "name": "我能玩通关",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f97592ab1f0c42a07",
+          "publisher_id": 20282311
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 11,
+          "name": "勇者乱斗",
+          "category": "自走棋",
+          "category_rank": 11,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州电梦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt4ffa3947d0f477c207",
+          "publisher_id": 20244649
+        },
+        {
+          "rank": 19,
+          "name": "阿皮大冒险",
+          "category": "动作",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt57b42109c9d04cbc02",
+          "publisher_id": 20002337
+        },
+        {
+          "rank": 20,
+          "name": "四季合合",
+          "category": "合成",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt210457b9be35faff07",
+          "publisher_id": 20002380
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 7,
+          "name": "搬运达人",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf2d2846f6cab5ad607",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 13,
+          "name": "模拟器大挑战",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt1a9c6c2184e265ff07",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 14,
+          "name": "第二关王者",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海流彦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt7dbc0b01e3d86b5602",
+          "publisher_id": 20182333
+        },
+        {
+          "rank": 16,
+          "name": "战垒传说",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京智诚互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta8b7de0a36ca358902",
+          "publisher_id": 20192389
+        },
+        {
+          "rank": 18,
+          "name": "世界战争模拟",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf8228e9f665b571707",
+          "publisher_id": 20302983
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "荣耀战将",
+          "category": "1",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州诺漫网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt27f45149b98bdb0702",
+          "publisher_id": 20302751
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 7,
+          "name": "搬运达人",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf2d2846f6cab5ad607",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 13,
+          "name": "模拟器大挑战",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt1a9c6c2184e265ff07",
+          "publisher_id": 20302983
+        },
+        {
+          "rank": 14,
+          "name": "第二关王者",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海流彦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt7dbc0b01e3d86b5602",
+          "publisher_id": 20182333
+        },
+        {
+          "rank": 16,
+          "name": "战垒传说",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京智诚互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta8b7de0a36ca358902",
+          "publisher_id": 20192389
+        },
+        {
+          "rank": 18,
+          "name": "世界战争模拟",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf8228e9f665b571707",
+          "publisher_id": 20302983
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 10,
+          "name": "斗罗大陆：第十魂环",
+          "category": "卡牌",
+          "subcategory": "角色扮演、放置、回合制"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 2,
+          "name": "秘境夺金",
+          "category": "动作",
+          "subcategory": "搜打撤、多人联机、地牢、角色扮演、刷宝"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 10,
+          "name": "斗罗大陆：第十魂环",
+          "category": "卡牌",
+          "subcategory": "角色扮演、放置、回合制"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "Paper.io 2",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "1423046460",
+          "url": "https://apps.apple.com/us/app/paper-io-2/id1423046460?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Join millions of players in the world's most satisfying .io game! Move around th"
+        },
+        {
+          "rank": 20,
+          "name": "Shoot & Hide",
+          "publisher": "Crazy Labs",
+          "category": "Games",
+          "app_id": "6747033069",
+          "url": "https://apps.apple.com/us/app/shoot-hide/id6747033069?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Test your timing and reflexes in a fast, satisfying game of risk and precision. "
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "地铁跑酷 - 冬日奇缘",
+          "publisher": "iDreamSky Technology Limited",
+          "category": "游戏",
+          "app_id": "995122577",
+          "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "QQ飞车",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1235504705",
+          "url": "https://apps.apple.com/cn/app/qq%E9%A3%9E%E8%BD%A6/id1235504705?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "腾讯十年经典，唯一官方正版《QQ飞车手游》，全球累计注册用户突破2亿，全民竞速手游不可不玩！\n\n《QQ飞车手游》由端游原班人马倾情打造，采用最新的渲染方式，为玩"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "地铁跑酷 - 冬日奇缘",
+          "publisher": "iDreamSky Technology Limited",
+          "category": "游戏",
+          "app_id": "995122577",
+          "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 8,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/67/f6/3e67f67f-4116-71b3-7fbb-678b66e39353/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Laser Tag – Enter a New Reality!\n\nTurn your surroundings into a plac"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "ねこ探し 2 (Find The Cat 2)",
+          "publisher": "Agave Games",
+          "category": "ゲーム",
+          "app_id": "6758662578",
+          "url": "https://apps.apple.com/jp/app/%E3%81%AD%E3%81%93%E6%8E%A2%E3%81%97-2-find-the-cat-2/id6758662578?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/d5/48/5ed5488b-6914-58e6-f31d-80319bfc7761/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "「Find The Cat」シリーズのまったく新しい冒険へようこそ。カラフルな世界を探検する準備はできましたか？\n\nそれぞれのシーンには、生き生きとしたディテー"
+        },
+        {
+          "rank": 20,
+          "name": "ブロックブラスト (Block Blast)",
+          "publisher": "Hungry Studio",
+          "category": "ゲーム",
+          "app_id": "1617391485",
+          "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-block-blast/id1617391485?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+          "slogan": "一手ごとに思考力と戦略が試されるBlock Blastの世界へようこそ。パズルを解きながら、鮮やかなキューブが弾けるブロック消去の爽快感を味わいましょう。毎日新"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 8,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/67/f6/3e67f67f-4116-71b3-7fbb-678b66e39353/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Laser Tag – Enter a New Reality!\n\nTurn your surroundings into a plac"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 8,
+          "name": "AR Warzone: Laser Tag",
+          "publisher": "Turbine Apps",
+          "category": "ゲーム",
+          "app_id": "6848654139",
+          "url": "https://apps.apple.com/jp/app/ar-warzone-laser-tag/id6848654139?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/67/f6/3e67f67f-4116-71b3-7fbb-678b66e39353/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "AR Warzone: Laser Tag – Enter a New Reality!\n\nTurn your surroundings into a plac"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
