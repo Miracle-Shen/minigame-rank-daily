@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "name": "七界梦谭",
+ "updated_at": "2026-12-25",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "飞光阁工作室",
+  "category_l1": "角色扮演",
+  "category_l2": "修仙、高画质、MMORPG、开放世界、国风、3D",
+  "boards": [
+   "taptap/预约榜"
+  ],
+  "ranks": {
+   "taptap/预约榜": 1
+  },
+  "platform_app_ids": {},
+  "first_seen": "2026-07-06",
+  "appearances": 58,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "confirmed",
+  "dimension": "3D（开放世界 MMO，PC / iOS / 安卓 / 鸿蒙四端互通）",
+  "art_style": "中式志怪写实风：压暗压灰的幽冷色调，晚唐 ×《山海经》《聊斋》的妖鬼仙神场景，傩舞游神、双月凌空、黄泉奈河等意象",
+  "dims": {
+   "engine": 3,
+   "art": 5,
+   "anim": 5,
+   "physics": 4,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "成熟 Unity 但要做开放大世界 + 四端互通 + 移动端多档性能适配，框架与优化是长期投入（二测已见到自研 launcher 与 159MB GameAssembly）",
+   "art": "iOS 包 2.39GB，3D 大世界、百妖模型、时装与场景美术容量是同类最高一档，内容产能即护城河",
+   "anim": "化形变身、御剑 Z 轴空战、技能演出与 CG，3D 动作与特效管线重",
+   "physics": "冷兵器拼刀要「精准格挡/侧身闪避→拼刀反击」判定，另有御剑浮空与五行改地形（水面冻结开路、火燃瘴气），手感与判定需逐帧调",
+   "logic": "开放世界探索 + 三个流派（司契/寒渊/赤劫）自由切换 + 化形收集 + 五行阵法解谜 + 多势力与副本共斗，系统耦合深",
+   "data": "多线养成（境界跃迁、奇门功法断章、装备洗练、化形养成）、多势力关系与长线 MMO 经济，数值与经济调控是持续工程",
+   "server": "MMO 大世界同屏、副本共斗、跨端数据互通、交易与社交（叱罗诡市、送葬游神），强联网基建",
+   "audio": "定制配乐 + 剧情与战斗配音 + CG 音效，未见全语音口径，按大厂 MMO 常规计 4"
+  },
+  "asset_notes": "2.39GB 级 3D 大世界资产：角色/百妖模型、时装、场景、CG 与语音。AI 只能辅助概念图与 UI，核心资产靠百人级美术与动画产能堆出来，素材层就是壁垒之一。",
+  "notes": "原名《代号:界》。飞光阁工作室研发、紫龙游戏联合发行（项目早期由 FunPlus 孵化，后团队独立融资）；制作人甜少曾任网易《一梦江湖》主策，团队核心多来自《逆水寒》《燕云十六声》《剑网3》。2025-12-25 定名并获版号，四轮测试（苦昼短/山鬼吟/天上谣/神灵雨）后定档 2027-01-08 四端公测，全平台预约破 2000 万、TapTap 关注 160 万+、代言人杨超越。引擎 Unity 由二测预下载客户端根目录（UnityPlayer.dll / GameAssembly.dll / qijie_Data）坐实，非虚幻。App Store 卖方 Shanghai Zishun Information Technology（紫龙侧发行主体，属推断）。",
+  "cost_score": 4.5,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "玩家是身具「正厄双法」却仅余一魂的晚唐行者，在开放七界里寻妖探鬼、触发野外奇遇；战斗不设战法牧，司契/寒渊/赤劫三流派可随时切换，能把打过的妖鬼夺舍炼魂化为己用，还能御剑升空做空对空、空对地的 Z 轴斗法；成长靠境界跃迁、功法断章与装备洗练，副本共斗与「叱罗诡市」这类烟火气社交把玩家留在长线。",
+  "highlights": [
+   "化形系统：打赢的妖怪能收来附身战斗，伤害/治疗/坦克三种定位随意切，还能当社交玩具——收集欲与「同类相打」的恶趣味同时被满足",
+   "真 Z 轴空战：上可凌霄对空、下可临渊对地，把仙侠题材里说的「神仙打架」做成可操作的三维战斗",
+   "五行改场景：冰系冻水面开新路、火系引燃瘴气打群体，解谜与战斗共用一套元素规则",
+   "野外惊喜感：动不动就撞见妖鬼与人斗，境界跃迁的飞升机缘散落在野区，而不是全靠刷副本"
+  ],
+  "innovations": [
+   "化形/夺舍：把怪物图鉴转成战斗形态与社交资本，绕开了传统 MMO 的固定职业体系",
+   "摒弃战法牧定式的三流派自由切换，装备三流派共享，降低换职业的养成沉没成本",
+   "把飞行战斗从「跑图演出」变成真实战斗维度，并让五行元素直接改变地图通路"
+  ],
+  "target_user": "25-35 岁 MMO 老玩家（逆水寒/一梦江湖/剑三系固定队人群），叠加国风志怪、民俗恐怖题材爱好者",
+  "monetization": "混合：免费下载 + 时装外观/月卡/养成付费；三测「天上谣」曾因化形抽卡与专武装备受争议并提前结束测试，四测删除化形装备「魂灯」、卡池与野外双开定向、装备洗练材料野外免费产出",
+  "lifecycle": "长线运营 MMO：2027-01-08 全平台公测，四轮测试打磨，目标多年长线版本与持续赛季内容"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "2.39GB 级 3D 开放世界 MMO，Unity 自建框架 + 四端互通 + 百人级美术/动画产能，需要的是大厂级预算与多年周期，不是小游戏 2–3 人小组能复刻的体量；且背后是紫龙联合发行、2000 万预约的大 DAU 长线产品。能拿的只有「化形」「Z 轴空战」「五行改场景」这几个已被验证的概念，不是产品本身。",
+  "suggestions": [
+   "只取「化形」概念压成 2D 小游戏双形态切换：击败关底精英后解锁 Boss 形态 30 秒，作为关卡奖励反转",
+   "把「御剑 Z 轴空战」降级成单指上下拖动的高度层判定（上/中/下三层），在 2D 单关里验证立体躲避",
+   "把「五行改场景」做成 3 种可交互地块（水面冻结成路、瘴气点火、岩壁击碎），只做解谜关卡不做开放世界",
+   "不做 MMO 社交与长线养成，改成 7 天单人活动：每日一则志怪奇遇 + 一次化形挑战"
+  ],
+  "risks": [
+   "重资产门槛：3D 大世界 + 化形变身 + 四端互通，投入量级与现有小游戏产品线完全不匹配",
+   "MMO 赛道被老牌长线产品（逆水寒/一梦江湖/剑三）锁死，新品买量成本高",
+   "题材美术辨识度是它最大卖点，换皮无法复制其「阴间美学」口碑"
+  ],
+  "effort": "不建议立项；若只提取化形/空战表现层做 2D 小游戏，约 40–60 人日（1 前端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户被「志怪世界观 + 固定队社交」锁在 MMO 长线里：全平台预约破 2000 万、TapTap 关注 160 万+，买的是晚唐志怪与御剑化形的沉浸，不是某个可拆的机制"
+    },
+    {
+     "lens": "用户",
+     "text": "「化形」「空战」单拎出来一句话能讲清，但剥掉大世界、剧情与和亲友组队后爽感掉一半，搬进小游戏用户不会为它二次买单"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒是重资产与长线内容产能：2.39GB 客户端、四端互通、四轮测试与百人级团队，与现有产品线结构冲突，活动周期内无法回收"
+    },
+    {
+     "lens": "业务",
+     "text": "更该避开的坑是重题材换买量：三测因肝度与化形抽卡被玩家吐槽到提前结束测试，说明长线 MMO 一旦数值失衡口碑反噬极快"
+    }
+   ],
+   "how": [
+    "若只取可迁移项：把「夺舍化形」抽象成通用「变身卡」组件做自主活动的限时玩法——击败精英后获得 3 次变身能力，一周看活动使用率与次日留存",
+    "把「御剑 Z 轴」降成 2D 的高度层判定（上/中/下三层攻击与躲避）做单关小游戏，验证双轨操作是否值得扩到其他产品"
+   ],
+   "gain": [
+    "规避重投入：明确不在大世界 MMO 与 3D 化形上立项，省下的是百人级团队与数年研发周期",
+    "可沉淀资产：把「变身卡」与「高度层判定」抽成两个可复用战斗组件，后续活动位与小游戏可反复调用",
+    "省掉一轮试错：其三测肝度与付费争议已替我们踩过坑，活动位直接按「减负令 + 奖励找回」的节奏做",
+    "规避风险：不碰多人同屏 MMO 与服务器经济，避免拖垮现有小游戏研发与运营节奏"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "飞光阁研发 + 紫龙游戏联合发行（早期 FunPlus 孵化），2027-01-08 四端公测、预约破 2000 万，发行资源已被锁定，无代理或联运入口",
+    "唯一可谈的只有文旅/非遗一类联名，但 IP 与发行权在紫龙侧、题材体量再大也与小游戏业务不匹配"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "景区夜游集章",
+     "how": "把「七界 + 化形」做成景区 AR 集章：每到一处妖鬼点位解锁一种化形贴纸，集齐七界换门票折扣"
+    },
+    {
+     "scene": "国风品牌联名活动",
+     "how": "把「五行改场景」改成 3 种可交互打卡地块，完成元素任务解锁联名券"
+    }
+   ]
+  },
+  "summary": "MMO 重资产不可搬，只取化形与空战表现层"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/0f/82/4a0f82eb-5ba0-080b-092b-3b6cd0800e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/ac/59/e1ac5919-c552-0b3d-e863-ffa56965022f/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/e4/92/2fe49260-5a7b-8471-260f-50a12cbbfe4f/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/2c/95/782c95d4-80be-7bff-daf1-39efa5f7d767/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/46/50/d946500a-de3c-e145-e716-dfeddc7cc84f/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/8c/ce/0d8cceb5-8351-e4d1-5787-e8df4149f1d5/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ac/31/3fac3162-5568-fb36-df71-e74a386d394d/7.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c4/77/0ac4776f-77a2-21b9-739b-9db95a34614e/8.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/68/27/5d6827dd-7516-1b0d-9139-689b54eb4860/2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/0d/c6/e50dc6a1-20e3-b4bd-5d67-25c9910bc85f/3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/32/43/6c32439c-2407-a4fd-1ec1-bb48dfae160f/4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ca/bf/25cabf25-477c-945d-a391-f7bbc9d548ca/5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/79/ae/6d79ae24-e8cf-f508-169b-3086c02cc7fd/6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c4/3a/1fc43a80-1b6f-2310-93e9-044b94a17e14/7.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 13"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/84/71f58424-6f42-7a4e-4af7-f19e8d798388/8.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 14"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "飞光阁工作室研发、紫龙游戏联合发行，原名《代号:界》，2025-12-25 定名并获版号，2027-01-08 PC/iOS/安卓/鸿蒙四端公测，全平台预约破 2000 万",
+   "level": "confirmed"
+  },
+  {
+   "claim": "iOS 国区包体 2387451904 字节（约 2.39GB）、版本 1.2.0、12+、release_date 2027-01-08、卖方 Shanghai Zishun Information Technology Co., Ltd.",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity：二测预下载客户端目录含 UnityPlayer.dll、GameAssembly.dll、qijie_Data，无虚幻 Engine 目录；官方攻略组与多家媒体均辟谣非虚幻 5",
+   "level": "confirmed"
+  },
+  {
+   "claim": "制作人甜少曾任网易《一梦江湖》主策，团队核心参与过《逆水寒》《燕云十六声》《剑网3》",
+   "level": "confirmed"
+  },
+  {
+   "claim": "三测「天上谣」因肝度与化形抽卡+专武装受争议提前结束测试；四测删除化形装备「魂灯」、卡池与野外双开定向、洗练材料野外掉落",
+   "level": "confirmed"
+  },
+  {
+   "claim": "TapTap 预约榜当前 #1（2026-07-06 首见、在榜 58 天、最好 #1），TapTap 关注 160 万+，代言人杨超越",
+   "level": "confirmed"
+  },
+  {
+   "claim": "App Store 卖方 Shanghai Zishun 对应紫龙侧发行主体（未见公司登记资料直接对应，属推断）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6798480010",
+  "https://baike.baidu.com/item/%E4%BB%A3%E5%8F%B7:%E7%95%8C/64263216",
+  "https://www.qijie.cn/official/qijieNews/20261222/27787.html",
+  "https://news.17173.com/content/05152026/131502744.shtml",
+  "https://www.next2p.com/article/chinese-fantasy-mmorpg-as-lunar-whispers-launches-in-china-on-january-8-2027.html",
+  "https://post.smzdm.com/p/ad77qkdd"
+ ],
+ "notes": "",
+ "issues": [
+  "tech.dimension 取值非常规：3D（开放世界 MMO，PC / iOS / 安卓 / 鸿蒙四端互通）"
+ ],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "七界梦谭",
+  "country": "cn",
+  "track_id": 6798480010,
+  "seller": "Shanghai Zishun Information Technology Co., Ltd.",
+  "genres": [
+   "游戏",
+   "娱乐",
+   "角色扮演"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/0f/82/4a0f82eb-5ba0-080b-092b-3b6cd0800e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/ac/59/e1ac5919-c552-0b3d-e863-ffa56965022f/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/e4/92/2fe49260-5a7b-8471-260f-50a12cbbfe4f/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/2c/95/782c95d4-80be-7bff-daf1-39efa5f7d767/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/46/50/d946500a-de3c-e145-e716-dfeddc7cc84f/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/8c/ce/0d8cceb5-8351-e4d1-5787-e8df4149f1d5/6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ac/31/3fac3162-5568-fb36-df71-e74a386d394d/7.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c4/77/0ac4776f-77a2-21b9-739b-9db95a34614e/8.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/68/27/5d6827dd-7516-1b0d-9139-689b54eb4860/2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/0d/c6/e50dc6a1-20e3-b4bd-5d67-25c9910bc85f/3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/32/43/6c32439c-2407-a4fd-1ec1-bb48dfae160f/4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ca/bf/25cabf25-477c-945d-a391-f7bbc9d548ca/5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/79/ae/6d79ae24-e8cf-f508-169b-3086c02cc7fd/6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c4/3a/1fc43a80-1b6f-2310-93e9-044b94a17e14/7.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/84/71f58424-6f42-7a4e-4af7-f19e8d798388/8.jpg/626x1112bb.jpg"
+  ],
+  "description": "前所未见的东方仙诡世界，中式志怪必玩之作——《七界梦谭》，邀君共赴此宴！\n你是身具正厄双法之人，却仅余“一魂”踏入此界。百妖开道，诡门洞开，在这人鬼妖仙杂处的晚唐乱世间，你又将谱写出怎样的故事？\n\n【仙鬼同穴 自成奇幻天地】\n妖鬼之绝唱，国风之离骚！欢迎来到我们的奇境大梦：双月凌空，星河落海，是妖界的风月与相逢；黄泉不远，奈河无边，是鬼界的低吟与徘徊；枯骨成林，乱弦生花，是魔界的妄念与痴狂……正厄双法之谜，已悄然笼罩不同世“界”。\n\n【炼魂夺舍 自由化形百妖】\n诡道亦为妙法！夺舍炼魂，附身战斗，才是七界登仙的不二法门！\n七界独创化形系统，海纳国风妖鬼，既可幻影移形，也能破阵摧敌，霸道四方，更是妙趣横生的社交玩具。\n\n【天地同锋 御剑浮空斗法】\n可能是最好玩的MMO战斗！摒弃战法牧定式，自由切换流派，重塑副本共斗新标杆。\n真正实现“飞行战斗”，御剑浮空斗法，上可凌霄对空、下可临渊对地——纵横天地间，还原“神仙打架”名场面！\n\n【境界跃迁 野外战斗高光】\n无等级真修仙！拒绝传统养成一条龙，惊喜野区自由冒险。\n我们让野外战斗的古典主义快乐重回舞台。寻妖见鬼，持续惊喜（吓）；与人共斗，其乐无穷；境界跃迁，飞升机缘就在此间！\n \n【死生同欢 踏歌携友众乐】\n真的好喜欢和亲友们一起玩七界梦谭！有温度、有烟火、有乐子的阴间社交天地：风水堪舆、百炼成丹、送葬游神、邂逅仙缘……人鬼妖仙，全都上桌！到了叱罗诡市，就像回了家！\n \n下载《七界梦谭》，一场处处生花、振奋人心的如梦之旅，正待你一同启程！",
+  "release_notes": "国风仙诡，自成一界。",
+  "file_size_bytes": 2387451904,
+  "min_os": "15.0",
+  "version": "1.2.0",
+  "release_date": "2027-01-08",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/cn/app/%E4%B8%83%E7%95%8C%E6%A2%A6%E8%B0%AD/id6798480010?uo=4",
+  "fetched_at": "2026-12-25T19:51:43+08:00"
+ },
+ "slug": "七界梦谭_a81c81"
+}

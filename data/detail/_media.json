@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:02:30+08:00",
+ "updated_at": "2026-12-25T19:54:03+08:00",
  "games": {
   "赵云与阿斗": {
    "matched": true,
@@ -12230,6 +12230,592 @@
   "取調室24時 - 証言から犯人を見抜く推理ゲーム": {
    "matched": false,
    "fetched_at": "2026-12-19T13:02:29+08:00"
+  },
+  "捞火锅咯": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:34+08:00"
+  },
+  "Base Demolish": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Base Demolish",
+   "country": "us",
+   "track_id": 6797715356,
+   "seller": "Voodoo",
+   "genres": [
+    "Games"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/4b/ed/bd4beda5-cb16-cbe8-9324-fd2301c30049/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/41/69/da4169e0-918f-68a6-327e-cc06f7740b3f/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/17/84/6017843b-11d2-0a46-0690-76f7270d8fa8/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/5d/49/185d4927-e9ef-3dcf-9612-bad1a473814b/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/47/0a/f7470af9-7dbc-c6a4-6621-ba41f4484c73/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/66/39/be663935-e08a-e43f-0f70-45ca19c63736/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/5b/f8/475bf8ae-df17-19ee-517e-26f57f12b2f7/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/37/c4/e137c466-9cd0-9d59-517d-9a6ad6f0c2a3/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/31/a2/0c31a2ab-6ce8-7b50-e4a8-b6f51b4a4d24/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/cc/99/b4cc9928-ef11-69de-ff27-614920369f0a/5.png/626x1112bb.jpg"
+   ],
+   "description": "Base Demolish is a fun casual shooting and demolition game. Enemies are hiding inside fortified bases, and your number of shots is limited. Observe each structure, aim at key spots, break walls, covers, and defenses, then reveal and defeat the hidden targets.\nEvery level tests your judgment and accuracy. Enemies may hide in different places, and careless shooting can waste your precious shots. Choose the right angle, use limited cannon fire to open a path, expose the targets, and complete each challenge.\nFeatures:  \nAim-and-shoot challenges with limited shots  \nBreak base defenses and reveal hidden enemies  \nVaried base structures and level layouts  \nSatisfying explosions, destruction, and hit feedback\nObserve, aim, and fire. Use limited shots to defeat every hidden enemy!",
+   "release_notes": "Fix bugs;\nAdded new gameplay mechanics and more levels;",
+   "file_size_bytes": 353050624,
+   "min_os": "15.0",
+   "version": "2.1.7",
+   "release_date": "2026-09-07",
+   "rating": 4.6454,
+   "rating_count": 15217,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?uo=4",
+   "fetched_at": "2026-12-25T19:51:37+08:00"
+  },
+  "高手来对决": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:41+08:00"
+  },
+  "七界梦谭": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "七界梦谭",
+   "country": "cn",
+   "track_id": 6798480010,
+   "seller": "Shanghai Zishun Information Technology Co., Ltd.",
+   "genres": [
+    "游戏",
+    "娱乐",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/0f/82/4a0f82eb-5ba0-080b-092b-3b6cd0800e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/ac/59/e1ac5919-c552-0b3d-e863-ffa56965022f/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/e4/92/2fe49260-5a7b-8471-260f-50a12cbbfe4f/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/2c/95/782c95d4-80be-7bff-daf1-39efa5f7d767/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/46/50/d946500a-de3c-e145-e716-dfeddc7cc84f/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/8c/ce/0d8cceb5-8351-e4d1-5787-e8df4149f1d5/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ac/31/3fac3162-5568-fb36-df71-e74a386d394d/7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c4/77/0ac4776f-77a2-21b9-739b-9db95a34614e/8.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/68/27/5d6827dd-7516-1b0d-9139-689b54eb4860/2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/0d/c6/e50dc6a1-20e3-b4bd-5d67-25c9910bc85f/3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/32/43/6c32439c-2407-a4fd-1ec1-bb48dfae160f/4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ca/bf/25cabf25-477c-945d-a391-f7bbc9d548ca/5.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/79/ae/6d79ae24-e8cf-f508-169b-3086c02cc7fd/6.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c4/3a/1fc43a80-1b6f-2310-93e9-044b94a17e14/7.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/84/71f58424-6f42-7a4e-4af7-f19e8d798388/8.jpg/626x1112bb.jpg"
+   ],
+   "description": "前所未见的东方仙诡世界，中式志怪必玩之作——《七界梦谭》，邀君共赴此宴！\n你是身具正厄双法之人，却仅余“一魂”踏入此界。百妖开道，诡门洞开，在这人鬼妖仙杂处的晚唐乱世间，你又将谱写出怎样的故事？\n\n【仙鬼同穴 自成奇幻天地】\n妖鬼之绝唱，国风之离骚！欢迎来到我们的奇境大梦：双月凌空，星河落海，是妖界的风月与相逢；黄泉不远，奈河无边，是鬼界的低吟与徘徊；枯骨成林，乱弦生花，是魔界的妄念与痴狂……正厄双法之谜，已悄然笼罩不同世“界”。\n\n【炼魂夺舍 自由化形百妖】\n诡道亦为妙法！夺舍炼魂，附身战斗，才是七界登仙的不二法门！\n七界独创化形系统，海纳国风妖鬼，既可幻影移形，也能破阵摧敌，霸道四方，更是妙趣横生的社交玩具。\n\n【天地同锋 御剑浮空斗法】\n可能是最好玩的MMO战斗！摒弃战法牧定式，自由切换流派，重塑副本共斗新标杆。\n真正实现“飞行战斗”，御剑浮空斗法，上可凌霄对空、下可临渊对地——纵横天地间，还原“神仙打架”名场面！\n\n【境界跃迁 野外战斗高光】\n无等级真修仙！拒绝传统养成一条龙，惊喜野区自由冒险。\n我们让野外战斗的古典主义快乐重回舞台。寻妖见鬼，持续惊喜（吓）；与人共斗，其乐无穷；境界跃迁，飞升机缘就在此间！\n \n【死生同欢 踏歌携友众乐】\n真的好喜欢和亲友们一起玩七界梦谭！有温度、有烟火、有乐子的阴间社交天地：风水堪舆、百炼成丹、送葬游神、邂逅仙缘……人鬼妖仙，全都上桌！到了叱罗诡市，就像回了家！\n \n下载《七界梦谭》，一场处处生花、振奋人心的如梦之旅，正待你一同启程！",
+   "release_notes": "国风仙诡，自成一界。",
+   "file_size_bytes": 2387451904,
+   "min_os": "15.0",
+   "version": "1.2.0",
+   "release_date": "2027-01-08",
+   "rating": 0,
+   "rating_count": 0,
+   "price": "",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E4%B8%83%E7%95%8C%E6%A2%A6%E8%B0%AD/id6798480010?uo=4",
+   "fetched_at": "2026-12-25T19:51:43+08:00"
+  },
+  "虚环": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:46+08:00"
+  },
+  "火人冲冲冲": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:50+08:00"
+  },
+  "开拓常歌": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:53+08:00"
+  },
+  "这座城我拿定了": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:51:57+08:00"
+  },
+  "秘境夺金": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:01+08:00"
+  },
+  "仙境传说RO:守护永恒的爱2": {
+   "matched": true,
+   "match_score": 0.87,
+   "match_name": "仙境传说：守护永恒的爱",
+   "country": "cn",
+   "track_id": 1071801856,
+   "seller": "X.D. Network Inc.",
+   "genres": [
+    "游戏",
+    "冒险",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/d2/c6/b3d2c60a-c9b8-0ef3-664b-fc524c3b9c0e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/15/b7/9115b78f-e3ba-b85b-c2ad-d7c876085cd6/2778-1284.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/14/b5/cd14b5c3-3ad2-8aa7-2215-be533931af31/8f5f9c30-9d83-4304-9447-e74b7e98858f_2778x1284.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/45/2b/64452b05-9a85-03f9-b718-1d79beed8fe6/641b3ef4-0adf-4e0e-a4b8-f7192f91afb6__U3010_U6d41_U661f_U6797_U3011_U5546_U5e97_U63d0_U5ba1_U56fe2778-1284-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/f9/3d/5ff93d69-98c8-eba4-dfaa-b8369b0f6341/d5f040fd-4259-45a2-b61c-8b178ea4fe6f__U3010_U6c34_U65cf_U9986-2_U3011_U5546_U5e97_U63d0_U5ba1_U56fe2778X1284.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/2e/57/b02e5712-8de8-783e-64cf-2cdfda485d09/ea9c02dc-7954-494a-bdd7-68bc26af220d_6-2778X1284.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/11/d8/8011d8b0-caa4-c2ae-f1d9-3f3ad4b78b73/09670fe2-fb5e-47a8-bc7b-0504f3ad9004_5-2778x1284.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/6c/d5/dc6cd50a-3e13-471f-52ff-50445514acda/2732-2048.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/d3/e2/c3d3e23e-1fc3-0df1-1177-a44312b60cb6/4533c555-419c-47b2-9b51-bd3baf9838d4_2732x2048.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/4b/70/5c4b70a2-b63d-e4d3-f815-2cb025d2cb4a/9c7c9ec0-4cfc-4996-a6eb-3a2596cc7bd9__U3010_U6d41_U661f_U6797_U3011_U5546_U5e97_U63d0_U5ba1_U56fe2732-2048-3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/3c/26/143c2691-9e29-beb8-773b-b6a2ae942d38/70a0b389-89e9-4458-8f25-537f5ec11c33__U3010_U6c34_U65cf_U9986-2_U3011_U5546_U5e97_U63d0_U5ba1_U56fe2732X2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/d2/d6/a7d2d6ff-06ca-c51a-6454-1e549c447ff9/e085494d-cac2-495f-a5a6-eef745c1e7ee_6-2732X2048.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/4f/14/fe4f14a8-c212-9ccb-a0da-b71b3e313d37/4aff5ddd-91df-43c6-be87-e6d3998d6843_5-2732x2048.png/626x1112bb.jpg"
+   ],
+   "description": "亲爱的冒险者们\nRO正式服迎来全新英雄职业「希默梅斯」\n此次更新，「RO」将会推出玩家期待已久的英雄职业「希默梅斯」，作为芙蕾雅的十二神使之一，成立女神之手辅佐芙蕾雅在米德加尔特大陆行动。\n操纵可怖之物进行范围压制，并通过灵魂夺取与复制体机制扰乱战场。\n\n[关注我们]\n官方网站： http://ro.com/\n官方微信：Ragnarok_Online\nTapTap论坛：仙境传说RO：守护永恒的爱",
+   "release_notes": "-英雄职业「希默梅斯」 参战\n职业特色：物理输出\n特色：操纵可怖之物进行范围压制，并通过灵魂夺取与复制体机制扰乱战场。",
+   "file_size_bytes": 4152658944,
+   "min_os": "13.0",
+   "version": "1.1.74",
+   "release_date": "2017-01-18",
+   "rating": 4.18464,
+   "rating_count": 17439,
+   "price": "免费",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E4%BB%99%E5%A2%83%E4%BC%A0%E8%AF%B4-%E5%AE%88%E6%8A%A4%E6%B0%B8%E6%81%92%E7%9A%84%E7%88%B1/id1071801856?uo=4",
+   "fetched_at": "2026-12-25T19:52:03+08:00"
+  },
+  "Dual n-back 記憶力を鍛える脳トレゲーム": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:07+08:00"
+  },
+  "破碎之地": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:10+08:00"
+  },
+  "搬运达人": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:14+08:00"
+  },
+  "LINE:ディズニー ツムツム": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "LINE",
+   "country": "us",
+   "track_id": 443904275,
+   "seller": "LY Corporation",
+   "genres": [
+    "Social Networking"
+   ],
+   "genre": "Social Networking",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ba/d6/05bad62f-35d7-1f7b-d03c-16caa11b98ea/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/1c/d4/651cd4a5-e65a-de23-bc9e-7872edd2dc67/EN_iPhone_01_Chat_1260x2736.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/01/c9/c301c91b-94fb-b960-b71e-ae9dc4a481a3/EN_iPhone_02_Chat_1260x2736.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/6c/90/f26c908e-bbea-21e1-556d-241feefffb9b/EN_iPhone_03_Call_1260x2736.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/a7/82/8ea78255-768f-e3e7-5292-41050c751852/EN_iPhone_04_Album_1260x2736.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/af/a5/b7afa58b-1f70-44b4-131d-126943f58379/EN_iPhone_05_News_1260x2736.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/5c/aa/7f5caaaa-109a-53ed-67de-aae7c76562fd/61e3c8dd-b8db-4021-8c4b-30fabc09731d_12.9_en.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/fd/17/12fd17db-39b2-ec6e-7c27-af3086cdcf7d/d0611ed3-4c44-44d8-81c1-f8333f1cc3ad_12.9_en_chat.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/e1/5e/59e15e8c-4c6a-f0b5-37ed-8d726fe9f0af/d147e02c-656a-4266-a8f8-e2b93fbcefe6_12.9_en_sticker.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/a0/e5/e5a0e5ab-2ae2-72e9-f319-cd7a7759c5a7/9422c894-24f3-480d-aaaa-81406e3c40cb_iPad_01_1Call_en.png/626x1112bb.jpg"
+   ],
+   "description": "LINE is transforming the way people communicate, closing the distance between family, friends, and loved ones—for free. With voice and video calls, messages, and a limitless variety of exciting stickers, you’ll be able to express yourself in ways that you never thought possible. Available all around the world on mobile, desktop, and Apple Watch, the LINE platform continues to grow, always offering new services and features that make your life more fun and convenient.\n\n◆ Messages, Voice calls, Video calls.\nEnjoy voice and video calls and exchanging messages with your LINE friends.\n\n◆ LINE stickers, emojis, and themes\nExpress yourself just the way you want with stickers and emojis. Also, find your favorite themes to customize your LINE app.\n\n◆ Home\nGives you easy access to your friends list, birthdays, the sticker shop and various services and contents offered by LINE.\n\n◆ Seamless connection on mobile, Apple Watch, and desktop\n\nChat anytime and anywhere. Whether you’re on the go or working at the office or remotely, use LINE via your iPhone, Apple Watch, or desktop.\n\n◆ Store your personal information with Keep Memo\n\nMy own chatroom to temporarily store messages, photos, and videos.\n\n◆ Messages protected with Letter Sealing\n\nLetter Sealing encrypts your messages, call history and location information. Always be assured of your privacy when using LINE.\n\n*We recommend using a data plan or connecting to Wi-Fi as you may incur data usage fees otherwise. \n\n*Please check the recommended specifications from LINE settings > “Help center” > “LINE usage environment/Settings” > \"System requirements for LINE” when installing/updating the LINE app. In addition, if you're using an old version of iOS, we recommend updating it to the latest version.\n\n▼Click here to see how to update your iOS version.\nhttps://support.apple.com/en-us/HT204204\n\n**********\nIf your network speed is too slow or you don't have enough device storage, LINE may not install properly.\n\nIf this happens, please check your connection and try again.\n**********",
+   "release_notes": "• We've fixed some bugs and improved features to make LINE even better. Update today for the latest experience!",
+   "file_size_bytes": 427604992,
+   "min_os": "18.0",
+   "version": "26.20.0",
+   "release_date": "2011-06-23",
+   "rating": 3.17337,
+   "rating_count": 18809,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/line/id443904275?uo=4",
+   "fetched_at": "2026-12-25T19:52:17+08:00"
+  },
+  "合合百货城": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:21+08:00"
+  },
+  "第二关王者": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:24+08:00"
+  },
+  "火锅解压馆": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:28+08:00"
+  },
+  "Meta Horizon": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Meta Horizon",
+   "country": "us",
+   "track_id": 1366478176,
+   "seller": "Meta Platforms, Inc.",
+   "genres": [
+    "Games",
+    "Entertainment",
+    "Adventure",
+    "Action"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/78/51/e27851c5-57ea-b212-80ec-0a932db97a62/Apple_-_6.9__Display__U0028iPhone_U0029_-_1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/7b/13/a47b132e-1fa0-0bc9-8317-000ea430fc76/Apple_-_6.9__Display__U0028iPhone_U0029_-_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/da/3f/b2da3f13-70d7-2f2c-e6f1-15c853262fbb/Apple_-_6.9__Display__U0028iPhone_U0029_-_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/10/87/1f1087bd-b21e-e007-42f1-16234531932b/Apple_-_6.9__Display__U0028iPhone_U0029_-_2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2b/46/7d2b46b9-e497-ee78-41f8-c678487183f6/Apple_-_6.9__Display__U0028iPhone_U0029_-_28.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/6e/ed/616eed4e-da98-2545-85f5-92bd3a9e9204/Apple_-_13__Display__U0028iPad_U0029_-_1.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/e0/24/a7e024de-a95a-8cb2-cced-27a269221c45/Apple_-_13__Display__U0028iPad_U0029_-_4.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/18/a9/f618a9b4-b72c-ff83-d308-88c61b53113f/Apple_-_13__Display__U0028iPad_U0029_-_3.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/93/e9/ed93e918-f6a9-1072-4b70-96d39ecbbcb9/Apple_-_13__Display__U0028iPad_U0029_-_2.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c8/ad/0ac8adfb-762f-bd15-49b4-1018807e009e/Apple_-_13__Display__U0028iPad_U0029_-_5.jpg/626x1112bb.jpg"
+   ],
+   "description": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJump into hundreds of free multiplayer games.\nAdventure, action, strategy, puzzle - there’s something for everyone. Play solo or team up with friends, anytime, anywhere.\n\nPlay and Connect\nMeet new friends or invite your crew. Join live games, chat, and share moments as you play together. Complete quests, unlock rewards, and climb leaderboards.\n\nShow Your Style\nPersonalize your avatar with fresh outfits, hairstyles, and emotes. Make your look as bold or chill as you want.\n\nShare Your Moments\nSnap photos and videos, including spatial media, and share them with friends. Relive your best plays and funniest fails.\n\nReady to jump in? Download Meta Horizon and start exploring, playing, and connecting today.",
+   "release_notes": "Performance improvements and bug fixes.",
+   "file_size_bytes": 476987392,
+   "min_os": "15.1",
+   "version": "401.0",
+   "release_date": "2018-05-02",
+   "rating": 4.55004,
+   "rating_count": 246380,
+   "price": "Free",
+   "advisory": "9+",
+   "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=4",
+   "fetched_at": "2026-12-25T19:52:31+08:00"
+  },
+  "燕云十六声": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "燕云十六声",
+   "country": "cn",
+   "track_id": 6475668638,
+   "seller": "Hangzhou NetEase Leihuo Technology Co., Ltd.",
+   "genres": [
+    "游戏",
+    "角色扮演"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/26/c6/5f26c6bc-1ebf-9558-78cd-c63cf2b4d0d3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/52/f7/bb52f79a-3a23-887a-5e6f-033b07b5947c/0_U3001_U5468_U5e74KV2688X1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/3f/fa/a83ffa18-18c3-fe24-71a5-aa9f886f0004/1_U3001_U5149_U5f71_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/6c/63/e76c6391-051b-089e-9ac9-ed7c8a9e03b1/2_U3001_U5c71_U6cb3_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/5c/fb/405cfb87-261f-8d53-5d04-00c6af483be8/3_U3001_U6218_U6597_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/3d/3c/f33d3c42-e362-52ed-9f0c-71d57fc3ceea/4_U3001_U6b66_U5b66_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/f5/1a/46f51a5a-e769-ffd3-c3ad-933df1d85f3b/5_U3001_U7f8e_U5b66_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/76/a8/2976a8f2-6f17-cc41-0c40-78572dec06c7/6_U3001_U81ea_U7531_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/eb/af/95ebaff3-e91d-7d79-7773-f4a8d4e28387/7_U3001_U73a9_U6cd5_U7834_U754c_2688x1242.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/d2/16/d9d2166b-4571-a0aa-e28e-e1d1bf68a63e/0_U3001_U5468_U5e74_U5e86KV2732X2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/d1/2f/27d12fef-036e-47e1-3d11-5a569440ed5f/1_U3001_U5149_U5f71_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/b5/5e/c7b55e49-eabc-8652-fde2-a00f7e940ee7/2_U3001_U5c71_U6cb3_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/93/64/1f936462-0978-e726-3dbf-fead0d612d5e/3_U3001_U6218_U6597_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/59/2e/91592e22-5479-0206-cd9c-006aa9a89b5b/4_U3001_U6b66_U5b66_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/84/cc/4084cc6b-0c89-f3e2-b2bf-2a2996196100/5_U3001_U7f8e_U5b66_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/b9/8a/c4b98a88-163f-967f-022f-9807afa34c31/6_U3001_U81ea_U7531_U7834_U754c_2732x2048.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/f2/f1/6af2f1a8-67e9-9445-ec77-9fef6fbb1b3e/7_U3001_U73a9_U6cd5_U7834_U754c_2732x2048.jpg/626x1112bb.jpg"
+   ],
+   "description": "《燕云十六声》首次实现了“中国特色武功”与开放世界品类的融合，玩家将在充满谜题的无缝地图中，众揽天下风光，探秘海量地宫，同时偷师百家武学，身兼十八般武器，学遍太极、点穴、狮吼功、蛤蟆功等全新奇术，创造属于自己的武侠冒险。 \n游戏深度还原了百工百器、建筑营造、历法天象、民俗游艺、岐黄医术等16种文化建树，展现出极具时代氛围和东方魅力的古代社会画卷。\n\n\n--不是其他开放世界，是沉浸开放历史--\n不束缚，真开放\n古代风貌，中式绝活，史话趣谈…脚下热土，是叙不尽的历史烟火和真实生活。\n纯粹写实的画面品质，只是为了让武侠世界本该如此。\n\n--不是其他武侠网游，是独众皆乐之旅--\n不套路，真武侠\n见招拆招，单人探索，多人同行…无门无派练就武学奇术，不问出处我即是我。\n充满疑局的单人探索体验，将只是广阔侠旅的一个注脚。\n\n--不是其他MMO，是无限未定人生--\n不规训，真自由\n通关无线路，冒险无目标，人生无定义…抛却所有既定，才有人人向往的自由。\n挣脱过往的规则束缚，聆听心中所想，创造独一无二的游戏之旅。\n\n--不是其他常规战斗，是纯正武术打斗--\n不妥协，真动作\n着力反馈，攻守博弈，真实打斗…玩转十八般武器，兼具物理科学与暴力美学。\n精心设计的武侠动作，兼纳百家的武学理念，出手即是真功夫。\n\n--不是其他江湖市井，是华夏文明之声--\n不独响，真共鸣\n百工百器，刑罚律令，王道兵戈…聆听电影级文化叙事，探寻看得见的声音。\n游览燕云大地，深入中式谜境，和鲜为人知的时代记忆不期而遇。\n\n关注我们\n官方网站: 16.163.com\n官方微博：@燕云十六声\n官方微信：燕云十六声\n官方抖音：燕云十六声官方",
+   "release_notes": "二周年庆典在即，多个重磅内容破界而来！踏入新区域「姑苏泽」，探索奇诡武侠；上手新武器「盘龙棍」，金像奖武指打造，招式随身形而变；另有传世名著「红楼梦」联动登场，还可获取包含258自选时装、动态帷屏等丰富福利，诚邀全球少东家共赴盛会！",
+   "file_size_bytes": 4001838080,
+   "min_os": "15.0",
+   "version": "1.0.120",
+   "release_date": "2025-01-07",
+   "rating": 4.74373,
+   "rating_count": 456959,
+   "price": "免费",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0/id6475668638?uo=4",
+   "fetched_at": "2026-12-25T19:52:33+08:00"
+  },
+  "脑子突然开挂": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:37+08:00"
+  },
+  "斯诺克147训练营": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:40+08:00"
+  },
+  "[777Real]CR牙狼XX": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:44+08:00"
+  },
+  "撸铁铁": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:48+08:00"
+  },
+  "AR Warzone: Laser Tag": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "AR Warzone: Laser Tag",
+   "country": "us",
+   "track_id": 6848654139,
+   "seller": "BRAIN CODE TECHNOLOGIES PTE. LTD.",
+   "genres": [
+    "Games",
+    "Action",
+    "Entertainment",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/67/f6/3e67f67f-4116-71b3-7fbb-678b66e39353/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/4e/f7/334ef77e-5950-4d2a-5391-17de30bf7264/AR_Warzone_iPhone_SS01_Play_With_Friends.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/ad/bc/96adbc83-13ab-4bed-7c56-74a14b5c96b3/AR_Warzone_iPhone_SS02_Choose_Weapon.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/f4/bd/81f4bdc8-80e5-031d-b7e3-6dd8fcd01fdd/AR_Warzone_iPhone_SS03_Drone_Invasion.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/9d/cf/419dcf11-84d6-62f0-b321-5890573d6d6b/SS_U00234_iPhone.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/d9/3a/cdd93aed-d927-1325-bf51-386e3d1208b0/AR_Warzone_iPhone_SS05_Claim_Your_Victory.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/cf/29/e0cf291e-a793-0ae7-996c-4ce1c2ef577f/AR_Warzone_iPhone_SS06_Conquer_Every_Boss.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/91/26/c2912678-702b-249d-441e-41c7fb0520fa/AR_Warzone_iPhone_SS07_Arsenal.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/75/eb/2375eb9f-8668-63d6-fc10-39ba5cee77dd/AR_Warzone_iPhone_SS08_Rewards.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/c0/7c/4dc07cf6-dd7a-c881-7ad5-111980a48369/AR_Warzone_iPad_SS01_Play_With_Friends.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/4b/eb/0c4beb59-9feb-60d2-6159-17981688a45c/AR_Warzone_iPad_SS02_Choose_Weapon.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/25/17/0a2517a2-d7b3-713e-a2d8-d9097a26c0a7/AR_Warzone_iPad_SS03_Drone_Invasion.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/7b/24/ef7b2498-bfe2-6eca-83f0-25a92ad7acde/SS_U00234_iPad.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/ec/ce/38ecce98-3960-688b-cd0b-1e289f511164/AR_Warzone_iPad_SS05_Claim_Your_Victory.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/2b/2b/782b2b94-34d1-c6c0-0a4e-06ea25290d4b/AR_Warzone_iPad_SS06_Conquer_Every_Boss.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/d6/7c/dbd67c26-a04c-42c7-95cf-a2214adc8956/AR_Warzone_iPad_SS07_Arsenal.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/ee/29/84ee2952-74ab-1bc9-ab12-c960e7f83333/AR_Warzone_iPad_SS08_Rewards.jpg/626x1112bb.jpg"
+   ],
+   "description": "AR Warzone: Laser Tag – Enter a New Reality!\n\nTurn your surroundings into a place for action, precision, and exciting laser tag challenges!\n\nAR Warzone: Laser Tag brings augmented reality and first-person shooting together in an interactive mobile gaming experience. Use your iPhone or iPad to discover virtual opponents in your environment, aim at moving targets, and test your reflexes through immersive shooting challenges.\n\nPrepare your weapons, explore different ways to play, and take on aerial enemies. Whether you're practicing your aim or competing against other players online, every match gives you another chance to put your skills to the test.\n\nGET READY FOR EVERY ENCOUNTER\n\nWeapon Customization\n\nSelect your preferred weapons and arrange your personal loadout before entering a match. Choose your equipment and prepare a setup that fits your shooting style.\n\nDaily Bonus Rewards\n\nVisit the game regularly to collect daily rewards. Enjoy additional in-game incentives and make each return to AR Warzone more rewarding.\n\nOnline Multiplayer Competition\n\nConnect with other players and participate in online shooting matches. Challenge your opponents, demonstrate your accuracy, and compete to achieve better results.\n\nEXPERIENCE LASER TAG IN AUGMENTED REALITY\n\nReal-World AR Gameplay\n\nUse your device's camera to place virtual action within your surroundings. Discover digital targets in your play area and enjoy an interactive experience that combines your environment with virtual gameplay.\n\nFirst-Person Shooting\n\nTake control from a first-person viewpoint. Aim carefully, follow your targets, and improve your shooting accuracy as you progress through different encounters.\n\nDrone Target Challenges\n\nKeep your eyes on incoming enemy drones. Track their movements, adjust your aim, and test your precision against aerial targets.\n\nSolo & Online Game Modes\n\nChoose how you want to play. Take on drone challenges independently or enter online multiplayer matches for competitive shooting action.\n\nAIM SHARPER. PLAY YOUR WAY.\n\nFrom selecting your weapons to facing aerial opponents, AR Warzone: Laser Tag combines augmented reality, first-person action, and multiplayer competition in one gaming experience.\n\nExplore your surroundings, challenge your shooting abilities, collect daily rewards, and discover what awaits in your next match.\n\nDownload AR Warzone: Laser Tag and bring the action into your world!\n\nBy using this app, you agree to our:\nPrivacy Policy: https://sites.google.com/view/turbineapps/ar-warzone/privacy-policy\nTerms of Use: https://sites.google.com/view/turbineapps/ar-warzone/terms-of-use",
+   "release_notes": "Bugs Fixes & Improvement.",
+   "file_size_bytes": 139011072,
+   "min_os": "15.0",
+   "version": "1.0.2",
+   "release_date": "2026-12-19",
+   "rating": 4.13636,
+   "rating_count": 66,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/ar-warzone-laser-tag/id6848654139?uo=4",
+   "fetched_at": "2026-12-25T19:52:51+08:00"
+  },
+  "火锅捞不停": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:55+08:00"
+  },
+  "王炸对决": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:52:59+08:00"
+  },
+  "寻源冲破封锁": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:03+08:00"
+  },
+  "烧脑你不行": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:06+08:00"
+  },
+  "Nut Stack: Sort Puzzle": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Nut Stack: Sort Puzzle",
+   "country": "us",
+   "track_id": 6791946629,
+   "seller": "Nova Games Technology Limited",
+   "genres": [
+    "Games",
+    "Casual",
+    "Puzzle"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/62/d5/8a62d5ed-7a02-46b3-f1ef-48ef7d85f85f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/1e/21/5e1e21b3-2d2a-7450-baad-e230fd7d7193/screenshot_001.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d0/30/e4d0309f-be37-adcc-7463-130e76114e7e/screenshot_004.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/9d/5a/3f9d5a15-887a-c7cd-b69d-c5d1334777c9/screenshot_003.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/63/44/cd634414-9138-d5e5-eb36-103622df4092/screenshot_005.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/6d/05/c06d0507-a8a6-99b7-f89b-f24efe121fda/screenshot_002.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/47/a1/e147a138-acf7-f6e6-26b7-17698c6bd729/screenshot_001.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/47/05/824705e4-12b3-94c4-57db-07e3a8b4baf9/screenshot_005.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/40/f6/b440f66d-8f2e-7d40-7fb3-6a6f98f22b18/screenshot_004.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/b6/a8/61b6a8bf-7300-ffa9-6f21-45d71407dc31/screenshot_002.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/ba/37/1cba373a-21f0-52aa-3aa3-11ee90c3a887/screenshot_003.png/626x1112bb.jpg"
+   ],
+   "description": "Welcome to Nut Stack：Sort Puzzle, the relaxing sorting game where colorful nuts are scattered across screws, and it’s up to you to bring order. Your goal is simple: move the nuts one by one until every screw holds a perfect stack of a single color. No timers. No rush. Just the calm satisfaction of watching messy piles transform into neat, matching towers.\nGame Features:\n- Sort, Stack, and Solve\nEach level gives you a set of screws loaded with mixed-up colorful nuts. Pick up the top nut from any screw and place it onto another — but only if the colors match or the screw is empty. It’s easy to pick up, yet every move asks you to plan ahead.\n- A Fresh Twist on Classic Sorting\nIf you love water sort or ball sort puzzles, you’ll feel right at home. Nut Stack：Sort Puzzle takes that familiar, deeply satisfying sorting loop and gives it a tactile new feel — Stacking nuts onto screws feels crisp, chunky, and impossibly satisfying.\n- Relax at Your Own Pace\nThere are no clocks, no countdowns, and no fail states. Take as much time as you need. Undo a move, rethink your strategy, and enjoy the soothing rhythm of sorting. This is a puzzle game designed to calm your mind, not test your nerves.\n- From Simple to Clever\nEarly levels are gentle and welcoming, with just a few colors and plenty of room to move. As you progress, more screws, more nuts, and tighter arrangements appear — turning each puzzle into a quietly rewarding brain teaser that keeps you engaged without ever feeling unfair.\n- Satisfying Every Time\nWhen the last nut clicks into place and a messy screw becomes a flawless single-color stack, the moment is pure satisfaction. Smooth animations and gentle sound effects make every completion feel like a small victory.\nWhy You’ll Love Nut Stack：Sort Puzzle:\n- If you love sorting, organizing, and tidying things up, this game was made for you.\n- If you enjoy puzzle games that let you play at your own speed — on the couch, on a break, or winding down at night — you’ll feel right at home.\n- If you’re looking for a distraction-free game that keeps your mind quietly engaged without stress, this is it.\n- If you find joy in watching scattered pieces come together into perfect order, you’ll keep coming back for more.\nDownload Nut Stack：Sort Puzzle today and start sorting the nuts, one move at a time.",
+   "release_notes": "Improved game performance and stability.\nFixed known issues for a smoother overall experience\nAdd new non-consumable purchase items,The entrance is on the homepage.",
+   "file_size_bytes": 389752832,
+   "min_os": "15.0",
+   "version": "0.1.0",
+   "release_date": "2026-08-05",
+   "rating": 4.75901,
+   "rating_count": 12644,
+   "price": "Free",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/us/app/nut-stack-sort-puzzle/id6791946629?uo=4",
+   "fetched_at": "2026-12-25T19:53:10+08:00"
+  },
+  "模拟器大挑战": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:13+08:00"
+  },
+  "地铁跑酷 - 冬日奇缘": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "地铁跑酷 - 冬日奇缘",
+   "country": "cn",
+   "track_id": 995122577,
+   "seller": "iDreamSky Technology Limited",
+   "genres": [
+    "游戏",
+    "冒险",
+    "动作",
+    "娱乐"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/1e/ab/621eabda-6b75-0f8b-35d8-fd68f1626b8c/01.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/0a/60/e30a6086-51b9-7b8d-7b6a-c72aa9b36862/04.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/41/79/d9417942-8084-86d2-0804-cf83df005e77/03.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/32/54/b2325463-76a9-dadb-0f22-e2e4b9a06046/05.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/d6/fc/75d6fcd3-a136-be62-953a-ede360a3b795/02.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/36/cb/9936cbdc-5abc-6e2f-ee11-d55aea4c6cab/1.jpeg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/35/98/753598ef-0f09-8459-282f-cd3c8113a639/2.jpeg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/b3/63/5ab36331-6f47-7b59-789f-e8706bbddb43/3.jpeg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/09/4b/f6094b58-54c9-3fac-613c-1b80bd700653/4.jpeg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/65/98/aa6598f1-0144-9dfc-3654-882ae9d6ced4/5.jpeg/626x1112bb.jpg"
+   ],
+   "description": "【游戏特色】\n《地铁跑酷》哈尔滨版本开启！探索冰雪奇观，邂逅全新角色，参与哈尔滨联动挖宝，赢取角色冰雕杰克！无尽积分礼惊喜上线，同时首充最低1元解锁七日好礼，更有人气角色返场、幸运砸蛋及丰富福利等你来拿！\n--3D酷跑、环游世界\n地铁跑酷每一个版本都会带你观赏一个城市的风采，全世界所有城市，在游戏中都有可能遇见，特色的地铁、特色的城市美景，在你眼中大方光彩，以绚烂美丽的一面刻印在你的脑海中!\n--风靡全球、广受好评\n大家都在玩！聚会、下课、坐公交、坐地铁、休闲在家，随时随地来一局，轻松挑战历史纪录，体验突破自我的快感。\n\n【游戏介绍】\n游戏的背景设定在地铁铁轨上，玩家要帮助杰克和淘气的小伙伴们逃离警察的追捕，闪避前方障碍物与往来的地铁。\n简单的上手操作，丰富的游戏画面，众多的城市场景，让你爱不释手！\n《地铁跑酷》作为一款全球知名的精品手游，已多次登上各大排行榜。\n小伙伴，还等什么，让熊孩子杰克带你环游全世界吧！\n\n【联系我们】\n如果你喜欢我们的游戏，欢迎随时给我们评价、留言。\n\n地铁跑酷官方公众号：ditiepaoku2015\n地铁跑酷官方网站：http://pao.uu.cc\n地铁跑酷官方群：819098101\n地铁跑酷官方微博：地铁跑酷官方\n\n\n【注意事项】\n《地铁跑酷》订阅说明与 Apple官方订阅功能\n1．订阅价格与周期\n您可在游戏內订阅炫跑卡特权礼包（订阅价格为6元订阅周期为30天）\n2．关于订阅内容\n订阅特权礼包的用户，可以在订阅期內立即获得免除游戏内插页广告展示的特权，特权在游戏中立即生效；\n3．订阅价格与周期\n您可在游戏内订阅炫跑卡会员（订阅价格为6元订阅周期为30天）\n4．关于订阅内容\n订阅炫跑卡会员的用户，可以在订阅期內每天领取钥匙，特权在游戏中立即生效；\n5．关于自动续订\n苹果 App Store官方订阅功能为自动续费订阅。用户需手动在 iTunes／ Apple ID设置管理中关闭自动续订功能，如果订阅期结束前的一天内未关闭自动续订功能，订阅周期会自动延续；\n6．隐私政策及声明\n隐私声明：https://www.idreamsky.com/3472.html?type=privacy\n服务条款：https://www.idreamsky.com/3472.html?type=agreement\n\n微博：地铁跑酷官方\n微信公众号：地铁跑酷  (ditiepaoku2015)",
+   "release_notes": "《地铁跑酷》哈尔滨主题版本开启！奔赴冰城，畅玩冰雪世界！\n【冰城哈尔滨地图全新上线】\n奔赴冰城哈尔滨，开启冬日跑酷之旅！全新联动自研地图正式登场，穿梭中央大街、冰雪大世界、哈尔滨火车站与音乐长廊，领略北国冰雪风光，感受独特的城市魅力！\n【冰雪主题角色集结】\n尘途灵司、逐风灯使、冰光灵主、律弦灵使等全新角色携专属装备登场，多款冰雪主题形象等你收集，开启冬日限定收藏之旅！\n【首充优化，1元解锁七日好礼】\n首充赠礼活动全新优化，最低1元即可解锁七日奖励！累计登录领取全新角色「涂鸦琪琪」、专属头像框及配套滑板，还有金币、钥匙等实用道具！\n【无尽积分礼上线，挑战赢奖励】\n参与无尽模式累积积分，逐步解锁永久角色、滑板、背饰及丰富道具，通过免费领取、观看广告或消耗跑酷币等方式获取奖励！\n【哈尔滨联动挖宝，解锁冰雕杰克】\n收集锤子开启八大挖宝关卡，探索隐藏宝藏，完成全部关卡即可获得限定角色「冰雕杰克」！\n【赛季焕新，丰富玩法上线】\n全新「雪境奇旅」秘典、「归途拾遗」收集活动、「流焰珍藏」累消活动同步开启，雪恩、炽雪飞驰等全新形象等待解锁，赛季商城也将迎来焕新！\n【幸运砸蛋，冰雪角色登场】\n「时序彼岸」「绯焰流光」两套幸运砸蛋活动开启，参与活动可获取冰雪主题角色「尘途灵司」「逐风灯使」及其专属装备！\n【人气角色限时返场】\n「时光珍藏」活动同步返场，苏晚、沈泽、朱娜等人气角色限时回归，经典形象再度与你相遇！\n奔赴冰城哈尔滨，探索冰雪奇观，收集限定角色与冬日好礼，开启全新的冰雪跑酷之旅！",
+   "file_size_bytes": 1724566528,
+   "min_os": "15.0",
+   "version": "7.09.0",
+   "release_date": "2017-01-23",
+   "rating": 4.65061,
+   "rating_count": 5418220,
+   "price": "免费",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7-%E5%86%AC%E6%97%A5%E5%A5%87%E7%BC%98/id995122577?uo=4",
+   "fetched_at": "2026-12-25T19:53:15+08:00"
+  },
+  "[グリパチ]Lパチスロ 革命機ヴァルヴレイヴ2": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:19+08:00"
+  },
+  "小镇家园模拟器": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:22+08:00"
+  },
+  "Yarn Sort Craze!": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Yarn Sort Craze!",
+   "country": "us",
+   "track_id": 6838203800,
+   "seller": "Brave HK Limited",
+   "genres": [
+    "Games",
+    "Puzzle",
+    "Casual"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/04/04/48040483-3962-e4bc-c4b2-2970478d7579/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/9d/6e/f19d6e34-27d4-de59-e871-2dddbc1d3d73/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/12/e3/f712e3de-3517-2cbd-7481-a82b57502b2d/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/7b/73/f27b7369-3a0a-752c-a41c-78917e3afc08/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/ff/ea/a2ffea79-8a60-a960-b620-acb8bef9a967/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/67/36/7f67364d-06a2-9fea-77d5-92f80b38c689/5.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/0a/78/1e0a7807-a1fb-200e-40fd-410b1b473486/1.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/14/85/9a1485fe-18a2-e88a-b848-b8c4193cb0d0/2.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/46/26/30462608-186e-97e9-b2a6-a799438d9d30/3.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/24/cb/0b24cb30-4144-df29-5f3e-11497f2c8118/4.png/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/b7/aa/26b7aab2-37e2-4a6b-405e-32589a433b04/5.png/626x1112bb.jpg"
+   ],
+   "description": "Yarn Sort Puzzle! is a satisfying yarn puzzle where every level hides a colorful picture made of tangled threads. Pick the right yarn, pull each strand from the picture, and watch it slowly unravel. Easy to start, but choose carefully — limited space can turn one wrong move into a tricky knot!\n\nHOW TO PLAY\n• Tap a yarn roll to pull the matching threads from the picture\n• Sort the colors and clear each strand in the right order\n• Plan your moves when the available slots start to fill up\n• Unravel the whole picture to complete the level\n• Use boosters when you need a little help\n\nFEATURES\n• Satisfying yarn-pulling and unraveling animations\n• Simple one-tap controls with smart sorting puzzle challenges\n• Colorful pictures with fun and trendy designs\n• Easy to learn, but every level makes you think\n• A relaxing mix of yarn sort, color sort, and color puzzle gameplay\n• Plenty of levels to unwind, sort, and clear\n\nFind the right yarn, pull every thread, and enjoy the satisfying moment when the whole picture unravels!\n\nDownload Yarn Sort Puzzle! and start sorting today!",
+   "release_notes": "- update level\n- fix bug",
+   "file_size_bytes": 387506176,
+   "min_os": "15.0",
+   "version": "1.6",
+   "release_date": "2026-12-01",
+   "rating": 4.70518,
+   "rating_count": 251,
+   "price": "Free",
+   "advisory": "17+",
+   "url": "https://apps.apple.com/us/app/yarn-sort-craze/id6838203800?uo=4",
+   "fetched_at": "2026-12-25T19:53:26+08:00"
+  },
+  "暮光海岛": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:30+08:00"
+  },
+  "车速狂飙": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:33+08:00"
+  },
+  "战垒传说": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:37+08:00"
+  },
+  "ひらめき事件簿": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:40+08:00"
+  },
+  "ねこ探し 2 (Find The Cat 2)": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:44+08:00"
+  },
+  "一战就上头": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:48+08:00"
+  },
+  "老六烧脑解谜": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:52+08:00"
+  },
+  "挪车爱消除": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:53:56+08:00"
+  },
+  "Curfew: 多人联机恐怖游戏": {
+   "matched": true,
+   "match_score": 1.0,
+   "match_name": "Curfew: 多人联机恐怖游戏",
+   "country": "cn",
+   "track_id": 6827351694,
+   "seller": "Shreyan Narula",
+   "genres": [
+    "游戏",
+    "冒险",
+    "动作"
+   ],
+   "genre": "Games",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/a1/5d/9fa15dc7-4318-8cf6-7017-5c56fab0480f/01-crack.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/5c/46/185c4670-d75d-8556-5983-aab85aef857f/02-friends.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/95/dc/8795dc98-4458-7232-829c-b1630e751a1e/03-freddy.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/73/81/f1738197-733b-2bfa-090f-5a7e22196e7c/04-coco.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/02/fb/c102fb89-a1e7-6aea-5445-5fabcb6aabb3/05-flash.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/a3/80/6ca380d5-862d-e749-1a1b-90dfba5acf4c/06-find.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/d1/5d/0dd15d4b-28d9-9f06-f2ba-3c841a4d2eee/07-gate.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/4b/d0/594bd0e8-2824-69a1-1006-cd9c905c6a0a/08-cell.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/4e/4f/ea4e4ff8-2734-7423-b553-824314499ea5/09-practice.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/1c/96/281c96bf-24b2-1938-4801-1cb8416b8436/10-room.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/6e/22/af6e2286-c512-eece-e9ee-53f4246a82b1/01-crack.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/c8/b7/f6c8b74f-c44b-5fe0-b57a-83b7cbb4cea7/02-friends.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/f6/4a/b7f64ad4-20b3-3fff-6c9a-df95123a7d30/03-freddy.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/b4/a8/69b4a8c4-510c-a672-43bd-8f2bef4e575c/04-coco.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/84/69/3f846984-fdbd-2227-25c8-91af39162181/05-flash.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/7d/ad/b57dad73-d920-52e1-f6ee-23feaa262ed3/06-find.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/a4/22/aba42250-973f-0a73-7b6f-9c86d387ffb3/07-gate.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/6d/e6/7e6de6fc-67ae-c016-61b2-5cb9a52d3ca2/08-cell.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/70/4c/1d704c7b-c126-bee7-d34a-450b55a0e866/09-practice.jpg/626x1112bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/c7/31/b5c731c8-8120-6511-ea3c-b5d767ff0452/10-room.jpg/626x1112bb.jpg"
+   ],
+   "description": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了。\n\n三个鬼魂在里面等着你，它们能听见你的每一步。躲藏、潜行，找到能打开出路的东西，然后逃出去。\n\n谁在追捕你\nSister Mercy 能看见你，也能听见你。相机闪光会让她暂时失明。气枪能把她击倒。\nFreddy 是瞎子。他靠声音追捕你。在他附近走得太吵，他就会找到你。\nCoco 隔着墙也能闻到你的气味，它会扑到你脸上尖叫，直到其他鬼魂赶来。用手电筒照它。\n\n如何生存\n蹲着走就不会发出声音。墙壁能挡住一半的声音。被发现了？躲到床底下、衣柜里或箱子里，或者扔东西把它们引开。被抓住了？你会失去一个夜晚。和朋友一起玩时，你会被关进牢房，等别人来救你。\n\n宅邸\n三层楼，一个地下室和一个阁楼。你需要的东西每晚都会换位置，你有五个夜晚逃出去。\n\n和朋友一起玩\n创建房间，把 4 个字母的房间码发给好友。好友可以用电脑、手机或平板加入。\n\n操作\n左手拇指移动，右手拇指看向四周，用按钮使用、投掷、躲藏和蹲下。横屏游玩。\n\n免费。无广告。无需购买任何东西。单人游玩无需联网；和好友开房间需要联网。游戏支持简体中文。\n\n有问题或想法？写信到 hello@topg.games 或访问 cn.curfewgame.com",
+   "release_notes": "Curfew 1.4.0\n• 新地图：客轮。独自或和朋友一起，活着离开 Vesper 号。\n• 新的逃生方式：火箭、救生艇或游泳，每种都有自己的结局。\n• 你和朋友的新形象：新的身体、头发和衣服。\n• 拉杆现在总会告诉你下一步做什么。\n• 在许多手机上夜晚更流畅。",
+   "file_size_bytes": 110144512,
+   "min_os": "15.0",
+   "version": "1.4.0",
+   "release_date": "2026-10-31",
+   "rating": 4.52147,
+   "rating_count": 163,
+   "price": "免费",
+   "advisory": "12+",
+   "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=4",
+   "fetched_at": "2026-12-25T19:53:58+08:00"
+  },
+  "奇妙像素": {
+   "matched": false,
+   "fetched_at": "2026-12-25T19:54:02+08:00"
   }
  }
 }

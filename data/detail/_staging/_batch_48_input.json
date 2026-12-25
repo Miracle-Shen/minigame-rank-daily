@@ -1,0 +1,151 @@
+{
+ "batch": 48,
+ "total_batches": 48,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_48.json",
+ "games": [
+  {
+   "name": "七界梦谭",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 1
+   },
+   "category_l1": "角色扮演",
+   "category_l2": "修仙、高画质、MMORPG、开放世界、国风、3D",
+   "publisher": "飞光阁工作室",
+   "first_seen": "2026-07-06",
+   "appearances": 58,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "七界梦谭",
+    "country": "cn",
+    "track_id": 6798480010,
+    "seller": "Shanghai Zishun Information Technology Co., Ltd.",
+    "genres": [
+     "游戏",
+     "娱乐",
+     "角色扮演"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/0f/82/4a0f82eb-5ba0-080b-092b-3b6cd0800e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/ac/59/e1ac5919-c552-0b3d-e863-ffa56965022f/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/e4/92/2fe49260-5a7b-8471-260f-50a12cbbfe4f/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/2c/95/782c95d4-80be-7bff-daf1-39efa5f7d767/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/46/50/d946500a-de3c-e145-e716-dfeddc7cc84f/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/8c/ce/0d8cceb5-8351-e4d1-5787-e8df4149f1d5/6.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ac/31/3fac3162-5568-fb36-df71-e74a386d394d/7.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c4/77/0ac4776f-77a2-21b9-739b-9db95a34614e/8.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/68/27/5d6827dd-7516-1b0d-9139-689b54eb4860/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/0d/c6/e50dc6a1-20e3-b4bd-5d67-25c9910bc85f/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/32/43/6c32439c-2407-a4fd-1ec1-bb48dfae160f/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/ca/bf/25cabf25-477c-945d-a391-f7bbc9d548ca/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/79/ae/6d79ae24-e8cf-f508-169b-3086c02cc7fd/6.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/c4/3a/1fc43a80-1b6f-2310-93e9-044b94a17e14/7.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/84/71f58424-6f42-7a4e-4af7-f19e8d798388/8.jpg/626x1112bb.jpg"
+    ],
+    "description": "前所未见的东方仙诡世界，中式志怪必玩之作——《七界梦谭》，邀君共赴此宴！\n你是身具正厄双法之人，却仅余“一魂”踏入此界。百妖开道，诡门洞开，在这人鬼妖仙杂处的晚唐乱世间，你又将谱写出怎样的故事？\n\n【仙鬼同穴 自成奇幻天地】\n妖鬼之绝唱，国风之离骚！欢迎来到我们的奇境大梦：双月凌空，星河落海，是妖界的风月与相逢；黄泉不远，奈河无边，是鬼界的低吟与徘徊；枯骨成林，乱弦生花，是魔界的妄念与痴狂……正厄双法之谜，已悄然笼罩不同世“界”。\n\n【炼魂夺舍 自由化形百妖】\n诡道亦为妙法！夺舍炼魂，附身战斗，才是七界登仙的不二法门！\n七界独创化形系统，海纳国风妖鬼，既可幻影移形，也能破阵摧敌，霸道四方，更是妙趣横生的社交玩具。\n\n【天地同锋 御剑浮空斗法】\n可能是最好玩的MMO战斗！摒弃战法牧定式，自由切换流派，重塑副本共斗新标杆。\n真正实现“飞行战斗”，御剑浮空斗法，上可凌霄对空、下可临渊对地——纵横天地间，还原“神仙打架”名场面！\n\n【境界跃迁 野外战斗高光】\n无等级真修仙！拒绝传统养成一条龙，惊喜野区自由冒险。\n我们让野外战斗的古典主义快乐重回舞台。寻妖见鬼，持续惊喜（吓）；与人共斗，其乐无穷；境界跃迁，飞升机缘就在此间！\n \n【死生同欢 踏歌携友众乐】\n真的好喜欢和亲友们一起玩七界梦谭！有温度、有烟火、有乐子的阴间社交天地：风水堪舆、百炼成丹、送葬游神、邂逅仙缘……人鬼妖仙，全都上桌！到了叱罗诡市，就像回了家！\n \n下载《七界梦谭》，一场处处生花、振奋人心的如梦之旅，正待你一同启程！",
+    "release_notes": "国风仙诡，自成一界。",
+    "file_size_bytes": 2387451904,
+    "min_os": "15.0",
+    "version": "1.2.0",
+    "release_date": "2027-01-08",
+    "rating": 0,
+    "rating_count": 0,
+    "price": "",
+    "advisory": "12+",
+    "url": "https://apps.apple.com/cn/app/%E4%B8%83%E7%95%8C%E6%A2%A6%E8%B0%AD/id6798480010?uo=4",
+    "fetched_at": "2026-12-25T19:51:43+08:00"
+   }
+  },
+  {
+   "name": "消除有一套",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 1
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "武汉千勋科技有限公司",
+   "first_seen": "2026-12-18",
+   "appearances": 8,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-19T13:01:56+08:00"
+   }
+  },
+  {
+   "name": "虚环",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 7
+   },
+   "category_l1": "二次元",
+   "category_l2": "养成、卡牌",
+   "publisher": "腾讯",
+   "first_seen": "2026-11-09",
+   "appearances": 4,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:51:46+08:00"
+   }
+  },
+  {
+   "name": "高手来对决",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 4
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "长沙游品互娱科技有限公司",
+   "first_seen": "2026-12-21",
+   "appearances": 5,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:51:41+08:00"
+   }
+  }
+ ]
+}
