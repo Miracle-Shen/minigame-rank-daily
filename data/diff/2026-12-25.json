@@ -1,0 +1,865 @@
+{
+  "date": "2026-12-25",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "合合百货城",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "江西梦饶互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd127c3b318d87033",
+          "publisher_id": 20202316
+        },
+        {
+          "rank": 10,
+          "name": "王炸对决",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxc818dff2dc9f073d",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 6,
+          "name": "合合百货城",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "江西梦饶互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd127c3b318d87033",
+          "publisher_id": 20202316
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "合合百货城",
+          "category": "休闲",
+          "category_rank": 5,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "江西梦饶互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd127c3b318d87033",
+          "publisher_id": 20202316
+        },
+        {
+          "rank": 10,
+          "name": "王炸对决",
+          "category": "休闲",
+          "category_rank": 9,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxc818dff2dc9f073d",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [
+        {
+          "rank": 16,
+          "name": "暮光海岛",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "江西贪玩信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx40672c6f884bb771",
+          "publisher_id": 20002355
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 3,
+          "name": "QQ经典农场",
+          "category": "休闲",
+          "category_rank": 2,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx5306c5978fdb76e4",
+          "publisher_id": 20002309
+        },
+        {
+          "rank": 12,
+          "name": "永远的蔚蓝星球",
+          "category": "休闲",
+          "category_rank": 8,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "广州颂悦信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd704b6fcc8ba8e9e",
+          "publisher_id": 20192374
+        },
+        {
+          "rank": 20,
+          "name": "王者征途",
+          "category": "角色",
+          "category_rank": 3,
+          "subcategory": "MMO",
+          "slogan": "",
+          "publisher": "上海巨人统平网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxbfc89b084ad52a75",
+          "publisher_id": 20002338
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 16,
+          "name": "暮光海岛",
+          "category": "休闲",
+          "category_rank": 11,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "江西贪玩信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx40672c6f884bb771",
+          "publisher_id": 20002355
+        }
+      ]
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 2,
+          "name": "火人冲冲冲",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "棱晶互娱（深圳）科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttdb03adbe440e72d207",
+          "publisher_id": 20262356
+        },
+        {
+          "rank": 8,
+          "name": "撸铁铁",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfd6a8bd7625e7a2d02",
+          "publisher_id": 20162324
+        },
+        {
+          "rank": 10,
+          "name": "寻源冲破封锁",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt584d2ef0c628adb902",
+          "publisher_id": 20302447
+        },
+        {
+          "rank": 18,
+          "name": "老六烧脑解谜",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf6ef8052688e3a7f07",
+          "publisher_id": 20292343
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 7,
+          "name": "脑子突然开挂",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2d6c5bd1b309a88302",
+          "publisher_id": 20302447
+        }
+      ],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "停不下来",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt4323359edd43ba8b07",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 16,
+          "name": "车速狂飙",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉爆鸣互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttbb01cdbc2566417507",
+          "publisher_id": 20262386
+        },
+        {
+          "rank": 20,
+          "name": "指尖快消",
+          "category": "寻物",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd206a4bb4d0d870102",
+          "publisher_id": 20162324
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "老六烧脑解谜",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf6ef8052688e3a7f07",
+          "publisher_id": 20292343
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "火人冲冲冲",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "棱晶互娱（深圳）科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttdb03adbe440e72d207",
+          "publisher_id": 20262356
+        },
+        {
+          "rank": 7,
+          "name": "脑子突然开挂",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2d6c5bd1b309a88302",
+          "publisher_id": 20302447
+        },
+        {
+          "rank": 8,
+          "name": "撸铁铁",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门营火科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttfd6a8bd7625e7a2d02",
+          "publisher_id": 20162324
+        },
+        {
+          "rank": 10,
+          "name": "寻源冲破封锁",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt584d2ef0c628adb902",
+          "publisher_id": 20302447
+        },
+        {
+          "rank": 18,
+          "name": "老六烧脑解谜",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京互动天娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf6ef8052688e3a7f07",
+          "publisher_id": 20292343
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "我的花园世界",
+          "category": "模拟经营",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南途趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcc26ba9b532f1e8202",
+          "publisher_id": 20243982
+        },
+        {
+          "rank": 11,
+          "name": "烈焰觉醒",
+          "category": "1",
+          "category_rank": 11,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州悦妙网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0d317b8c92384c8302",
+          "publisher_id": 20243443
+        },
+        {
+          "rank": 13,
+          "name": "占城大师",
+          "category": "解谜",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉多趣信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt6f4919f4f1282b6f07",
+          "publisher_id": 20012405
+        },
+        {
+          "rank": 17,
+          "name": "永远的蔚蓝星球",
+          "category": "塔防",
+          "category_rank": 17,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州颂悦信息技术有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttda92ac2f459a5db307",
+          "publisher_id": 20192374
+        },
+        {
+          "rank": 20,
+          "name": "跃动小子",
+          "category": "回合战斗",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "柏项网络科技（上海）有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt526924d4cd552d9602",
+          "publisher_id": 20012413
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 5,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 2,
+          "name": "开拓常歌",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京点点星耀科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttaca2da1f32dba24107",
+          "publisher_id": 20302744
+        },
+        {
+          "rank": 18,
+          "name": "挪车爱消除",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd518a3a54b61cf1302",
+          "publisher_id": 20232337
+        },
+        {
+          "rank": 19,
+          "name": "奇妙像素",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门焕游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt061c70a19864b09707",
+          "publisher_id": 20262427
+        }
+      ],
+      "first_on_board": [
+        {
+          "rank": 9,
+          "name": "花开时见你",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tteb349d89754c21bc07",
+          "publisher_id": 20303005
+        }
+      ],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 9,
+          "name": "花开时见你",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tteb349d89754c21bc07",
+          "publisher_id": 20303005
+        }
+      ],
+      "totals": {
+        "new_to_board": 4,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 2,
+          "name": "开拓常歌",
+          "category": "1",
+          "category_rank": 2,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京点点星耀科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttaca2da1f32dba24107",
+          "publisher_id": 20302744
+        },
+        {
+          "rank": 9,
+          "name": "花开时见你",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州春芒网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tteb349d89754c21bc07",
+          "publisher_id": 20303005
+        },
+        {
+          "rank": 18,
+          "name": "挪车爱消除",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd518a3a54b61cf1302",
+          "publisher_id": 20232337
+        },
+        {
+          "rank": 19,
+          "name": "奇妙像素",
+          "category": "1",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门焕游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt061c70a19864b09707",
+          "publisher_id": 20262427
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 4,
+          "name": "破碎之地",
+          "category": "冒险"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 7,
+          "name": "虚环",
+          "category": "二次元",
+          "subcategory": "养成、卡牌"
+        },
+        {
+          "rank": 10,
+          "name": "不完全燃烧",
+          "category": "二次元",
+          "subcategory": "ARPG、多人联机、动作"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 4,
+          "name": "破碎之地",
+          "category": "冒险"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [
+        {
+          "rank": 6,
+          "name": "Meta Horizon",
+          "publisher": "Meta Platforms, Inc.",
+          "category": "Games",
+          "app_id": "1366478176",
+          "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJ"
+        }
+      ],
+      "returning": [
+        {
+          "rank": 9,
+          "name": "Charades Guess Game · Guessly",
+          "publisher": "smak apps",
+          "category": "Games",
+          "app_id": "6473058122",
+          "url": "https://apps.apple.com/us/app/charades-guess-game-guessly/id6473058122?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/9d/b7/ec9db724-6b62-5652-acbd-ca6aae4f7980/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Ready to turn ordinary hangouts into unforgettable moments? Meet Guessly — a cha"
+        },
+        {
+          "rank": 12,
+          "name": "Imposter Game - Party Edition",
+          "publisher": "Sven Vucak",
+          "category": "Games",
+          "app_id": "6745120053",
+          "url": "https://apps.apple.com/us/app/imposter-game-party-edition/id6745120053?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/46/f4/6846f45a-611e-9ec4-d137-80e88f9b1b0f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "One of you is the imposter. Can the rest of you tell?\n\nImposter Game is a party "
+        },
+        {
+          "rank": 19,
+          "name": "Fortnite",
+          "publisher": "Epic Games Inc.",
+          "category": "Games",
+          "app_id": "6483539426",
+          "url": "https://apps.apple.com/us/app/fortnite/id6483539426?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Play and battle with friends in Fortnite. Be the last player standing in Battle "
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 6,
+          "name": "Meta Horizon",
+          "publisher": "Meta Platforms, Inc.",
+          "category": "Games",
+          "app_id": "1366478176",
+          "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJ"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 3,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "Meta Horizon",
+          "publisher": "Meta Platforms, Inc.",
+          "category": "Games",
+          "app_id": "1366478176",
+          "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJ"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 0,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "publisher": "Shreyan Narula",
+          "category": "游戏",
+          "app_id": "6827351694",
+          "url": "https://apps.apple.com/cn/app/curfew-%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F/id6827351694?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "slogan": "Curfew 是一款免费的多人恐怖游戏：可以单人游玩，也可以和最多 3 位好友联机，一起逃离一座闹鬼的宅邸。\n\n据说，这座房子从不放走任何进去的人。你还是进去了"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 14,
+          "name": "[グリパチ]Lパチスロ 革命機ヴァルヴレイヴ2",
+          "publisher": "CommSeed Corporation",
+          "category": "ゲーム",
+          "app_id": "6792955907",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AA%E3%83%91%E3%83%81-l%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E9%9D%A9%E5%91%BD%E6%A9%9F%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%B4%E3%83%AC%E3%82%A4%E3%83%B42/id6792955907?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/8d/a0/7f8da043-84f9-68a7-afc9-3c9025f2ad3a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "■初代を継承し進化を遂げた革命が、ここに始まる!!\n2025年にホールデビューした人気機種『Lパチスロ 革命機ヴァルヴレイヴ2』がグリパチに登場！\n『ハラキリダ"
+        },
+        {
+          "rank": 16,
+          "name": "ひらめき事件簿",
+          "publisher": "ONIGIRI GAMES",
+          "category": "ゲーム",
+          "app_id": "6808048592",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "LINE：ディズニー ツムツム",
+          "publisher": "LINE Corporation",
+          "category": "ゲーム",
+          "app_id": "724594093",
+          "url": "https://apps.apple.com/jp/app/line-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%83%84%E3%83%A0%E3%83%84%E3%83%A0/id724594093?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/21/34/83213424-a0cd-ff6c-cb1a-d05270705136/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.png",
+          "slogan": "ディズニーストアで大人気のぬいぐるみTSUM TSUM(ツムツム)を集めてつなげる簡単パズルゲームがLINEに登場！\nミッキーマウスや､ドナルドダック､くまのプ"
+        },
+        {
+          "rank": 20,
+          "name": "Roblox (ロブロックス)",
+          "publisher": "Roblox Corporation",
+          "category": "ゲーム",
+          "app_id": "431946152",
+          "url": "https://apps.apple.com/jp/app/roblox-%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9/id431946152?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "slogan": "Roblox（ロブロックス） – さまざまなジャンルのゲーム数百万種を無料でプレイ。\n\nRobloxには、どんなプレイヤーにも対応できるあらゆるゲームが揃ってい"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 14,
+          "name": "[グリパチ]Lパチスロ 革命機ヴァルヴレイヴ2",
+          "publisher": "CommSeed Corporation",
+          "category": "ゲーム",
+          "app_id": "6792955907",
+          "url": "https://apps.apple.com/jp/app/%E3%82%B0%E3%83%AA%E3%83%91%E3%83%81-l%E3%83%91%E3%83%81%E3%82%B9%E3%83%AD-%E9%9D%A9%E5%91%BD%E6%A9%9F%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%B4%E3%83%AC%E3%82%A4%E3%83%B42/id6792955907?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/8d/a0/7f8da043-84f9-68a7-afc9-3c9025f2ad3a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "■初代を継承し進化を遂げた革命が、ここに始まる!!\n2025年にホールデビューした人気機種『Lパチスロ 革命機ヴァルヴレイヴ2』がグリパチに登場！\n『ハラキリダ"
+        },
+        {
+          "rank": 16,
+          "name": "ひらめき事件簿",
+          "publisher": "ONIGIRI GAMES",
+          "category": "ゲーム",
+          "app_id": "6808048592",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付"
+        }
+      ]
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
