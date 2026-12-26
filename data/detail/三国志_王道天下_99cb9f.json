@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "name": "三国志:王道天下",
+ "updated_at": "2026-12-26",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
+  "category_l1": "游戏",
+  "category_l2": "",
+  "boards": [
+   "ios/国区免费榜"
+  ],
+  "ranks": {
+   "ios/国区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6758007435"
+  },
+  "first_seen": "2026-07-06",
+  "appearances": 49,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "3D",
+  "art_style": "写实历史正剧风：光荣特库摩全程监修的甲胄、衣冠与城池形制，沉稳的暗金与青灰色调，3D 沙盘山川关隘",
+  "dims": {
+   "engine": 4,
+   "art": 5,
+   "anim": 4,
+   "physics": 3,
+   "logic": 5,
+   "data": 5,
+   "server": 5,
+   "audio": 4
+  },
+  "dim_notes": {
+   "engine": "成都奇侠互娱 BOSS 直聘 Unity 客户端岗坐实公司技术栈（项目级未取证）；在成熟 Unity 上做 3D 沙盘、四端互通与多赛季内容，框架和性能适配需长期投入",
+   "art": "iOS 包 3.06GB，高精度 3D 名将、全 3D 九州大地图与城池关隘，美术经历三次大版本迭代，赛季还在持续产内容",
+   "anim": "武将专属 3D 登场动画、技能演出、沙盘行军与攻城表现，量大但非顶格动作向",
+   "physics": "三维战场有移速、射程、碰撞与站位判定，属战棋式轻物理，不是刚体或动作模拟",
+   "logic": "同盟国战 + 三维配将站位 + 兵种进阶 + 上百战法 + 风物志探索 + 赛季玩法，系统耦合深",
+   "data": "主公拜师/专长、武将、战法、兵种、城池经济多线养成，叠加赛季重置、跨赛季保留与不重复橙卡池，数值调控是长期工程",
+   "server": "PC/安卓/iOS/鸿蒙四端同服、万人同盟攻城与大规模国战同步，强联网长线基建",
+   "audio": "沉稳国风配乐与战斗音效，未见全语音口径，按大厂 SLG 常规计 4"
+  },
+  "asset_notes": "3.06GB 级 3D 资产：高精度武将模型、九州全 3D 地图、城池关隘、技能与赛季演出；光荣方还监修甲胄形制与《三国志》IP 立绘授权。美术与授权本身就是壁垒，AI 只能辅助图标与 UI，核心资产无法压缩。",
+  "notes": "光荣特库摩《三国志》40 周年正版授权，成都奇侠互娱研发（2016 年成立，2020/2021 年相继获英雄游戏与腾讯投资，研发 5 年、投入约 5 亿元、团队约同类 1.5 倍，公测前备好前三个赛季），哔哩哔哩游戏发行；App Store 卖方 Shanghai Hode Information Technology（B 站体系），bundleId com.bilibili.wdtx，登记主体上海幻电。2025-08-21 获版号（国新出审〔2025〕1631 号，ISBN 978-7-498-15551-1）。2026-12-24 10 点公测，首日 iOS 免费榜 #1、畅销 #3，12-25 升至畅销 #2；TapTap 评分由 8.3 回落到 7.3（1300+ 条评价）。卖点为主公本人上阵且养成跨赛季保留、三维站位/移速/射程、不重复橙卡池、终身免费月卡、自动铺路与预约攻城；公测送孙坚/乐进、S1 最高 18888 黄金 + 220 抽，段奕宏与刘浩存代言。与《三国:谋定天下》同属 B 站三国 SLG 双线。",
+  "cost_score": 4.38,
+  "cost_level": "极高"
+ },
+ "play": {
+  "core_loop": "主公开垦资源地、营建城池、招将配阵，与同盟合纵连横攻城略地；每场战斗在三维战场上摆站位、配兵种与战法，靠移速/射程/碰撞打出以少胜多，赛季结束重开新一轮沙盘，主公与部分养成跨赛季保留。",
+  "highlights": [
+   "三维战场站位：同一套武将换前排/侧翼/后排就换结果，开荒期靠调站位就能打过原本打不过的地，策略回报直接",
+   "主公本人上阵且养成跨赛季保留：每个赛季不用从零养主角，降低重开荒的沉没感",
+   "不重复橙卡池 + 终身免费月卡（每日 80 黄金）：抽到橙将必是新战力，付费焦虑被结构性压低",
+   "自动铺路 + 自动预约攻城：把 SLG 最肝的铺路与集合等待变成后台指令，减少打卡感",
+   "风物志寻访：在大沙盘上找隐士、收奇闻、点图鉴，给种田与国战间隙提供探索目标"
+  ],
+  "innovations": [
+   "把光荣《三国志》经典立绘授权与高精度 3D 名将建模结合，做专属登场动画强化正统感",
+   "主公作为独立可养成武将参与剧情与战斗，且养成成果跨赛季继承",
+   "SLG 中把免费月卡做成终身制，并用不重复橙卡池重构抽卡付费"
+  ],
+  "target_user": "25-40 岁光荣《三国志》系列老玩家与率土/三战类同盟 SLG 玩家，偏重度、重社交",
+  "monetization": "混合：免费下载 + 抽卡/月卡/外观/赛季内容付费；官方口径不卖资源、不卖加速、不重复橙卡池、终身免费月卡，首年另投 1 亿元现金 + 上亿元流量扶持同盟生态",
+  "lifecycle": "长线赛季制 SLG，公测前已储备前三个赛季内容，目标多年运营并延长《三国志》IP 生命周期"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "3.06GB 级 3D 沙盘 + 四端互通 + 5 年 5 亿研发 + 光荣正版授权 + B 站发行，是典型大厂重资本长线 SLG；小游戏 2-3 人组既拿不到 IP，也扛不起同盟国战服务端与赛季内容产能。能带走的是「三维站位」「不重复卡池」「自动铺路」这几个设计点，不是产品本身。",
+  "suggestions": [
+   "把「三维站位/射程/移速」压成 2D 九宫格前后排教学关：只做单格移动改变克制，7 天活动即可验证",
+   "把「不重复橙卡池」借用为活动保底机制：同池橙色图鉴不重复掉落，降低收集挫败",
+   "把「自动铺路/预约攻城」抽象为放置玩法的离线指令队列，回来一次性结算",
+   "不做同盟国战与四端互通；若坚持三国题材，改做单人割据剧情关卡"
+  ],
+  "risks": [
+   "IP 与资本双壁垒：光荣正版授权 + B 站发行 + 5 亿研发，同题材正面撞车必输",
+   "重联网基建：万人同盟、四端同服与赛季合服，小团队无法复制",
+   "口碑对数值极敏感：开服当日 TapTap 8.3 跌到 7.3，高预期下卡池与帧率小问题会被放大"
+  ],
+  "effort": "不建议立项；若只提取「三维站位→九宫格」与「不重复保底」做活动组件，约 15–25 人日（1 前端 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "玩家买的是《三国志》40 周年正统 IP、同盟国战与赛季长线，公测首日 iOS 免费 #1/畅销 #3、TapTap 1300+ 条评价说明需求真实，但都锁在 IP 与社交关系里"
+    },
+    {
+     "lens": "用户",
+     "text": "单拆「三维站位」「不重复卡池」一句话能讲清，可剥掉名将、同盟与长线赛季后，小游戏用户没有继续追的动力，也不愿为 3GB 包体等待"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒是 IP 授权 + 5 年 5 亿研发 + 四端互通 + 万人同服，任意一项都超出现有小游戏产品线的资源边界"
+    },
+    {
+     "lens": "业务",
+     "text": "更该避开的是 SLG 长线坑：赛季内容、数值调控与同盟生态要持续投入，当前产品线没有承接这种重运营的排期"
+    }
+   ],
+   "how": [
+    "只取「三维站位」：做一个 2D 九宫格前后排的 7 天活动关，玩家拖动武将换排即可改变克制，一周看通关率与次日留存",
+    "只取「不重复保底」：在自有收集活动里做同池图鉴不重复掉落，A/B 对比收集完成率与付费转化"
+   ],
+   "gain": [
+    "规避投入：明确不立项 3D 沙盘与同盟国战，省下的是数亿级研发与长线服务器成本",
+    "可沉淀组件：把「九宫格站位克制」与「不重复图鉴保底」抽成两个轻量模块，活动位可反复复用",
+    "省掉内容产能：不跟着做赛季与风物志，避免把团队拖进每月产内容的无底洞",
+    "拿到定价参照：不重复橙卡池 + 终身免费月卡的组合，可作为自有抽卡活动「保底感」设计的对照"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "研发奇侠互娱（英雄游戏、腾讯投资）+ 发行 B 站，IP 在光荣特库摩手里，三方关系已锁定，无代理或联运入口",
+    "公开素材与买量创意即可作参考，无商务接触必要"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "九宫格布阵活动关",
+     "how": "把三维战场压成 3×3 九宫格，每关只允许移动一格站位，凭射程与前后排克制通关"
+    },
+    {
+     "scene": "图鉴不重复保底活动",
+     "how": "沿用不重复橙卡池思路，把同池重复掉落改成必出新图鉴，接进日常收集线"
+    }
+   ]
+  },
+  "summary": "IP 与重资产双壁垒，不建议搬；只借站位与不重复保底"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/cc/84/59cc8439-5469-2902-d0ad-9cb75de69373/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（cn）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/bf/f3/1bbff3e3-2afb-d76b-1c4b-d25c46bcea48/2556x1179-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/0b/24/240b2424-7442-8aa8-a891-cc002173daa5/1-2556x1179__U66f9_U64cd.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/3e/d2/783ed250-f2dc-8e41-b61e-f06ae0482d3c/2-2556x1179__U8c82_U8749.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/00/56/b7005609-19c9-8277-44f9-b19fa5f3cac1/3-2556x1179__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/ec/7a/f8ec7a42-623e-e513-f7a5-23cfd984a823/4-2556x1179__U8d75_U4e91.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ff/61/7eff612e-e379-a894-3a0b-66fad45c1ce3/5-2556x1179__U5415_U5e03.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/95/e7/9295e7df-bd92-4851-cf07-252f2e261732/2732x2048-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/59/58/8c595876-0fe8-9298-872f-6083e568c24b/1-2732x2048__U66f9_U64cd.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/a9/6b/b3a96bd7-b6df-4d5d-3e5a-c7ae5cceb404/2-2732x2048__U8c82_U8749.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/b9/9e/2bb99ebf-0440-5b74-e51b-9e34db0aadc9/3-2732x2048__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/83/48/8c834826-a66d-76cd-e31e-8648fa4b9b5e/4-2732x2048__U8d75_U4e91.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/f3/d2/69f3d2ca-adec-cbac-6750-9a92615b413d/5-2732x2048__U5415_U5e03.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（cn）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 国区 App Store：3.06GB、v1.0.13、2026-12-24 上线、bundleId com.bilibili.wdtx、卖方 Shanghai Hode Information Technology",
+   "level": "confirmed"
+  },
+  {
+   "claim": "光荣特库摩正版授权，成都奇侠互娱研发，哔哩哔哩游戏发行，登记主体上海幻电",
+   "level": "confirmed"
+  },
+  {
+   "claim": "研发 5 年、投入约 5 亿元、团队约同类 1.5 倍、公测前备好前三个赛季、首年 1 亿现金 + 上亿流量生态扶持",
+   "level": "confirmed"
+  },
+  {
+   "claim": "2025-08-21 获版号：国新出审〔2025〕1631 号，ISBN 978-7-498-15551-1",
+   "level": "confirmed"
+  },
+  {
+   "claim": "公测首日 iOS 免费榜 #1、畅销 #3；12-25 快照畅销 #2；TapTap 评分 8.3 回落至 7.3、1300+ 条评价",
+   "level": "confirmed"
+  },
+  {
+   "claim": "二测起获《三国志8 Remake》经典立绘授权，并为刘备/关羽/张飞/吕布等实装专属 3D 登场动画",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断 Unity：仅见成都奇侠互娱 BOSS 直聘 Unity 客户端开发岗，未见项目级客户端取证",
+   "level": "inferred"
+  },
+  {
+   "claim": "App Store 卖方 Shanghai Hode Information Technology 属 B 站/上海幻电体系",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/cn/app/id6758007435",
+  "https://baike.baidu.com/item/%E4%B8%89%E5%9B%BD%E5%BF%97%EF%BC%9A%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/66490665",
+  "https://www.yzwb.net/news/ty/202612/t20261224_425776.html",
+  "https://view.inews.qq.com/a/20261117A0CJ0A00",
+  "https://new.qq.com/rain/a/20260714A09WBG00",
+  "https://m.ali213.net/news/gl2612/1843827.html",
+  "https://www.zhipin.com/job_detail/24433b45005f69340nJ53NW1GFFW.html"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "三国志：王道天下",
+  "country": "cn",
+  "track_id": 6758007435,
+  "seller": "Shanghai Hode Information Technology Co.,Ltd.",
+  "genres": [
+   "游戏",
+   "策略"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/cc/84/59cc8439-5469-2902-d0ad-9cb75de69373/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/bf/f3/1bbff3e3-2afb-d76b-1c4b-d25c46bcea48/2556x1179-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/0b/24/240b2424-7442-8aa8-a891-cc002173daa5/1-2556x1179__U66f9_U64cd.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/3e/d2/783ed250-f2dc-8e41-b61e-f06ae0482d3c/2-2556x1179__U8c82_U8749.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/00/56/b7005609-19c9-8277-44f9-b19fa5f3cac1/3-2556x1179__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/ec/7a/f8ec7a42-623e-e513-f7a5-23cfd984a823/4-2556x1179__U8d75_U4e91.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ff/61/7eff612e-e379-a894-3a0b-66fad45c1ce3/5-2556x1179__U5415_U5e03.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/95/e7/9295e7df-bd92-4851-cf07-252f2e261732/2732x2048-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/59/58/8c595876-0fe8-9298-872f-6083e568c24b/1-2732x2048__U66f9_U64cd.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/a9/6b/b3a96bd7-b6df-4d5d-3e5a-c7ae5cceb404/2-2732x2048__U8c82_U8749.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/b9/9e/2bb99ebf-0440-5b74-e51b-9e34db0aadc9/3-2732x2048__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/83/48/8c834826-a66d-76cd-e31e-8648fa4b9b5e/4-2732x2048__U8d75_U4e91.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/f3/d2/69f3d2ca-adec-cbac-6750-9a92615b413d/5-2732x2048__U5415_U5e03.jpg/626x1112bb.jpg"
+  ],
+  "description": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 黄金 + 220 抽 福利领取>> 不卖加速资源，终身免费月卡福利，全3D次世代武将，全图鉴不重复橙卡池\n\n《三国志：王道天下》是由国人原创研发，光荣特库摩正版授权的全新沙盘战争策略游戏。游戏承袭经典三国志画风，以次世代高精细3D建模重塑名将神采、铺展九州山河，让名将有风骨、山河有气象，为你带来更高质感的三国征战体验。\n游戏采用长线赛季制运营，不卖资源、不卖VIP加速，降肝减氪，以自动铺路、自动预约攻城等功能减少重复操作，让操作更省心、谋略有深度。首推不重复卡池抽卡机制，更有丰厚赛季福利与终身免费月卡相伴，助你从容开局、尽兴征战。\n\n在这里，你将扮演一名初入乱世的主公，开垦资源、经营城池、发展经济科技，寻访并招募人才，壮大麾下兵马。在三维战场上，将武将、兵种、战法与站位、移速、射程相互配合，体验更丰富、更具策略深度的配将乐趣。你还将与万千玩家结成同盟，合纵连横、攻城略地，从一城基业走向天下争锋，亲手书写属于你的三国历史。\n\n\n【垦土兴城，经略天下】\n兴一城烟火，定万里山河。从乱世中的一座城起步，开垦沃土、攻占资源地，营建城池、发展经济、研习科技，让粮仓渐满、城郭渐盛，把每一寸土地经营成逐鹿天下的底气，招募三国名将，进阶兵种、壮大军势，亲率精兵清剿贼寇，在乱世中立起自己的旗号。\n与盟友合纵连横，在群雄之间谋进退，于烽烟之中争天下。联军集结，旌旗蔽野，共谋远交近攻之策，携手攻城略地、征伐九州。从阡陌间的第一垄新田，到雄关前的万千兵马，你亲手经营的基业，终将成为角逐天下的力量。这一次，入主三国，兴城、聚将、会盟、出征，亲自写下你的王道宏图。\n\n\n【三维战场，配将升级】\n真正的三国战场，从来不是固定队的数值对撞。全新三维战场，将移速、射程、碰撞与走位融入配将，让武将组合与战场布局环环相扣。站在哪里、能走多远、打得到谁，每一个选择，都为阵容打开新的战术可能。每一步都写进胜负。\n前排牵制，为骑兵创造绕后空间；远程压制，凭射程优势抢占先机；召唤封路，让敌军突进步步受阻。从选将搭配到战前布阵，让每名武将各展所长，让整支队伍形成攻防合力。\n上百种武将战法随心搭配，十余组兵种自由进阶，召唤流、风筝流、迂回流等多种打法任你探索。同一组武将，也能因布阵与战场环境的变化，衍生出不同的破局之策。让你的谋略落在每一处站位、每一次交锋，为你带来更丰富、更具策略深度的三国配将体验。\n\n\n【重塑经典，3D焕新】\n名将有风骨，山河有气象。承袭经典三国志武将画风，以次世代高精细3D建模重塑名将神采。从面容神态到甲胄纹理，从兵刃锋芒到举手投足，全员动态演绎，让熟悉的三国群雄跃然眼前。\n纯3D大地图铺展九州壮阔山河，层叠山川、巍峨城关与经典地标共同绘就恢宏的三国征战长卷。纵览天下，可见山河气势；深入其间，可赏风物细节。寻访隐世名士、收集奇闻轶事、点亮风物图鉴，在奇遇中觅得奇珍异宝。让每一次出征，都走进有名将风采、有山河胜景、有历史余韵的三国。\n\n【降肝减负，福利满满】\n厚礼迎主公，公测送不停。游戏坚持不卖数值、不卖资源加速、不卖兵力，让你把心思放在经营布局，把谋略用在沙场争锋。\n公测送双橙将孙坚、乐进，一赛季更有18888黄金＋220抽福利可领，还有终身免费月卡相伴！首创不重复橙卡池，池内橙卡抽取不重复，让每一次橙将收获，都为帐下增添一位新战力，助你广纳群雄、从容开局。\n极简交互、自动铺路、自动预约攻城，减少重复操作，降低日常肝度，把时间留给值得推敲的战术与布局。操作更省心，谋略有深度，告别游戏里的“上班打卡”，尽享运筹帷幄的乐趣。\n更有风云演武、烽火会战双重玩法，丰富赛季征程，告别长草期的枯燥等待。厚礼常伴，战局常新，让每一次入局，都有值得期待的精彩。",
+  "release_notes": "1、修复部分bug\n2、更新了世界地图\n3、更新了其他功能",
+  "file_size_bytes": 3062230016,
+  "min_os": "15.0",
+  "version": "1.0.13",
+  "release_date": "2026-12-24",
+  "rating": 0,
+  "rating_count": 0,
+  "price": "",
+  "advisory": "17+",
+  "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=4",
+  "fetched_at": "2026-12-11T19:46:23+08:00"
+ },
+ "slug": "三国志_王道天下_99cb9f"
+}

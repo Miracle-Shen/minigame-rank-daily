@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T19:58:21+08:00",
+ "generated_at": "2026-12-26T12:16:14+08:00",
  "source": "today",
  "total": 152,
- "pending": 72,
- "done": 80,
+ "pending": 68,
+ "done": 84,
  "with_icon": 27,
  "entries": [
   {
@@ -94,126 +94,6 @@
    "first_seen": "2026-12-19",
    "appearances": 7,
    "best_rank": 4,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "消除有一套",
-   "slug": "消除有一套_5b0935",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 1
-   },
-   "platform_app_ids": {
-    "douyin": "tt58542ee9c630efb907"
-   },
-   "publisher": "武汉千勋科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-12-18",
-   "appearances": 8,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "高手来对决",
-   "slug": "高手来对决_074c4a",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/新游榜"
-   ],
-   "ranks": {
-    "douyin/新游榜": 4
-   },
-   "platform_app_ids": {
-    "douyin": "ttee8f983270ea27a402"
-   },
-   "publisher": "长沙游品互娱科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-12-21",
-   "appearances": 5,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "七界梦谭",
-   "slug": "七界梦谭_a81c81",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 1
-   },
-   "platform_app_ids": {},
-   "publisher": "飞光阁工作室",
-   "category_l1": "角色扮演",
-   "category_l2": "修仙、高画质、MMORPG、开放世界、国风、3D",
-   "first_seen": "2026-07-06",
-   "appearances": 58,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "虚环",
-   "slug": "虚环_7a477e",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "taptap/预约榜"
-   ],
-   "ranks": {
-    "taptap/预约榜": 7
-   },
-   "platform_app_ids": {},
-   "publisher": "腾讯",
-   "category_l1": "二次元",
-   "category_l2": "养成、卡牌",
-   "first_seen": "2026-11-09",
-   "appearances": 4,
-   "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -3317,6 +3197,37 @@
    }
   },
   {
+   "name": "消除有一套",
+   "slug": "消除有一套_5b0935",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 1
+   },
+   "platform_app_ids": {
+    "douyin": "tt58542ee9c630efb907"
+   },
+   "publisher": "武汉千勋科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-18",
+   "appearances": 8,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "修仙王朝模拟器",
    "slug": "修仙王朝模拟器_580ec5",
    "status": "done",
@@ -3348,6 +3259,66 @@
    }
   },
   {
+   "name": "高手来对决",
+   "slug": "高手来对决_074c4a",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 4
+   },
+   "platform_app_ids": {
+    "douyin": "ttee8f983270ea27a402"
+   },
+   "publisher": "长沙游品互娱科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-21",
+   "appearances": 5,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "七界梦谭",
+   "slug": "七界梦谭_a81c81",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 1
+   },
+   "platform_app_ids": {},
+   "publisher": "飞光阁工作室",
+   "category_l1": "角色扮演",
+   "category_l2": "修仙、高画质、MMORPG、开放世界、国风、3D",
+   "first_seen": "2026-07-06",
+   "appearances": 58,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "无限大",
    "slug": "无限大_7ca968",
    "status": "done",
@@ -3364,6 +3335,35 @@
    "category_l2": "角色扮演、高自由度、都市、二次元、动作、高画质、3D",
    "first_seen": "2026-07-06",
    "appearances": 135,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "虚环",
+   "slug": "虚环_7a477e",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 7
+   },
+   "platform_app_ids": {},
+   "publisher": "腾讯",
+   "category_l1": "二次元",
+   "category_l2": "养成、卡牌",
+   "first_seen": "2026-11-09",
+   "appearances": 4,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",

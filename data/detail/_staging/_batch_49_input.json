@@ -1,0 +1,148 @@
+{
+ "batch": 49,
+ "total_batches": 49,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_49.json",
+ "games": [
+  {
+   "name": "三国志:王道天下",
+   "boards": [
+    "ios/国区免费榜"
+   ],
+   "ranks": {
+    "ios/国区免费榜": 2
+   },
+   "category_l1": "游戏",
+   "category_l2": "",
+   "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
+   "first_seen": "2026-07-06",
+   "appearances": 49,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "三国志：王道天下",
+    "country": "cn",
+    "track_id": 6758007435,
+    "seller": "Shanghai Hode Information Technology Co.,Ltd.",
+    "genres": [
+     "游戏",
+     "策略"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/cc/84/59cc8439-5469-2902-d0ad-9cb75de69373/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/bf/f3/1bbff3e3-2afb-d76b-1c4b-d25c46bcea48/2556x1179-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/0b/24/240b2424-7442-8aa8-a891-cc002173daa5/1-2556x1179__U66f9_U64cd.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/3e/d2/783ed250-f2dc-8e41-b61e-f06ae0482d3c/2-2556x1179__U8c82_U8749.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/00/56/b7005609-19c9-8277-44f9-b19fa5f3cac1/3-2556x1179__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/ec/7a/f8ec7a42-623e-e513-f7a5-23cfd984a823/4-2556x1179__U8d75_U4e91.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ff/61/7eff612e-e379-a894-3a0b-66fad45c1ce3/5-2556x1179__U5415_U5e03.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/95/e7/9295e7df-bd92-4851-cf07-252f2e261732/2732x2048-1_U6bb5_U5955_U5b8f.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/59/58/8c595876-0fe8-9298-872f-6083e568c24b/1-2732x2048__U66f9_U64cd.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/a9/6b/b3a96bd7-b6df-4d5d-3e5a-c7ae5cceb404/2-2732x2048__U8c82_U8749.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/b9/9e/2bb99ebf-0440-5b74-e51b-9e34db0aadc9/3-2732x2048__U8bf8_U845b_U4eae.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/83/48/8c834826-a66d-76cd-e31e-8648fa4b9b5e/4-2732x2048__U8d75_U4e91.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/f3/d2/69f3d2ca-adec-cbac-6750-9a92615b413d/5-2732x2048__U5415_U5e03.jpg/626x1112bb.jpg"
+    ],
+    "description": ">> 光荣特库摩正版授权 沙盘策略新作 >> 经营城池，招贤配将，与盟友一同征伐天下，书写属于你的三国历史>> 公测送双橙将孙坚、乐进，一赛季更有 18888 黄金 + 220 抽 福利领取>> 不卖加速资源，终身免费月卡福利，全3D次世代武将，全图鉴不重复橙卡池\n\n《三国志：王道天下》是由国人原创研发，光荣特库摩正版授权的全新沙盘战争策略游戏。游戏承袭经典三国志画风，以次世代高精细3D建模重塑名将神采、铺展九州山河，让名将有风骨、山河有气象，为你带来更高质感的三国征战体验。\n游戏采用长线赛季制运营，不卖资源、不卖VIP加速，降肝减氪，以自动铺路、自动预约攻城等功能减少重复操作，让操作更省心、谋略有深度。首推不重复卡池抽卡机制，更有丰厚赛季福利与终身免费月卡相伴，助你从容开局、尽兴征战。\n\n在这里，你将扮演一名初入乱世的主公，开垦资源、经营城池、发展经济科技，寻访并招募人才，壮大麾下兵马。在三维战场上，将武将、兵种、战法与站位、移速、射程相互配合，体验更丰富、更具策略深度的配将乐趣。你还将与万千玩家结成同盟，合纵连横、攻城略地，从一城基业走向天下争锋，亲手书写属于你的三国历史。\n\n\n【垦土兴城，经略天下】\n兴一城烟火，定万里山河。从乱世中的一座城起步，开垦沃土、攻占资源地，营建城池、发展经济、研习科技，让粮仓渐满、城郭渐盛，把每一寸土地经营成逐鹿天下的底气，招募三国名将，进阶兵种、壮大军势，亲率精兵清剿贼寇，在乱世中立起自己的旗号。\n与盟友合纵连横，在群雄之间谋进退，于烽烟之中争天下。联军集结，旌旗蔽野，共谋远交近攻之策，携手攻城略地、征伐九州。从阡陌间的第一垄新田，到雄关前的万千兵马，你亲手经营的基业，终将成为角逐天下的力量。这一次，入主三国，兴城、聚将、会盟、出征，亲自写下你的王道宏图。\n\n\n【三维战场，配将升级】\n真正的三国战场，从来不是固定队的数值对撞。全新三维战场，将移速、射程、碰撞与走位融入配将，让武将组合与战场布局环环相扣。站在哪里、能走多远、打得到谁，每一个选择，都为阵容打开新的战术可能。每一步都写进胜负。\n前排牵制，为骑兵创造绕后空间；远程压制，凭射程优势抢占先机；召唤封路，让敌军突进步步受阻。从选将搭配到战前布阵，让每名武将各展所长，让整支队伍形成攻防合力。\n上百种武将战法随心搭配，十余组兵种自由进阶，召唤流、风筝流、迂回流等多种打法任你探索。同一组武将，也能因布阵与战场环境的变化，衍生出不同的破局之策。让你的谋略落在每一处站位、每一次交锋，为你带来更丰富、更具策略深度的三国配将体验。\n\n\n【重塑经典，3D焕新】\n名将有风骨，山河有气象。承袭经典三国志武将画风，以次世代高精细3D建模重塑名将神采。从面容神态到甲胄纹理，从兵刃锋芒到举手投足，全员动态演绎，让熟悉的三国群雄跃然眼前。\n纯3D大地图铺展九州壮阔山河，层叠山川、巍峨城关与经典地标共同绘就恢宏的三国征战长卷。纵览天下，可见山河气势；深入其间，可赏风物细节。寻访隐世名士、收集奇闻轶事、点亮风物图鉴，在奇遇中觅得奇珍异宝。让每一次出征，都走进有名将风采、有山河胜景、有历史余韵的三国。\n\n【降肝减负，福利满满】\n厚礼迎主公，公测送不停。游戏坚持不卖数值、不卖资源加速、不卖兵力，让你把心思放在经营布局，把谋略用在沙场争锋。\n公测送双橙将孙坚、乐进，一赛季更有18888黄金＋220抽福利可领，还有终身免费月卡相伴！首创不重复橙卡池，池内橙卡抽取不重复，让每一次橙将收获，都为帐下增添一位新战力，助你广纳群雄、从容开局。\n极简交互、自动铺路、自动预约攻城，减少重复操作，降低日常肝度，把时间留给值得推敲的战术与布局。操作更省心，谋略有深度，告别游戏里的“上班打卡”，尽享运筹帷幄的乐趣。\n更有风云演武、烽火会战双重玩法，丰富赛季征程，告别长草期的枯燥等待。厚礼常伴，战局常新，让每一次入局，都有值得期待的精彩。",
+    "release_notes": "1、修复部分bug\n2、更新了世界地图\n3、更新了其他功能",
+    "file_size_bytes": 3062230016,
+    "min_os": "15.0",
+    "version": "1.0.13",
+    "release_date": "2026-12-24",
+    "rating": 0,
+    "rating_count": 0,
+    "price": "",
+    "advisory": "17+",
+    "url": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%8E%8B%E9%81%93%E5%A4%A9%E4%B8%8B/id6758007435?uo=4",
+    "fetched_at": "2026-12-11T19:46:23+08:00"
+   }
+  },
+  {
+   "name": "开拓常歌",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "北京点点星耀科技有限公司",
+   "first_seen": "2026-12-25",
+   "appearances": 1,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:51:53+08:00"
+   }
+  },
+  {
+   "name": "火人冲冲冲",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "棱晶互娱（深圳）科技有限公司",
+   "first_seen": "2026-12-25",
+   "appearances": 1,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:51:50+08:00"
+   }
+  },
+  {
+   "name": "秘境夺金",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 2
+   },
+   "category_l1": "动作",
+   "category_l2": "搜打撤、多人联机、地牢、角色扮演、刷宝",
+   "publisher": "刀盾工作室",
+   "first_seen": "2026-07-06",
+   "appearances": 37,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:52:01+08:00"
+   }
+  }
+ ]
+}
