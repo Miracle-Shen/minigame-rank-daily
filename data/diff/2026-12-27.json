@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-27",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [
+        {
+          "rank": 18,
+          "name": "武器升级进化",
+          "category": "其他",
+          "category_rank": 2,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx77d48ecd713e8670",
+          "publisher_id": 0
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "贪吃蛇大作战",
+          "category": "休闲",
+          "category_rank": 17,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxf4ac0077b6ffb1e7",
+          "publisher_id": 20002385
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 18,
+          "name": "武器升级进化",
+          "category": "其他",
+          "category_rank": 2,
+          "subcategory": "其他",
+          "slogan": "",
+          "publisher": "",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx77d48ecd713e8670",
+          "publisher_id": 0
+        }
+      ]
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "腾讯欢乐斗地主",
+          "category": "棋牌",
+          "category_rank": 1,
+          "subcategory": "牌类",
+          "slogan": "",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxd0e404d795ea6f80",
+          "publisher_id": 20002309
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 20,
+          "name": "猪了个猪",
+          "category": "动作",
+          "category_rank": 1,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "杭州同趣科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx2bd39bc6b432744f",
+          "publisher_id": 20052347
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 1,
+          "name": "全能高玩",
+          "category": "1",
+          "category_rank": 1,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt58822e3fc6e3951502",
+          "publisher_id": 20192350
+        },
+        {
+          "rank": 4,
+          "name": "番茄先生",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京安思科技发展有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc52bb3965b4c3ba607",
+          "publisher_id": 20282313
+        },
+        {
+          "rank": 6,
+          "name": "我投篮超准",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttdad4ac6945ea3dcf02",
+          "publisher_id": 20242611
+        },
+        {
+          "rank": 7,
+          "name": "人生模拟挑战",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门玩聚网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb686c03b28fe5a9707",
+          "publisher_id": 20302750
+        },
+        {
+          "rank": 16,
+          "name": "真实模拟人生",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门玩变体网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd2bda4004cd999b707",
+          "publisher_id": 20262383
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "音悦节奏球",
+          "category": "节奏",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门真嘟假嘟网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf01f86a26f1520f507",
+          "publisher_id": 20192412
+        },
+        {
+          "rank": 10,
+          "name": "脑子一团火",
+          "category": "1",
+          "category_rank": 10,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市烽镞互娱科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt6ab21c0ff4d6f8fb02",
+          "publisher_id": 20302435
+        },
+        {
+          "rank": 12,
+          "name": "躺平发育",
+          "category": "塔防",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt3a9d4c20a5a4387002",
+          "publisher_id": 20192384
+        },
+        {
+          "rank": 15,
+          "name": "赵云与阿斗",
+          "category": "塔防",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京蜜獾兄弟科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf3e1855c6ce3e43b02",
+          "publisher_id": 20292357
+        },
+        {
+          "rank": 19,
+          "name": "球球无限弹",
+          "category": "超休闲",
+          "category_rank": 19,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt0dff7b4292d56f66",
+          "publisher_id": 20192350
+        },
+        {
+          "rank": 20,
+          "name": "贪吃蛇大作战",
+          "category": "即时战斗",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb491c22c2bbb015a",
+          "publisher_id": 20002385
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 7,
+          "name": "人生模拟挑战",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门玩聚网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb686c03b28fe5a9707",
+          "publisher_id": 20302750
+        }
+      ],
+      "totals": {
+        "new_to_board": 5,
+        "returning": 6,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 1,
+          "name": "全能高玩",
+          "category": "1",
+          "category_rank": 1,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt58822e3fc6e3951502",
+          "publisher_id": 20192350
+        },
+        {
+          "rank": 4,
+          "name": "番茄先生",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "北京安思科技发展有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc52bb3965b4c3ba607",
+          "publisher_id": 20282313
+        },
+        {
+          "rank": 6,
+          "name": "我投篮超准",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttdad4ac6945ea3dcf02",
+          "publisher_id": 20242611
+        },
+        {
+          "rank": 7,
+          "name": "人生模拟挑战",
+          "category": "1",
+          "category_rank": 7,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门玩聚网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb686c03b28fe5a9707",
+          "publisher_id": 20302750
+        },
+        {
+          "rank": 16,
+          "name": "真实模拟人生",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门玩变体网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttd2bda4004cd999b707",
+          "publisher_id": 20262383
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "时尚百货城",
+          "category": "模拟经营",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳市爱的番茄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt165560e88957e0f502",
+          "publisher_id": 20012425
+        },
+        {
+          "rank": 18,
+          "name": "闯了一关",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "武汉千勋科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb8a8ce1526cc2c3f02",
+          "publisher_id": 20302767
+        },
+        {
+          "rank": 20,
+          "name": "梦回甄嬛传",
+          "category": "合成",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州擎迅网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt2f6959d4b113069b02",
+          "publisher_id": 20302495
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 5,
+          "name": "相当厉害了",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳萌玩次元科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt3d864b3ba3ffa75c07",
+          "publisher_id": 20262431
+        },
+        {
+          "rank": 15,
+          "name": "场主的一天",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都趣丸科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt949fe2220aec1a0302",
+          "publisher_id": 20303010
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 14,
+          "name": "神枪无敌手",
+          "category": "1",
+          "category_rank": 14,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州市一盯科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc4c4b2795abe088c02",
+          "publisher_id": 20012382
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 15,
+          "name": "场主的一天",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都趣丸科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt949fe2220aec1a0302",
+          "publisher_id": 20303010
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 5,
+          "name": "相当厉害了",
+          "category": "1",
+          "category_rank": 5,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "深圳萌玩次元科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt3d864b3ba3ffa75c07",
+          "publisher_id": 20262431
+        },
+        {
+          "rank": 15,
+          "name": "场主的一天",
+          "category": "1",
+          "category_rank": 15,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都趣丸科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt949fe2220aec1a0302",
+          "publisher_id": 20303010
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 5,
+          "name": "我的心愿农场",
+          "category": "经营",
+          "subcategory": "放置"
+        },
+        {
+          "rank": 6,
+          "name": "漫画群星：大集结",
+          "category": "3V3",
+          "subcategory": "竞技、MOBA、动作、二次元、冒险、吃鸡"
+        },
+        {
+          "rank": 8,
+          "name": "龙岛异兽起源",
+          "category": "生存",
+          "subcategory": "开放世界、冒险、恐龙"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "Slice Away! - Physics Puzzle",
+          "publisher": "Pickcel Games",
+          "category": "Games",
+          "app_id": "6818054527",
+          "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/92/f2/7092f27d-aa72-12a8-05fe-0559a879790e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "In Slice Away! - Physics Puzzle, swipe to cut objects and make the pieces fall i"
+        },
+        {
+          "rank": 19,
+          "name": "Shoot & Hide",
+          "publisher": "Crazy Labs",
+          "category": "Games",
+          "app_id": "6747033069",
+          "url": "https://apps.apple.com/us/app/shoot-hide/id6747033069?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Test your timing and reflexes in a fast, satisfying game of risk and precision. "
+        },
+        {
+          "rank": 20,
+          "name": "Paper.io 2",
+          "publisher": "Voodoo",
+          "category": "Games",
+          "app_id": "1423046460",
+          "url": "https://apps.apple.com/us/app/paper-io-2/id1423046460?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Join millions of players in the world's most satisfying .io game! Move around th"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 17,
+          "name": "悠悠时光",
+          "publisher": "梓凯 赵",
+          "category": "游戏",
+          "app_id": "6835799815",
+          "url": "https://apps.apple.com/cn/app/%E6%82%A0%E6%82%A0%E6%97%B6%E5%85%89/id6835799815?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/fd/3b/4afd3be1-dfbf-d143-2376-b76a24b49ec7/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇的十字路口车流来来往往，轮到你来执掌红绿灯！\n轻点按钮切换通行方向，预判车流节奏，安排车辆有序穿过路口。小心把控切换时机，别让两车相撞，珍惜仅有的容错机会，"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 10,
+          "name": "我叫MT：崛起",
+          "publisher": "Guangzhou Wulin Interactive Technology Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6808532104",
+          "url": "https://apps.apple.com/cn/app/%E6%88%91%E5%8F%ABmt-%E5%B4%9B%E8%B5%B7/id6808532104?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/a2/c5/7aa2c5f1-8b57-39b7-336c-bc01f5c750bf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《我叫MT：崛起》是一款以魔幻世界为背景的卡牌放置类手游，在MT的世界里，你将作为一位异世大陆冒险者，与哀木涕以及菊爆大队的一众伙伴并肩同行，重温原汁原味的大陆"
+        },
+        {
+          "rank": 20,
+          "name": "部落冲突（Clash of Clans）",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1595603316",
+          "url": "https://apps.apple.com/cn/app/%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81-clash-of-clans/id1595603316?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/98/b9/5898b9d1-ed79-ae90-ab2b-03f5dbcecd85/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Supercell公司作为原创手游的领航者，旗下有多款风靡全球的独创手游。《部落冲突》是Supercell旗下的一款风靡全球的休闲策略养成引领手游，开创了全新C"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 10,
+          "name": "我叫MT：崛起",
+          "publisher": "Guangzhou Wulin Interactive Technology Co., Ltd.",
+          "category": "游戏",
+          "app_id": "6808532104",
+          "url": "https://apps.apple.com/cn/app/%E6%88%91%E5%8F%ABmt-%E5%B4%9B%E8%B5%B7/id6808532104?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/a2/c5/7aa2c5f1-8b57-39b7-336c-bc01f5c750bf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "slogan": "《我叫MT：崛起》是一款以魔幻世界为背景的卡牌放置类手游，在MT的世界里，你将作为一位异世大陆冒险者，与哀木涕以及菊爆大队的一众伙伴并肩同行，重温原汁原味的大陆"
+        },
+        {
+          "rank": 17,
+          "name": "悠悠时光",
+          "publisher": "梓凯 赵",
+          "category": "游戏",
+          "app_id": "6835799815",
+          "url": "https://apps.apple.com/cn/app/%E6%82%A0%E6%82%A0%E6%97%B6%E5%85%89/id6835799815?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/fd/3b/4afd3be1-dfbf-d143-2376-b76a24b49ec7/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇的十字路口车流来来往往，轮到你来执掌红绿灯！\n轻点按钮切换通行方向，预判车流节奏，安排车辆有序穿过路口。小心把控切换时机，别让两车相撞，珍惜仅有的容错机会，"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 2
+      },
+      "new_to_board": [
+        {
+          "rank": 17,
+          "name": "悠悠时光",
+          "publisher": "梓凯 赵",
+          "category": "游戏",
+          "app_id": "6835799815",
+          "url": "https://apps.apple.com/cn/app/%E6%82%A0%E6%82%A0%E6%97%B6%E5%85%89/id6835799815?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/fd/3b/4afd3be1-dfbf-d143-2376-b76a24b49ec7/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/100x100bb.png",
+          "slogan": "小镇的十字路口车流来来往往，轮到你来执掌红绿灯！\n轻点按钮切换通行方向，预判车流节奏，安排车辆有序穿过路口。小心把控切换时机，别让两车相撞，珍惜仅有的容错机会，"
+        }
+      ]
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "フードスター（Foodstars）:マージ & クック",
+          "publisher": "Happibits",
+          "category": "ゲーム",
+          "app_id": "6753862216",
+          "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%BC%E3%83%89%E3%82%B9%E3%82%BF%E3%83%BC-foodstars-%E3%83%9E%E3%83%BC%E3%82%B8-%E3%82%AF%E3%83%83%E3%82%AF/id6753862216?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/fa/d0/5dfad0d5-f3c7-458c-648a-03eaaacdd109/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "スターシェフになる夢を持っている？今がチャンス！\nミシュランのスターシェフの下、パリのキッチンでマカロンを仕上げる秘密を学ぶことを想像したことがある？\nフードス"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
