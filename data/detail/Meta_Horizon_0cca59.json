@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "name": "Meta Horizon",
+ "updated_at": "2026-12-27",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Meta Platforms, Inc.",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 1
+  },
+  "platform_app_ids": {
+   "ios": "1366478176"
+  },
+  "first_seen": "2026-09-04",
+  "appearances": 3,
+  "best_rank": 1,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "原生 iOS（Meta 自研，推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D+3D混合",
+  "art_style": "Meta 体系扁平 UI + 3D 虚拟替身与 Horizon Worlds 小世界；深色底、圆角卡片，图标为紫蓝渐变",
+  "dims": {
+   "engine": 5,
+   "art": 4,
+   "anim": 3,
+   "physics": 2,
+   "logic": 2,
+   "data": 4,
+   "server": 5,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "Meta 自研原生客户端，要打通头显蓝牙/Wi-Fi 配对、投屏、账号与商店，属系统级工程，非游戏引擎可覆盖",
+   "art": "3D 虚拟替身系统 + 商店 500+ 游戏封面 + Horizon Worlds 3D 小世界，包体 477MB 几乎全是内容与资源",
+   "anim": "UI 转场与 3D 替身动作为主，无战斗级动画",
+   "physics": "应用本身不含物理玩法",
+   "logic": "设置向导、商店浏览、任务领装扮，逻辑不复杂，价值在系统集成不在玩法",
+   "data": "账号体系、好友/社交图谱、任务与装扮库存、跨端数据同步，量级大",
+   "server": "强联网：Meta 账号、设备配对、商店支付、多人小世界与社交关系链",
+   "audio": "系统音效与提示音为主，无定制配乐口径"
+  },
+  "asset_notes": "477MB 包里没有游戏关卡资产，主要是 3D 替身与 Horizon Worlds 移动端内容；美术不是可复刻的部分，硬件生态才是。",
+  "notes": "前身为 Oculus App → Meta Quest App，2024-07-22 更名 Meta Horizon，与 Horizon OS/Store/订阅同名化；iOS 美区免费游戏榜 12-25 第 22 → 12-26 第 1（+21），圣诞当天英美免费游戏榜第一，属新购 Quest 头显的开箱激活潮（9to5Mac 与多家榜单站读数一致）。2026-03 Meta 宣布 Horizon Worlds 逐步停止 VR 支持、06-15 从 Quest 移除，改由手机 App 游玩；2026-08 传计划把 Horizon Worlds 拆到独立应用 Meta Horizon Create（内部代号 Eclipse）。App Store：track_id 1366478176，2018-05-02 上线，v401.0，4.55 分 246,380 条，最低 iOS 15.1，9+。",
+  "cost_score": 3.38,
+  "cost_level": "中"
+ },
+ "play": {
+  "core_loop": "它不是一个玩法循环：用手机给 Quest 头显做开箱配对与设备管理，顺手逛商店、投屏、与好友互动，并在 Horizon Worlds 入口玩数百款免费多人小世界、做任务换头像装扮。",
+  "highlights": [
+   "头显开箱即用的配对引导：Wi-Fi + 蓝牙一次连通，新买家必须装它才能激活",
+   "手机端直接玩 Horizon Worlds 小世界，不必戴头显，把 VR 内容搬到普通手机",
+   "任务→解锁专属替身装扮/表情，给系统工具补了一层轻收集",
+   "投屏到手机或 Chromecast，能回看 VR 里的画面与好友同框"
+  ],
+  "innovations": [
+   "把 VR 头显的账号、商店、社交与移动端小游戏入口收进一个 App，并在 2026 年把 Horizon Worlds 从 VR 迁到手机端",
+   "无玩法层创新，本质是硬件配套的系统级产品"
+  ],
+  "target_user": "Quest 头显新买家与现有用户，尤其圣诞/黑五开箱后需要激活与投屏的人群",
+  "monetization": "应用免费；靠硬件销售、Horizon Store 内容与内购、Horizon 订阅变现",
+  "lifecycle": "与硬件出货绑定的长线产品，名次随 Quest 出货周期波动（本次榜一是圣诞开箱潮）"
+ },
+ "clone": {
+  "verdict": "不建议",
+  "rationale": "这是 Meta Quest 头显的配套管理 App + Horizon Worlds 移动入口，不是可复刻的玩法产品；榜一来自圣诞开箱潮（12-25 新买头显要装 App 激活），不是玩法或口碑驱动。硬件配对、账号与商店都锁在 Meta 生态里，没有可搬的机制。",
+  "suggestions": [
+   "若自有产品线有硬件/外设（手柄、耳机、车机），只借它的「开箱配对向导 + 任务领装扮」：把激活流程做成 3 步任务，完成即送可展示的徽章/装扮",
+   "把「手机端直接进 3D 小世界」压成 2D 轻量房间：不做 3D 渲染与实时语音，用预设场景 + 表情/文字互动验证留存",
+   "不做账号/商店/投屏这类系统级功能，小游戏团队没有硬件生态做支撑"
+  ],
+  "risks": [
+   "硬件绑定：没有 Quest 设备，App 几乎无可用内容，玩法无法脱离硬件成立",
+   "Meta 生态封闭：账号、商店、支付与社交关系链都不可复用",
+   "榜单名次是圣诞开箱脉冲，不能当玩法机会的参考"
+  ],
+  "effort": "不建议立项；若只做「开箱配对向导 + 任务领装扮」活动页，约 8–15 人日（1 前端 + 0.5 美术）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "不建议搬",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "用户装它是因为买了 Quest 头显必须用它激活与投屏，圣诞当天美区免费游戏榜第一来自开箱潮，不是玩法吸引"
+    },
+    {
+     "lens": "用户",
+     "text": "Horizon Worlds 手机端小世界一句话能懂，但离开头显、好友关系与 Meta 账号后，用户没有继续打开的理由"
+    },
+    {
+     "lens": "业务",
+     "text": "壁垒是硬件 + 账号 + 商店 + 社交图谱，属 Meta 生态的系统级产品，小游戏产品线没有可对接的入口"
+    },
+    {
+     "lens": "业务",
+     "text": "它的价值在设备激活漏斗而不是玩法留存，硬搬进来只会得到一个没有硬件的空壳设置页"
+    }
+   ],
+   "how": [
+    "只取「开箱配对向导」：给自有硬件/外设（若有）做 3 步激活任务，完成送徽章/装扮，一周内看激活完成率",
+    "把「手机端进小世界」压成 2D 轻量房间做活动位：不做 3D 与实时语音，用预设场景 + 表情互动验证留存"
+   ],
+   "gain": [
+    "规避系统级投入：不碰账号/商店/投屏/蓝牙配对这类需要硬件生态的模块，省掉不可复制的研发",
+    "拿到「任务→装扮」的轻激励模板：激活/签到任务送可展示装扮，可复用到自有会员或活动体系",
+    "省掉一次方向讨论：明确 3D 小世界 + 硬件生态不是小游戏团队的机会，避免被「美区第一」误导立项",
+    "可沉淀「开箱引导」组件：3 步向导 + 权限说明 + 进度条，硬件/外设类合作方都能复用"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Meta 自研自持硬件配套应用与 Horizon 生态，没有代理、联运或授权入口",
+    "唯一可谈的是硬件品牌联名活动位，但决策链在海外总部，短期无落地路径"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "智能硬件开箱激活",
+     "how": "把「配对→权限设置→完成任务领装扮」搬成 3 步激活向导，完成后送可展示徽章"
+    },
+    {
+     "scene": "会员权益中心",
+     "how": "把「任务解锁专属替身装扮/表情」改成会员任务墙，做任务换头像框与表情"
+    }
+   ]
+  },
+  "summary": "硬件配套应用，无玩法可搬，榜一为圣诞开箱潮"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/78/51/e27851c5-57ea-b212-80ec-0a932db97a62/Apple_-_6.9__Display__U0028iPhone_U0029_-_1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/7b/13/a47b132e-1fa0-0bc9-8317-000ea430fc76/Apple_-_6.9__Display__U0028iPhone_U0029_-_4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/da/3f/b2da3f13-70d7-2f2c-e6f1-15c853262fbb/Apple_-_6.9__Display__U0028iPhone_U0029_-_3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/10/87/1f1087bd-b21e-e007-42f1-16234531932b/Apple_-_6.9__Display__U0028iPhone_U0029_-_2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2b/46/7d2b46b9-e497-ee78-41f8-c678487183f6/Apple_-_6.9__Display__U0028iPhone_U0029_-_28.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/6e/ed/616eed4e-da98-2545-85f5-92bd3a9e9204/Apple_-_13__Display__U0028iPad_U0029_-_1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/e0/24/a7e024de-a95a-8cb2-cced-27a269221c45/Apple_-_13__Display__U0028iPad_U0029_-_4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/18/a9/f618a9b4-b72c-ff83-d308-88c61b53113f/Apple_-_13__Display__U0028iPad_U0029_-_3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/93/e9/ed93e918-f6a9-1072-4b70-96d39ecbbcb9/Apple_-_13__Display__U0028iPad_U0029_-_2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c8/ad/0ac8adfb-762f-bd15-49b4-1018807e009e/Apple_-_13__Display__U0028iPad_U0029_-_5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 美区免费游戏榜 12-25 第 22 → 12-26 第 1（+21），圣诞当天英美免费游戏榜第一；9to5Mac 与榜单站读数一致，归因于圣诞新购 Quest 头显开箱激活",
+   "level": "confirmed"
+  },
+  {
+   "claim": "App Store：Meta Platforms 自持，track_id 1366478176，2018-05-02 上线，v401.0，477MB，4.55 分 246,380 条，最低 iOS 15.1",
+   "level": "confirmed"
+  },
+  {
+   "claim": "前身为 Oculus App → Meta Quest App，2024-07-22 更名 Meta Horizon；2026-06-15 起 Horizon Worlds 从 Quest 移除、改在手机 App 内游玩；2026-08 传计划拆出独立应用 Meta Horizon Create（代号 Eclipse）",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断为原生 iOS 客户端（Meta 自研，未找到官方技术口径）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/meta-horizon/id1366478176",
+  "https://www.meta.com/help/quest/769883090584615/",
+  "https://baike.baidu.com/item/Meta%20Horizon/68808084",
+  "https://cupertino.news/news/netflix-game-controller-meta-horizon-and-gadget-companion-apps-top-the-app-store-on-christ",
+  "https://storelift.net/charts/us/games/free"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Meta Horizon",
+  "country": "us",
+  "track_id": 1366478176,
+  "seller": "Meta Platforms, Inc.",
+  "genres": [
+   "Games",
+   "Entertainment",
+   "Adventure",
+   "Action"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/78/51/e27851c5-57ea-b212-80ec-0a932db97a62/Apple_-_6.9__Display__U0028iPhone_U0029_-_1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/7b/13/a47b132e-1fa0-0bc9-8317-000ea430fc76/Apple_-_6.9__Display__U0028iPhone_U0029_-_4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/da/3f/b2da3f13-70d7-2f2c-e6f1-15c853262fbb/Apple_-_6.9__Display__U0028iPhone_U0029_-_3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/10/87/1f1087bd-b21e-e007-42f1-16234531932b/Apple_-_6.9__Display__U0028iPhone_U0029_-_2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2b/46/7d2b46b9-e497-ee78-41f8-c678487183f6/Apple_-_6.9__Display__U0028iPhone_U0029_-_28.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/6e/ed/616eed4e-da98-2545-85f5-92bd3a9e9204/Apple_-_13__Display__U0028iPad_U0029_-_1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/e0/24/a7e024de-a95a-8cb2-cced-27a269221c45/Apple_-_13__Display__U0028iPad_U0029_-_4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/18/a9/f618a9b4-b72c-ff83-d308-88c61b53113f/Apple_-_13__Display__U0028iPad_U0029_-_3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/93/e9/ed93e918-f6a9-1072-4b70-96d39ecbbcb9/Apple_-_13__Display__U0028iPad_U0029_-_2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c8/ad/0ac8adfb-762f-bd15-49b4-1018807e009e/Apple_-_13__Display__U0028iPad_U0029_-_5.jpg/626x1112bb.jpg"
+  ],
+  "description": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJump into hundreds of free multiplayer games.\nAdventure, action, strategy, puzzle - there’s something for everyone. Play solo or team up with friends, anytime, anywhere.\n\nPlay and Connect\nMeet new friends or invite your crew. Join live games, chat, and share moments as you play together. Complete quests, unlock rewards, and climb leaderboards.\n\nShow Your Style\nPersonalize your avatar with fresh outfits, hairstyles, and emotes. Make your look as bold or chill as you want.\n\nShare Your Moments\nSnap photos and videos, including spatial media, and share them with friends. Relive your best plays and funniest fails.\n\nReady to jump in? Download Meta Horizon and start exploring, playing, and connecting today.",
+  "release_notes": "Performance improvements and bug fixes.",
+  "file_size_bytes": 476987392,
+  "min_os": "15.1",
+  "version": "401.0",
+  "release_date": "2018-05-02",
+  "rating": 4.55004,
+  "rating_count": 246380,
+  "price": "Free",
+  "advisory": "9+",
+  "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=4",
+  "fetched_at": "2026-12-25T19:52:31+08:00"
+ },
+ "slug": "Meta_Horizon_0cca59"
+}

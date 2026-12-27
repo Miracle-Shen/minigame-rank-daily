@@ -1,0 +1,150 @@
+{
+ "batch": 50,
+ "total_batches": 50,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_50.json",
+ "games": [
+  {
+   "name": "Meta Horizon",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 1
+   },
+   "category_l1": "Games",
+   "category_l2": "",
+   "publisher": "Meta Platforms, Inc.",
+   "first_seen": "2026-09-04",
+   "appearances": 3,
+   "best_rank": 1,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "Meta Horizon",
+    "country": "us",
+    "track_id": 1366478176,
+    "seller": "Meta Platforms, Inc.",
+    "genres": [
+     "Games",
+     "Entertainment",
+     "Adventure",
+     "Action"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/78/51/e27851c5-57ea-b212-80ec-0a932db97a62/Apple_-_6.9__Display__U0028iPhone_U0029_-_1.png/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/7b/13/a47b132e-1fa0-0bc9-8317-000ea430fc76/Apple_-_6.9__Display__U0028iPhone_U0029_-_4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/da/3f/b2da3f13-70d7-2f2c-e6f1-15c853262fbb/Apple_-_6.9__Display__U0028iPhone_U0029_-_3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/10/87/1f1087bd-b21e-e007-42f1-16234531932b/Apple_-_6.9__Display__U0028iPhone_U0029_-_2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/2b/46/7d2b46b9-e497-ee78-41f8-c678487183f6/Apple_-_6.9__Display__U0028iPhone_U0029_-_28.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/6e/ed/616eed4e-da98-2545-85f5-92bd3a9e9204/Apple_-_13__Display__U0028iPad_U0029_-_1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/e0/24/a7e024de-a95a-8cb2-cced-27a269221c45/Apple_-_13__Display__U0028iPad_U0029_-_4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/18/a9/f618a9b4-b72c-ff83-d308-88c61b53113f/Apple_-_13__Display__U0028iPad_U0029_-_3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/93/e9/ed93e918-f6a9-1072-4b70-96d39ecbbcb9/Apple_-_13__Display__U0028iPad_U0029_-_2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/c8/ad/0ac8adfb-762f-bd15-49b4-1018807e009e/Apple_-_13__Display__U0028iPad_U0029_-_5.jpg/626x1112bb.jpg"
+    ],
+    "description": "Discover Meta Horizon - where play, connection, and creativity come together.\n\nJump into hundreds of free multiplayer games.\nAdventure, action, strategy, puzzle - there’s something for everyone. Play solo or team up with friends, anytime, anywhere.\n\nPlay and Connect\nMeet new friends or invite your crew. Join live games, chat, and share moments as you play together. Complete quests, unlock rewards, and climb leaderboards.\n\nShow Your Style\nPersonalize your avatar with fresh outfits, hairstyles, and emotes. Make your look as bold or chill as you want.\n\nShare Your Moments\nSnap photos and videos, including spatial media, and share them with friends. Relive your best plays and funniest fails.\n\nReady to jump in? Download Meta Horizon and start exploring, playing, and connecting today.",
+    "release_notes": "Performance improvements and bug fixes.",
+    "file_size_bytes": 476987392,
+    "min_os": "15.1",
+    "version": "401.0",
+    "release_date": "2018-05-02",
+    "rating": 4.55004,
+    "rating_count": 246380,
+    "price": "Free",
+    "advisory": "9+",
+    "url": "https://apps.apple.com/us/app/meta-horizon/id1366478176?uo=4",
+    "fetched_at": "2026-12-25T19:52:31+08:00"
+   }
+  },
+  {
+   "name": "对手追不上",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "重庆希鲁鲁克科技有限公司",
+   "first_seen": "2026-12-26",
+   "appearances": 1,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-27T12:31:18+08:00"
+   }
+  },
+  {
+   "name": "斯诺克147训练营",
+   "boards": [
+    "douyin/新游榜"
+   ],
+   "ranks": {
+    "douyin/新游榜": 2
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "个人开发者",
+   "first_seen": "2026-12-23",
+   "appearances": 4,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-25T19:52:40+08:00"
+   }
+  },
+  {
+   "name": "解压超解压",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 2,
+    "wx/畅玩榜": 8
+   },
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "publisher": "海南麦豆信息科技有限公司",
+   "first_seen": "2026-12-14",
+   "appearances": 13,
+   "best_rank": 2,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-14T22:27:10+08:00"
+   }
+  }
+ ]
+}
