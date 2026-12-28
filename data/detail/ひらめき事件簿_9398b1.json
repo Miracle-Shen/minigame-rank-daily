@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "name": "ひらめき事件簿",
+ "updated_at": "2026-12-28",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "ONIGIRI GAMES",
+  "category_l1": "ゲーム",
+  "category_l2": "",
+  "boards": [
+   "ios/日区免费榜"
+  ],
+  "ranks": {
+   "ios/日区免费榜": 2
+  },
+  "platform_app_ids": {
+   "ios": "6808048592"
+  },
+  "first_seen": "2026-12-25",
+  "appearances": 4,
+  "best_rank": 2,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity（推断）",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "日式漫画/动画风 2D 手绘插画：单幅场景 + 半身立绘 + 对白气泡，关卡是一格格漫画分镜式画面，主色黄边紫底",
+  "dims": {
+   "engine": 2,
+   "art": 4,
+   "anim": 2,
+   "physics": 1,
+   "logic": 3,
+   "data": 2,
+   "server": 1,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "日系休閒小游戏常见 Unity 打包，纯点击选择不需要物理或联网框架（推断）",
+   "art": "iOS 包体约 639MB，几乎全是逐话手绘的 2D 情景插画与角色立绘，且适配 8 种语言，美术是最大成本项",
+   "anim": "对白气泡切换、立绘表情与简单转场，无骨骼/粒子重动画（推断）",
+   "physics": "无物理，纯点选三选一（confirmed：商店描述「画面上の三択から答えを選ぶだけ」）",
+   "logic": "三种情景模式（クレーマー撃退/フレネミー/かくれんぼ）+ 似顔絵捜査，逐话写剧本与矛盾点，内容量大但规则单一",
+   "data": "关卡进度 + 提示道具 + VIP 套餐，无长线养成（confirmed：IAP 为 Hint item 与 VIP PACK）",
+   "server": "纯单机关卡，无账号与联网玩法；广告与内购走商店（推断）",
+   "audio": "通用对白音效与轻 BGM，未见全语音口径（推断）"
+  },
+  "asset_notes": "2D 手绘插画 + 漫画分镜是核心资产，639MB 对应大量逐话插画；角色与场景复用度高（同一角色多话出现），可先小批量试产 30 话验证，不必一次做全量。",
+  "notes": "与 ONIGIRI GAMES 同产品线（Tricky Mean3/Tricky Mean4、범인은 거짓말을 한다、ニッポン征服、ワクワク電車ライフ）同一批买量型「ひらめき/トリビア」产品；海外商店名 Eureka! Case Files（Google Play 包名 pics.onigiri.trimin4）。2026-11-26 上线，日区 iOS 免费榜 12-25 首见、现 #2（在榜 4 天），版本 1.0.5，8 语言，评分 4.4/423 条。",
+  "cost_score": 2.12,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "一话是一幕漫画式情景：面对不讲理的客人、阴阳怪气的「假朋友」或躲在柜子里判断来者真假，从三个选项里挑出能戳破对方矛盾的那一句；选对推进/击退，选错会进入意外展开但可立刻重试，一话几分钟。新增的「似顔絵捜査」按证词画出嫌疑人肖像再操作它破案。",
+  "highlights": [
+   "「怼回去」的即时爽感：コンビニ/ファミレス/病院场景里找出对方话里的漏洞，三选一说出关键事实，屏幕弹出 VS 血条把口舌之争做成对决",
+   "选错也有戏：官方直说「选错会进入意想不到的展开」，失败不是惩罚而是内容，鼓励玩家故意试错",
+   "かくれんぼ 的观察判定：看服装、随身物品、小动作，决定「躲着」还是「求助」，把找茬变成有代价的选择",
+   "似顔絵捜査把证词还原成人脸：凭线索画肖像再拖动五官验证，给纯文字推理一个可视化落点"
+  ],
+  "innovations": [
+   "把「脑筋急转弯/找矛盾」包装成对白三选一的情景剧，失败分支本身是内容，弱化了答错的挫败感",
+   "「似顔絵捜査」用拼人脸代替选答案，把推理结果做成可操演的画面对象"
+  ],
+  "target_user": "日区 20-40 岁泛休闲用户，通勤/午休刷几分钟情景短剧；喜欢吐槽、间違い探し、推理谜题的人群",
+  "monetization": "混合：IAA 为主（答错可看广告换 +60 秒续时，提示/跳过也挂广告），IAP 卖 Hint item（$1.99-$29.99）与去广告 VIP PACK（约 ¥1,000/¥1,500 两档）",
+  "lifecycle": "内容消耗型长线：靠每周新增情景话数维持（版本 1.0.5 更新说明即「大量新增关卡」），上线一个月 423 条评分 4.4"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "玩法壳极轻（点击三选一 + 倒计时 + 提示/加时广告位），但真正的壁垒是逐话手绘插画与剧本，639MB 包体说明靠内容量撑起；照搬日式「クレーマー/ママ友/合コン」语境会水土不服，必须把情景整体换成本土共鸣题材才能成立。",
+  "suggestions": [
+   "把题材从日式投诉/假朋友换成本土高频场景：职场甩锅、相亲饭局、家庭催婚、物业扯皮，每话只留 3-5 句对白",
+   "把三选一的对错判定改成「找出一句与画面/前文矛盾的选项」，让玩家自己发现漏洞而不是靠常识二选一",
+   "美术从全套手绘降到「漫画分镜 + 半身立绘」两层，用 AI 生图初稿 + 人工修线，把单话成本压到可周更",
+   "保留 VS 血条/倒计时/看广告 +60 秒三件套，做个 30 话的周更活动位而非独立 App"
+  ],
+  "risks": [
+   "内容成本高：每话都要新剧本 + 新插画，周更压力大，停更即掉量",
+   "语境迁移风险：日式吐槽梗直接翻译会尬，本土化重写可能失去原作「爽怼」力度",
+   "品类红海：国内「脑洞/找茬/情景解谜」已有大量同构换皮产品，买量单价高"
+  ],
+  "effort": "25–35 人日（1 前端 + 1 美术 + 1 策划，先做 30 话可玩版）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "需改造",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "爽点是「一句话怼回去」的即时反击与找矛盾的顿悟，日区上线不足一月 423 条评分 4.4、免费榜 #2，说明这个情绪够普适"
+    },
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（三选一挑能戳破矛盾的那句），但一半乐趣来自日式投诉/假朋友语境，换成本土情景后用户仍买账，前提是台词像真事"
+    },
+    {
+     "lens": "业务",
+     "text": "交互壳极轻（点击 + 三选一 + 倒计时 + 提示/加时广告位），可整块接进现有答题/活动位，不依赖 IP 与联网，改动集中在剧本与插画"
+    },
+    {
+     "lens": "业务",
+     "text": "国内同品类还停在静态找茬/脑洞解谜，对话式「找漏洞」供给少；现在做成周更活动位，能用低成本内容抢一块差异化注意力"
+    }
+   ],
+   "how": [
+    "先做 30 话中文职场/家庭情景（三选一找矛盾）做成周更活动位，首周灰度看次日留存与单用户广告次数",
+    "按它 1:1 复刻三个广告时机：答错可看广告换 +60 秒、卡关用提示、跳过；跑 A/B 校准自有产品广告节奏"
+   ],
+   "gain": [
+    "拿到一套对话式谜题模板：30 话内容 1 策划 + 1 美术约 2 周可出，之后按周更滚动，边际成本递减",
+    "拿到广告位节奏标尺：+60 秒续时/提示/跳过三件套的触发点可直接复用到现有休闲产品",
+    "规避重投入：不照抄日式情景与 639MB 全套手绘资产，省掉外包插画与大包体审核风险",
+    "沉淀内容生产工具：漫画分镜 + 三选一分支的关卡编辑器可复用到答题/剧情类活动，换题材即换皮"
+   ]
+  },
+  "opportunity": {
+   "fit": "可观望",
+   "points": [
+    "ONIGIRI GAMES 自研自发 5 款同类产品（ニッポン征服/Tricky Mean3/ワクワク電車ライフ等），主市场日韩，未见中国区上线",
+    "唯一可谈点是中文版代理或剧本素材授权，卡在情景审核与本土化改写成本"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "品牌客服投诉演练",
+     "how": "把「クレーマー撃退」改写成客服三选一话术题，答对得积分兑券"
+    },
+    {
+     "scene": "校园反诈情景答题",
+     "how": "把「かくれんぼ」的真假求助判定换成诈骗场景识别，选错重看提示"
+    }
+   ]
+  },
+  "summary": "三选一反转解谜可搬框架，内容须本土重写"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（jp）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/34/de/e234dee1-0735-f8fc-7da5-b6988ffce1ad/screenshot_4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/fe/1d/fffe1d12-6498-f86a-fdae-f2540e6ca8df/screenshot_1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/94/64/d8946439-eba4-485a-f338-311858b80a29/screenshot_2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/fc/53/9ffc533e-0f2d-9d7e-51d0-617293684bda/screenshot_6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/3a/86/933a8693-76ad-0e2a-361e-960f373c6971/screenshot_5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/83/62/278362a1-f542-ec77-caf4-d3443ebf6c8b/screenshot_3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/ec/9b/a8ec9b7e-f8d1-4402-fa40-b2693aea3372/ipad_screenshot_4.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/50/55/125055ba-5139-36ff-07f5-5cae6b9e7737/ipad_screenshot_1.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/ab/6d/6cab6d0f-8570-758b-31a3-e10aa361ee06/ipad_screenshot_2.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/d8/32/82d8326e-aff9-f20f-1d1e-86ae70e39356/ipad_screenshot_6.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/18/13/741813d3-fb78-6b29-9c07-d7e67cfb943c/ipad_screenshot_5.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/1a/bb/2f1abb20-994d-7ded-aebe-b51c6d3945e0/ipad_screenshot_3.png/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（jp）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 日区免费榜 12-25 首见、现 #2（在榜 4 天）；ONIGIRI GAMES LLC 发行，2026-11-26 上线，版本 1.0.5，8 语言，包体约 639MB（638,713,856 字节），4.4 分约 423 条",
+   "level": "confirmed"
+  },
+  {
+   "claim": "官方商店描述确认三种模式：クレーマー撃退（投诉客人三选一找矛盾、VS 血条 100:100）、フレネミー（假朋友回怼）、かくれんぼ（判断来者真假，选「隠れる」或「頼る」）；玩法是「画面三选一，一话数分钟，选错会有意外展开可立刻重试」",
+   "level": "confirmed"
+  },
+  {
+   "claim": "新增「似顔絵捜査/portrait investigation」按证词画肖像再操演破案；IAP 为 Hint item 与 VIP PACK（$1.99-$29.99），答错可看广告换 +60 秒，第三方监测显示接入大量广告网络",
+   "level": "confirmed"
+  },
+  {
+   "claim": "ONIGIRI GAMES 目录 5 款产品（ニッポン征服 5.9 万评、ワクワク電車ライフ 4.3 分约 5 千评、Tricky Mean3 4.2 分 841 评、범인은 거짓말을 한다 4.64 分 129 评）均为同类ひらめき/トリビア/模拟小游戏，累计评分约 6.5 万",
+   "level": "confirmed"
+  },
+  {
+   "claim": "海外商店名为 Eureka! Case Files（Android 包名 pics.onigiri.trimin4），日区名为 ひらめき事件簿，为同一产品",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎推断为 Unity、无全语音、纯单机（均未取得客户端取证）",
+   "level": "inferred"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592",
+  "https://appinsider.io/apps/eureka-case-files-6808048592",
+  "https://appwolf.io/devs/f498f7c7-3012-4c62-ae1a-45dbf4608d4c",
+  "https://m-s-y.com/en/app/review/eureka-case-files"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "ひらめき事件簿",
+  "country": "jp",
+  "track_id": 6808048592,
+  "seller": "ONIGIRI GAMES LLC",
+  "genres": [
+   "ゲーム",
+   "エンターテインメント",
+   "トリビア",
+   "パズル"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/34/de/e234dee1-0735-f8fc-7da5-b6988ffce1ad/screenshot_4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/fe/1d/fffe1d12-6498-f86a-fdae-f2540e6ca8df/screenshot_1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/94/64/d8946439-eba4-485a-f338-311858b80a29/screenshot_2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/fc/53/9ffc533e-0f2d-9d7e-51d0-617293684bda/screenshot_6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/3a/86/933a8693-76ad-0e2a-361e-960f373c6971/screenshot_5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/83/62/278362a1-f542-ec77-caf4-d3443ebf6c8b/screenshot_3.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/ec/9b/a8ec9b7e-f8d1-4402-fa40-b2693aea3372/ipad_screenshot_4.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/50/55/125055ba-5139-36ff-07f5-5cae6b9e7737/ipad_screenshot_1.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/ab/6d/6cab6d0f-8570-758b-31a3-e10aa361ee06/ipad_screenshot_2.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/d8/32/82d8326e-aff9-f20f-1d1e-86ae70e39356/ipad_screenshot_6.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/18/13/741813d3-fb78-6b29-9c07-d7e67cfb943c/ipad_screenshot_5.png/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/1a/bb/2f1abb20-994d-7ded-aebe-b51c6d3945e0/ipad_screenshot_3.png/626x1112bb.jpg"
+  ],
+  "description": "ひらめき一つで、ピンチをひっくり返せ！\n「ひらめき事件簿」は、3種類の謎解きパズルが遊べる会話ゲームです。\n\n▼クレーマー撃退\nコンビニ、ファミレス、病院の受付…理不尽な言いがかりをつけてくるクレーマーに、三択で言い返そう。\n相手の言葉の矛盾を見つけて、事実で論破できれば撃退成功！\n▼ フレネミー\n笑顔で近づいてくる「友達のふりをした敵」の嫌味に、三択でうまく切り返そう。\n合コン、職場、ママ友、学校。隠していた本性を暴けば、まわりもあなたの味方に！\n▼ かくれんぼ\nロッカーや机の下に隠れたあなたのところに、人が一人ずつやって来る。\n服装、持ち物、しぐさ。証拠をよく見て「隠れる」か「頼る」かを選ぼう。\n\n変装した犯人を見抜いて、本物の助けにだけ頼れるか？\n\n【こんな人におすすめ】\n・スキマ時間にサクッと遊べるゲームを探している\n・ムカつく相手をスカッと言い負かしたい\n・間違い探しや推理、謎解きが好き\n・ひらめきや観察力を試したい\n\n【遊び方はかんたん】\n画面に出る三択から答えを選ぶだけ。1話は数分で終わります。\nハズレを選ぶと思わぬ展開になることも。いろいろな答えを試してみてください。\n\nあなたのひらめきで、すべての事件を解決しよう！",
+  "release_notes": "新ステージを大量に追加しました！",
+  "file_size_bytes": 638713856,
+  "min_os": "18.0",
+  "version": "1.0.5",
+  "release_date": "2026-11-26",
+  "rating": 4.40426,
+  "rating_count": 423,
+  "price": "無料",
+  "advisory": "12+",
+  "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592?uo=4",
+  "fetched_at": "2026-12-28T19:10:00+08:00",
+  "source": "manual-itunes-search"
+ },
+ "slug": "ひらめき事件簿_9398b1"
+}
