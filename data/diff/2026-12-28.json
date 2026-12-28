@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-28",
+  "boards": {
+    "wx/人气榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "人气榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "火线精英：突围",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx75b91709a0e6fe67",
+          "publisher_id": 20292320
+        },
+        {
+          "rank": 19,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 16,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx8f54d0cf1faf013f",
+          "publisher_id": 20002386
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 18,
+          "name": "火线精英：突围",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "厦门游戏之家科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx75b91709a0e6fe67",
+          "publisher_id": 20292320
+        }
+      ],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 1
+      },
+      "new_to_board": []
+    },
+    "wx/畅销榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 17,
+          "name": "我在古代有座城",
+          "category": "休闲",
+          "category_rank": 12,
+          "subcategory": "模拟经营",
+          "slogan": "",
+          "publisher": "安徽盈趣网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxaeb2dc12ad2bc1b0",
+          "publisher_id": 20162307
+        },
+        {
+          "rank": 20,
+          "name": "工匠小能手",
+          "category": "休闲",
+          "category_rank": 15,
+          "subcategory": "益智",
+          "slogan": "",
+          "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wxefc691ce43c6df7b",
+          "publisher_id": 20052339
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "wx/畅玩榜": {
+      "platform": "wx",
+      "platform_label": "微信小游戏",
+      "board_label": "畅玩榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 18,
+          "name": "躺平发育",
+          "category": "休闲",
+          "category_rank": 18,
+          "subcategory": "塔防",
+          "slogan": "",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "wx8f54d0cf1faf013f",
+          "publisher_id": 20002386
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/热门榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "热门榜",
+      "first_anywhere": [
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb097c62a2eef302302",
+          "publisher_id": 20302425
+        },
+        {
+          "rank": 13,
+          "name": "这关我最牛",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf07886c56e01118307",
+          "publisher_id": 20244681
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 4,
+          "name": "寻源冲破封锁",
+          "category": "1",
+          "category_rank": 4,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "杭州马尔比斯奶糖网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt584d2ef0c628adb902",
+          "publisher_id": 20302447
+        },
+        {
+          "rank": 6,
+          "name": "开局就疯",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc31bb5a65d7b3aab07",
+          "publisher_id": 20242355
+        },
+        {
+          "rank": 8,
+          "name": "一次玩个够",
+          "category": "1",
+          "category_rank": 8,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf2ed84506c8914fd07",
+          "publisher_id": 20282311
+        },
+        {
+          "rank": 9,
+          "name": "向僵尸开炮",
+          "category": "1",
+          "category_rank": 9,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "海南盛昌网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt704406f9ef7450b207",
+          "publisher_id": 20182323
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb097c62a2eef302302",
+          "publisher_id": 20302425
+        }
+      ],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 4,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 12,
+          "name": "这操作可真行",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "厦门弦游科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttb097c62a2eef302302",
+          "publisher_id": 20302425
+        },
+        {
+          "rank": 13,
+          "name": "这关我最牛",
+          "category": "1",
+          "category_rank": 13,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都畅游宇宙科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf07886c56e01118307",
+          "publisher_id": 20244681
+        }
+      ]
+    },
+    "douyin/畅销榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "畅销榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "douyin/新游榜": {
+      "platform": "douyin",
+      "platform_label": "抖音小游戏",
+      "board_label": "新游榜",
+      "first_anywhere": [
+        {
+          "rank": 6,
+          "name": "速度明星",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州银辉通讯科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc0ecb6515e95789307",
+          "publisher_id": 20302652
+        },
+        {
+          "rank": 12,
+          "name": "眼力迷宫",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京暗夜科技信息有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta7f4d149398c01a302",
+          "publisher_id": 20012381
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 16,
+          "name": "疾风阵线",
+          "category": "1",
+          "category_rank": 16,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tt57fb2146c9808ac502",
+          "publisher_id": 20244255
+        },
+        {
+          "rank": 18,
+          "name": "创意解密王",
+          "category": "1",
+          "category_rank": 18,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "石家庄星辰大海科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttcfadb91051d6d86102",
+          "publisher_id": 20244443
+        },
+        {
+          "rank": 20,
+          "name": "世界战争模拟",
+          "category": "1",
+          "category_rank": 20,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京狐伦网络科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttf8228e9f665b571707",
+          "publisher_id": 20302983
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 2,
+        "returning": 3,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 6,
+          "name": "速度明星",
+          "category": "1",
+          "category_rank": 6,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "广州银辉通讯科技有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "ttc0ecb6515e95789307",
+          "publisher_id": 20302652
+        },
+        {
+          "rank": 12,
+          "name": "眼力迷宫",
+          "category": "1",
+          "category_rank": 12,
+          "subcategory": "",
+          "slogan": "",
+          "publisher": "南京暗夜科技信息有限公司",
+          "change": "",
+          "change_direction": "new",
+          "app_id": "tta7f4d149398c01a302",
+          "publisher_id": 20012381
+        }
+      ]
+    },
+    "taptap/预约榜": {
+      "platform": "taptap",
+      "platform_label": "TapTap",
+      "board_label": "预约榜",
+      "first_anywhere": [
+        {
+          "rank": 9,
+          "name": "代号：齐天",
+          "category": "角色扮演"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 6,
+          "name": "失乐枷锁",
+          "category": "恋爱",
+          "subcategory": "乙女、剧情、养成、无限流"
+        },
+        {
+          "rank": 8,
+          "name": "虚环",
+          "category": "二次元",
+          "subcategory": "养成、卡牌"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": [
+        {
+          "rank": 9,
+          "name": "代号：齐天",
+          "category": "角色扮演"
+        }
+      ]
+    },
+    "ios/美区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "美区免费榜",
+      "first_anywhere": [
+        {
+          "rank": 20,
+          "name": "Hexa Word!",
+          "publisher": "Agave Plus",
+          "category": "Games",
+          "app_id": "6820968108",
+          "url": "https://apps.apple.com/us/app/hexa-word/id6820968108?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Words don't have to run in straight lines.\n\nHexa Word puts the letters on a grid"
+        }
+      ],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "Colorever: Gem Art Puzzle",
+          "publisher": "Oakever Games",
+          "category": "Games",
+          "app_id": "6761757565",
+          "url": "https://apps.apple.com/us/app/colorever-gem-art-puzzle/id6761757565?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/82/48/cd82488c-523d-9701-cf9c-c8ddaebcc2e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Colorever: a relaxing gem sorting puzzle where every tap reveals sparkling pixel"
+        }
+      ],
+      "new_publishers": [
+        {
+          "rank": 20,
+          "name": "Hexa Word!",
+          "publisher": "Agave Plus",
+          "category": "Games",
+          "app_id": "6820968108",
+          "url": "https://apps.apple.com/us/app/hexa-word/id6820968108?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Words don't have to run in straight lines.\n\nHexa Word puts the letters on a grid"
+        }
+      ],
+      "totals": {
+        "new_to_board": 1,
+        "returning": 1,
+        "new_publishers": 1
+      },
+      "new_to_board": [
+        {
+          "rank": 20,
+          "name": "Hexa Word!",
+          "publisher": "Agave Plus",
+          "category": "Games",
+          "app_id": "6820968108",
+          "url": "https://apps.apple.com/us/app/hexa-word/id6820968108?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "Words don't have to run in straight lines.\n\nHexa Word puts the letters on a grid"
+        }
+      ]
+    },
+    "ios/国区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "国区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 19,
+          "name": "QQ飞车",
+          "publisher": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "app_id": "1235504705",
+          "url": "https://apps.apple.com/cn/app/qq%E9%A3%9E%E8%BD%A6/id1235504705?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+          "slogan": "腾讯十年经典，唯一官方正版《QQ飞车手游》，全球累计注册用户突破2亿，全民竞速手游不可不玩！\n\n《QQ飞车手游》由端游原班人马倾情打造，采用最新的渲染方式，为玩"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 1,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "ios/日区免费榜": {
+      "platform": "ios",
+      "platform_label": "iOS",
+      "board_label": "日区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [
+        {
+          "rank": 15,
+          "name": "まちかどマート | コンビニ経営ゲーム",
+          "publisher": "Ferris Inc.",
+          "category": "ゲーム",
+          "app_id": "6832955562",
+          "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%81%A1%E3%81%8B%E3%81%A9%E3%83%9E%E3%83%BC%E3%83%88-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6832955562?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/c2/06/84c20628-aabf-71b7-e829-88f583bf5b39/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "slogan": "まちかどの小さなコンビニの店長になって、あなたのお店を育てるゲームです。\n\n段ボールを運んで棚に商品を並べ、レジでお客さんの商品を読み取って会計。売れたお金で発"
+        },
+        {
+          "rank": 20,
+          "name": "キングショット",
+          "publisher": "Century Games Pte. Ltd.",
+          "category": "ゲーム",
+          "app_id": "6739554056",
+          "url": "https://apps.apple.com/jp/app/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88/id6739554056?uo=2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/80/53/748053e5-44ce-e158-4b4e-c00365704325/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "slogan": "《キングショット》中世を舞台にした戦略シミュレーション×放置サバイバルゲーム！ユニークで奥深いゲーム性を楽しもう！\n\n突如として起こった反乱、王朝の混乱、絶え間"
+        }
+      ],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 2,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    },
+    "android/美区免费榜": {
+      "platform": "android",
+      "platform_label": "Android",
+      "board_label": "美区免费榜",
+      "first_anywhere": [],
+      "first_on_board": [],
+      "returning": [],
+      "new_publishers": [],
+      "totals": {
+        "new_to_board": 0,
+        "returning": 0,
+        "new_publishers": 0
+      },
+      "new_to_board": []
+    }
+  }
+}
