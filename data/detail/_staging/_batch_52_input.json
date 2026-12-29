@@ -1,0 +1,184 @@
+{
+ "batch": 52,
+ "total_batches": 52,
+ "spec": "scripts/detail/RESEARCH_SPEC.md",
+ "output": "data/detail/_staging/batch_52.json",
+ "games": [
+  {
+   "name": "Sort Streak: Color Puzzle",
+   "boards": [
+    "ios/美区免费榜"
+   ],
+   "ranks": {
+    "ios/美区免费榜": 3
+   },
+   "category_l1": "Games",
+   "category_l2": "",
+   "publisher": "Oakever Games",
+   "first_seen": "2026-11-17",
+   "appearances": 39,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "Sort Streak: Color Puzzle",
+    "country": "us",
+    "track_id": 6812166638,
+    "seller": "OAKEVER GAMES PTE. LTD.",
+    "genres": [
+     "Games",
+     "Puzzle",
+     "Casual",
+     "Entertainment"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/be/8d/93be8dd1-a300-58a6-5886-8b63e4090e21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/8a/99/068a998b-8b1e-7dfa-f11d-3bc8b4d1b62f/1242_U002a2688_p1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/9f/42/bc9f4244-58f8-5f8c-befe-9032eb83074e/1242_U002a2688_p2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/c1/24/46c12472-7620-4973-ca38-83b32e655d40/1242_U002a2688_p3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/bc/df/d7bcdf60-af24-47bc-8bf0-391f8a3c6c1d/1242_U002a2688_p4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/cc/81/77cc8191-8eb4-7b72-7b49-e9f5a74138c6/1242_U002a2688_p5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/10/51/4b1051db-e29a-892c-5f38-a34fd53bf4ed/1242_U002a2688_p6.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/92/02/f592024b-8b56-bd67-d144-4c2c3952b0e9/2048_U002a2732_p1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0e/df/510edf48-e3bf-e79e-0a4f-b42e650e8d22/2048_U002a2732_p2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/2c/04/c92c047c-cf5d-cd15-0f69-a9a50de4bdfd/2048_U002a2732_p3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/f1/81/42f181c6-8c0a-b92b-7baa-55956916b4fc/2048_U002a2732_p4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/0a/71f50a8b-edf5-a9e0-fd17-10cfe6004416/2048_U002a2732_p5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/45/eb/d345eb8e-0198-409d-a86e-166879821d9b/2048_U002a2732_p6.jpg/626x1112bb.jpg"
+    ],
+    "description": "SORT STREAK: COLOR PUZZLE\n\nSort, match, and arrange colorful flowers in a satisfying sorting puzzle adventure!\n\nSort Streak is a relaxing color sorting puzzle game and matching game that combines simple drag-and-drop gameplay with thoughtful planning. Colorful flowers are arranged on ropes, and your goal is to sort flowers by color, match them to the right rope, complete objectives, and fill flower pots.\n\nThe gameplay is easy to learn, but every move matters. Rearrange the flowers, manage limited rope space, and find the best solution for every puzzle level. Whether you want to relax or train your logical thinking, Sort Parade offers a colorful and satisfying puzzle challenge.\n\nHOW TO PLAY\n\n• Pick up a flower or a connected group of flowers from a rope.\n• Drag the flowers onto an empty rope.\n• You can also place them onto a rope with the same color at its free end and enough space.\n• Sort and match flowers by color while carefully planning each move.\n• Complete a full group of flowers on the matching rope.\n• Watch the completed group collect into a flower pot.\n• Complete all objectives and fill the required pots to clear the level.\n\nEvery move can change the entire board. Look ahead, rearrange the flowers, and use the available rope space wisely. If there are no legal moves left, the level ends. Can you overcome every sorting challenge and complete the objectives?\n\nWHY YOU’LL LOVE SORT STREAK\n\n• Relaxing color sorting gameplay that is easy to learn.\n• Simple drag-and-drop controls for an intuitive matching game experience.\n• Colorful flowers, ropes, and satisfying sorting animations.\n• Puzzle levels ranging from easy introductions to challenging arrangements.\n• Different levels and layouts that keep the sorting adventure fresh.\n• Helpful tools, including Hint, Undo, and Add a Rope.\n• Satisfying flower grouping and flower pot collection feedback.\n• A casual puzzle game for a quick break or a longer gameplay session.\n• A fun way to practice logical thinking, spatial planning, and problem-solving.\n\nSPECIAL PUZZLE MECHANICS\n\nMystery Flowers add surprise to your color sorting adventure. Move the flowers underneath to bring a Mystery Flower to the end of the rope and reveal its true color. Once revealed, the flower can be sorted and matched according to the color rules.\n\nLocked Flowers create new obstacles and objectives. Locked flowers cannot be moved until you complete the required color objective or the required number of group objectives. Unlock new possibilities, rearrange the ropes, and find a way through each challenging puzzle level.\n\nAs you progress, the flower arrangements become more complex. You will need to read the flower order, overcome obstacles, manage limited space, and choose every move carefully.\n\nSORT, MATCH, AND TRAIN YOUR BRAIN\n\nSort Streak gives you a peaceful break while encouraging logical thinking, spatial planning, and problem-solving. Take your time to sort colorful flowers, match the right colors, complete objectives, and enjoy the satisfying feeling of solving a puzzle.\n\nWhether you enjoy sorting games, matching games, color sorting puzzles, brain teasers, or casual puzzle games, Sort Parade offers an easy-to-learn experience with satisfying challenges for every puzzle fan.\n\nCan you sort every flower, overcome every obstacle, unlock every possibility, fill every flower pot, and complete the parade? \nStart playing Sort Streak today and enjoy a colorful sorting puzzle adventure!",
+    "release_notes": "Bug Fixes and Performance Improvements",
+    "file_size_bytes": 373779456,
+    "min_os": "15.0",
+    "version": "1.0.10",
+    "release_date": "2026-10-29",
+    "rating": 4.70357,
+    "rating_count": 6484,
+    "price": "Free",
+    "advisory": "4+",
+    "url": "https://apps.apple.com/us/app/sort-streak-color-puzzle/id6812166638?uo=4",
+    "fetched_at": "2026-11-20T12:13:00+08:00"
+   }
+  },
+  {
+   "name": "千次初见",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 5
+   },
+   "category_l1": "角色扮演",
+   "category_l2": "古风、剧情、换装、恋爱、穿越",
+   "publisher": "苏州沁游网络科技有限公司",
+   "first_seen": "2026-10-30",
+   "appearances": 19,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-11-03T12:51:48+08:00"
+   }
+  },
+  {
+   "name": "愤怒的小鸟:经典归来",
+   "boards": [
+    "taptap/预约榜"
+   ],
+   "ranks": {
+    "taptap/预约榜": 3
+   },
+   "category_l1": "物理",
+   "category_l2": "益智、冒险、休闲、弹射",
+   "publisher": "萌货研究所",
+   "first_seen": "2026-07-31",
+   "appearances": 25,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": true,
+    "match_score": 1.0,
+    "match_name": "愤怒的小鸟：经典归来",
+    "country": "cn",
+    "track_id": 6780719132,
+    "seller": "Chengdu Kingsoft Shiyou Zhuoli Technology Co., Ltd.",
+    "genres": [
+     "游戏",
+     "休闲"
+    ],
+    "genre": "Games",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/02/80/0c02806b-acfb-c907-155c-522e5225768f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/ae/44/4eae4454-e0e8-5c4c-320e-2b6ddea87421/1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/9b/6e/e19b6ea0-2d53-f9fb-f812-577d814de403/2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/30/66/363066bd-f70b-a588-41c8-051938ec58c2/3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/43/c2/ce43c2cb-a4e1-79f6-a17b-04612239faab/4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/cb/11/33cb1120-655e-533f-3301-cad33afd6111/5.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/20/56/29205655-fd93-216e-50ed-239ae1739ad7/2048-2732-1.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/33/07/573307bc-4dd6-2e5e-8cb3-272e989d1e22/2048-2732-2.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/4c/58/cb4c58ff-ceab-0fee-fc1d-a2418f52b582/2048-2732-3.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/08/f3/f408f354-2c53-51bf-bb06-ee87e4159e24/2048-2732-4.jpg/626x1112bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/f3/94eff32a-1d23-1afc-78a2-e5dff4ba1743/2048-2732-5.jpg/626x1112bb.jpg"
+    ],
+    "description": "《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟2》的重续新篇，即将重回中国市场！\n\n游戏由Rovio官方原班团队打造，中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到2.0时代，它继承了简单有趣的触屏操作方式，但通过3D引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。\n\n战斗模式全面升级，玩家可以自由选择小鸟的出战顺序，制定个性化的攻击策略，填满破坏蓄力计还能额外获得小鸟，新增暴风雪、辣椒、金色鸭鸭及其它酷炫魔法，助您一臂之力对抗猪猪。\n\n充分发挥3D引擎优势，打造出融合动态场景、树摇花摆、风云雷电、特殊光影的超清世界，猪猪岛上从未有过如此惊艳的场面。\n\n超多关卡趣味无限，游戏中包含超过3000个截然不同的随机关卡，充满了未知的机关与陷阱。\n\n猪猪BOSS挑战升级，猪猪们也不再是任你欺负的小罗喽，强大的BOSS级猪猪如国王猪、厨师猪等将带来巨大挑战。\n\n轻松上手，趣味无限！《愤怒的小鸟：经典归来》适合所有年龄段的玩家，快加入这场全球性的弹弓游戏风暴吧！",
+    "release_notes": "【新增功能】 \n1、增加“猪猪岛”，玩家可以在岛上和其他玩家一起互动\n2、UI界面整体重构，使界面更加清晰简洁\n【优化】\n1、为解决玩家本地数据和服务器在部分特殊情况下无法及时完成同步会导致数据丢失的问题，游戏整体进行了服务器重构。\n2、集市周期间宝石商店增加活动帽子\n3、能量玩法融入主线作为新的游玩模式进行切换，不用再重新挑战一遍关卡。",
+    "file_size_bytes": 779476992,
+    "min_os": "15.0",
+    "version": "3.29.4",
+    "release_date": "2026-12-30",
+    "rating": 0,
+    "rating_count": 0,
+    "price": "",
+    "advisory": "4+",
+    "url": "https://apps.apple.com/cn/app/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F-%E7%BB%8F%E5%85%B8%E5%BD%92%E6%9D%A5/id6780719132?uo=4",
+    "fetched_at": "2026-12-03T22:28:07+08:00"
+   }
+  },
+  {
+   "name": "真实模拟人生",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 3
+   },
+   "category_l1": "1",
+   "category_l2": "",
+   "publisher": "厦门玩变体网络科技有限公司",
+   "first_seen": "2026-12-27",
+   "appearances": 2,
+   "best_rank": 3,
+   "profile_value": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   },
+   "media": {
+    "matched": false,
+    "fetched_at": "2026-12-28T19:05:25+08:00"
+   }
+  }
+ ]
+}

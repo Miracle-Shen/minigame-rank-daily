@@ -1,44 +1,11 @@
 {
- "generated_at": "2026-12-28T19:08:29+08:00",
+ "generated_at": "2026-12-29T16:12:49+08:00",
  "source": "today",
  "total": 149,
- "pending": 56,
- "done": 93,
+ "pending": 52,
+ "done": 97,
  "with_icon": 31,
  "entries": [
-  {
-   "name": "解局达人",
-   "slug": "解局达人_b32fbc",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "wx/人气榜",
-    "wx/畅玩榜"
-   ],
-   "ranks": {
-    "wx/人气榜": 2,
-    "wx/畅玩榜": 9
-   },
-   "platform_app_ids": {
-    "wx": "wx9080125b3b6dafb4"
-   },
-   "publisher": "广州宝莉科技有限公司",
-   "category_l1": "休闲",
-   "category_l2": "益智",
-   "first_seen": "2026-12-17",
-   "appearances": 11,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
   {
    "name": "Base Demolish",
    "slug": "Base_Demolish_c1e994",
@@ -94,99 +61,6 @@
    "first_seen": "2026-12-25",
    "appearances": 4,
    "best_rank": 10,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "全能高玩",
-   "slug": "全能高玩_80eff1",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 2
-   },
-   "platform_app_ids": {
-    "douyin": "tt58822e3fc6e3951502"
-   },
-   "publisher": "重庆希鲁鲁克科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-12-27",
-   "appearances": 2,
-   "best_rank": 1,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "一次玩个够",
-   "slug": "一次玩个够_71db61",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "douyin/热门榜"
-   ],
-   "ranks": {
-    "douyin/热门榜": 8
-   },
-   "platform_app_ids": {
-    "douyin": "ttf2ed84506c8914fd07"
-   },
-   "publisher": "重庆虚屿科技有限公司",
-   "category_l1": "1",
-   "category_l2": "",
-   "first_seen": "2026-10-21",
-   "appearances": 2,
-   "best_rank": 2,
-   "seen_days": 1,
-   "profile_value": "",
-   "profile_abandoned": false,
-   "profile_abandon_reason": "",
-   "seed": {
-    "gameplay_desc": "",
-    "tags": [],
-    "notes": "",
-    "developer": ""
-   }
-  },
-  {
-   "name": "ひらめき事件簿",
-   "slug": "ひらめき事件簿_9398b1",
-   "status": "pending",
-   "icon_url": "",
-   "boards": [
-    "ios/日区免费榜"
-   ],
-   "ranks": {
-    "ios/日区免费榜": 2
-   },
-   "platform_app_ids": {
-    "ios": "6808048592"
-   },
-   "publisher": "ONIGIRI GAMES",
-   "category_l1": "ゲーム",
-   "category_l2": "",
-   "first_seen": "2026-12-25",
-   "appearances": 4,
-   "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",
    "profile_abandoned": false,
@@ -2431,6 +2305,39 @@
    }
   },
   {
+   "name": "解局达人",
+   "slug": "解局达人_b32fbc",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "wx/人气榜",
+    "wx/畅玩榜"
+   ],
+   "ranks": {
+    "wx/人气榜": 2,
+    "wx/畅玩榜": 9
+   },
+   "platform_app_ids": {
+    "wx": "wx9080125b3b6dafb4"
+   },
+   "publisher": "广州宝莉科技有限公司",
+   "category_l1": "休闲",
+   "category_l2": "益智",
+   "first_seen": "2026-12-17",
+   "appearances": 11,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "解压超解压",
    "slug": "解压超解压_3749ad",
    "status": "done",
@@ -2781,6 +2688,37 @@
    "category_l2": "对战",
    "first_seen": "2026-06-29",
    "appearances": 176,
+   "best_rank": 1,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "全能高玩",
+   "slug": "全能高玩_80eff1",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 2
+   },
+   "platform_app_ids": {
+    "douyin": "tt58822e3fc6e3951502"
+   },
+   "publisher": "重庆希鲁鲁克科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-12-27",
+   "appearances": 2,
    "best_rank": 1,
    "seen_days": 1,
    "profile_value": "",
@@ -3596,6 +3534,37 @@
    }
   },
   {
+   "name": "一次玩个够",
+   "slug": "一次玩个够_71db61",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "douyin/热门榜"
+   ],
+   "ranks": {
+    "douyin/热门榜": 8
+   },
+   "platform_app_ids": {
+    "douyin": "ttf2ed84506c8914fd07"
+   },
+   "publisher": "重庆虚屿科技有限公司",
+   "category_l1": "1",
+   "category_l2": "",
+   "first_seen": "2026-10-21",
+   "appearances": 2,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
    "name": "时尚百货城",
    "slug": "时尚百货城_521669",
    "status": "done",
@@ -3769,6 +3738,37 @@
    "category_l2": "",
    "first_seen": "2026-07-06",
    "appearances": 49,
+   "best_rank": 2,
+   "seen_days": 1,
+   "profile_value": "",
+   "profile_abandoned": false,
+   "profile_abandon_reason": "",
+   "seed": {
+    "gameplay_desc": "",
+    "tags": [],
+    "notes": "",
+    "developer": ""
+   }
+  },
+  {
+   "name": "ひらめき事件簿",
+   "slug": "ひらめき事件簿_9398b1",
+   "status": "done",
+   "icon_url": "",
+   "boards": [
+    "ios/日区免费榜"
+   ],
+   "ranks": {
+    "ios/日区免费榜": 2
+   },
+   "platform_app_ids": {
+    "ios": "6808048592"
+   },
+   "publisher": "ONIGIRI GAMES",
+   "category_l1": "ゲーム",
+   "category_l2": "",
+   "first_seen": "2026-12-25",
+   "appearances": 4,
    "best_rank": 2,
    "seen_days": 1,
    "profile_value": "",

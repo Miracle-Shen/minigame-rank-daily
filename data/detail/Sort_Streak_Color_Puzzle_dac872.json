@@ -1,0 +1,301 @@
+{
+ "schema_version": 1,
+ "name": "Sort Streak: Color Puzzle",
+ "updated_at": "2026-12-29",
+ "collected": true,
+ "generated_by": "agent",
+ "identity": {
+  "publisher": "Oakever Games",
+  "category_l1": "Games",
+  "category_l2": "",
+  "boards": [
+   "ios/美区免费榜"
+  ],
+  "ranks": {
+   "ios/美区免费榜": 3
+  },
+  "platform_app_ids": {
+   "ios": "6812166638"
+  },
+  "first_seen": "2026-11-17",
+  "appearances": 39,
+  "best_rank": 3,
+  "profile_value": "",
+  "profile_abandoned": false,
+  "profile_abandon_reason": "",
+  "seed": {
+   "gameplay_desc": "",
+   "tags": [],
+   "notes": "",
+   "developer": ""
+  }
+ },
+ "tech": {
+  "engine": "Unity",
+  "engine_evidence": "inferred",
+  "dimension": "2D",
+  "art_style": "2D 扁平卡通：柔和浅蓝渐变底 + 带高光的立体感花朵与花盆，UI 极简（顶栏金币、底部三道具键）",
+  "dims": {
+   "engine": 2,
+   "art": 3,
+   "anim": 2,
+   "physics": 2,
+   "logic": 3,
+   "data": 2,
+   "server": 2,
+   "audio": 2
+  },
+  "dim_notes": {
+   "engine": "Unity 成熟休闲模板即可承载；Oakever（乐信圣文）校招 JD 明确招 Unity 工程师并写「深入 Unity 引擎」，同厂 Colorever/Amaze GO 档案同为 Unity（本作无客户端取证）",
+   "art": "iOS 包体 373MB、安卓 69MB，画面本身是轻量 2D 贴图（约 6 色 × 数种花型 + 花盆/绳子/UI），但需成体系的关卡美术与活动资源，按 3 分",
+   "anim": "常规 Tween：花朵拖拽、落位、收进花盆与揭晓动画，无骨骼与重粒子",
+   "physics": "仅拖拽吸附与绳子摆动表现，无刚体模拟",
+   "logic": "绳子排序需可解性/死局检测（无合法移动即判负），叠加神秘花朵与锁定花朵两层关卡变量，需关卡配置与难度曲线",
+   "data": "仅关卡进度 + 金币 + 三个道具的剩余次数（截图提示 6 / 撤销无限 / 加绳 2），无长线养成",
+   "server": "推断为本地进度 + 可选云存档/排行，无实时对战（inferred）",
+   "audio": "常规休闲 BGM + 落位/收盆音效，无定制配乐"
+  },
+  "asset_notes": "2D 花朵/花盆/绳子/UI 可用 AI 生图 + 统一色板批量产出；花朵约 6–8 色、每色数种花型，程序化换色即可撑数十关；无 3D 资产，素材层不是瓶颈。",
+  "notes": "Oakever Games（乐信圣文，新加坡主体 OAKEVER GAMES PTE. LTD.，北京乐信圣文科技 2016 年成立、500–999 人、出海休闲头部）自研自发。2026-10-29 上线，iOS 美区 373MB、4.70 分 6,484 条、v1.0.10；Google Play 15.6 万条评价 4.7、益智免费 #5。包名 com.oakever.sortparade、商店描述仍残留「Sort Parade」，推断曾用名 Sort Parade（ASO 改名）。同厂矩阵 Amaze GO! / Colorever: Gem Art Puzzle / Meowdoku!。美区免费榜 11-17 首进、累计 39 次在榜、最好 #3（快照 #3）。",
+  "cost_score": 2.25,
+  "cost_level": "低"
+ },
+ "play": {
+  "core_loop": "每关有若干根挂着彩色花朵的绳子（截图为 6 绳、每绳 4–5 朵），玩家拖起一根绳末端的一朵或连续同色一组，放到空绳或末端同色且有位的绳上；凑满一整组同色花自动收进上方花盆，装满本关要求的 10 个花盆即过关，无合法移动即判负。",
+  "highlights": [
+   "「一拖一串」整组搬运：抓起连续同色的一串直接落位，一次操作完成多步排序，爽点在连锁归位",
+   "顶部花盆收集条（截图 0/10、3/10）常驻，每凑齐一组就填满一格，把长关卡拆成可见的进度",
+   "神秘花朵：只有把它挪到绳末端才揭晓颜色，制造「先拆盲盒再规划」的两段式思考",
+   "锁定花朵：必须先完成指定颜色或组数目标才能移动，把自由排序变成带前置条件的解谜",
+   "提示 / 撤销 / 加绳三个道具各有次数（截图 6 / 不限 / 2），卡关时加绳直接多开一条赛道，是天然的激励视频位"
+  ],
+  "innovations": [
+   "把 color sort 的「瓶子」换成「挂绳 + 花盆」，绳子可双端取放，空间压力从固定格变成可伸缩的绳长",
+   "在基础排序上叠了神秘（延迟揭示）与锁定（目标解锁）两种障碍，给成熟品类加了新的关卡变量"
+  ],
+  "target_user": "25–45 岁泛休闲/解压向用户，欧美为主（Oakever 95% 用户来自海外）",
+  "monetization": "IAA 为主：提示、撤销、加绳按次数消耗，用尽后看激励视频补；另有插屏与去广告内购（App Store 含 App 内购买）",
+  "lifecycle": "长线运营：关卡持续追加 + 活动，上线两个月美区免费榜已累计 39 天在榜"
+ },
+ "clone": {
+  "verdict": "变种创意",
+  "rationale": "内核就是 color sort（同色归位），代码与美术都轻，但这类「瓶子换绳子」的排序产品库内已有 Cutie Sort、Fish Sort、Magic Sort、Nut Stack、Yarn Sort 等 8 款以上，题材与公式都已饱和，照抄只会撞车；它真正新增的是神秘花朵与锁定花朵两层障碍，值得借的是这两条关卡变量而不是外壳。",
+  "suggestions": [
+   "换掉「花 + 绳」的壳：改成「中药柜抓药」——同色药材归到同一药斗，绳位换成抽屉格，花盆换成方剂签",
+   "保留神秘 / 锁定两层机制，把「揭晓」做成「拆盲盒药材」，把「锁定」做成「需先凑齐引子药」的前置条件",
+   "关卡数先压到 60 关内验证次日留存，别一上来铺 300 关"
+  ],
+  "risks": [
+   "color sort 品类国内已 8 款以上在榜，题材饱和、买量成本高",
+   "「无合法移动即判负」的硬失败 + 道具看广告，节奏容易招差评",
+   "Oakever 靠买量 + ASO 改名（Sort Parade→Sort Streak）起量，纯靠自然量难复现"
+  ],
+  "effort": "15–25 人日（1 前端 + 1 美术 + 0.5 策划）"
+ },
+ "biz": {
+  "internal": {
+   "fit": "可复用",
+   "why": [
+    {
+     "lens": "用户",
+     "text": "规则一句话讲得完（同色归位），无需教学；顶部花盆条把「还差几组」可视化，本作上线两月美区 39 天在榜、6,484 条 4.70 分，是解压向的稳定需求"
+    },
+    {
+     "lens": "用户",
+     "text": "「一拖一串」的操作反馈极短，卡关时提示/撤销/加绳三件套给足台阶，去掉加绳这一环挫败感会明显上升"
+    },
+    {
+     "lens": "业务",
+     "text": "排序内核与题材完全解耦：绳子、花盆、拖拽吸附三件套不依赖任何 IP，可整块搬进活动位或每日挑战，约两周开发量"
+    },
+    {
+     "lens": "业务",
+     "text": "品类已饱和，现在做必须换壳——但正因如此它把「神秘/锁定」两层关卡变量跑通了，可直接当自有排序类活动的关卡模板库"
+    }
+   ],
+   "how": [
+    "先做一个 7 天活动位：搬「拖拽同色成组 + 花盆收集条」两件套，换中药/快递分拣题材，入口挂首页二号位，一周看次日留存与人均局数",
+    "把提示/撤销/加绳按截图次数（6/不限/2）1:1 复刻成激励视频位，跑 A/B 校准自有道具定价"
+   ],
+   "gain": [
+    "拿到一套可复用的「拖拽排序 + 收集条」组件，后续换题材即可开新活动，边际成本递减",
+    "把「无合法移动即判负」与道具兜底的组合关系验证清楚，省掉一轮失败点设计的试错",
+    "广告位定价标尺：一次加绳 ≙ 一次激励视频 ≙ 卡关时多一条赛道，可直接校准自有点位",
+    "规避撞车：明确不碰「花/瓶」题材，改用业务自有货品题材做差异化，省掉一轮市场调研"
+   ]
+  },
+  "opportunity": {
+   "fit": "不建议接触",
+   "points": [
+    "Oakever Games（乐信圣文）自研自发，出海休闲头部、月活 3 亿+，没有对外放代理的动机",
+    "无 IP 可授权、玩法为通用排序，没有可谈的合作点；只可把其 ASO 改名与买量素材当公开参考"
+   ]
+  },
+  "extension": {
+   "scenes": [
+    {
+     "scene": "电商大促凑单",
+     "how": "把「同色花归到同色盆」改成「同品类商品归到同一满减槽」，花盆收集条当已凑满的券数"
+    },
+    {
+     "scene": "会员积分兑换",
+     "how": "把「神秘花朵」改成随机盲盒券，挪到绳末端才揭晓面额，凑齐一组即兑一张"
+    }
+   ]
+  },
+  "summary": "排序内核可搬进活动位；品类已饱和须换壳，对外无合作"
+ },
+ "shots": [
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/be/8d/93be8dd1-a300-58a6-5886-8b63e4090e21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+   "kind": "icon",
+   "source": "App Store（us）",
+   "caption": "官方图标"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/8a/99/068a998b-8b1e-7dfa-f11d-3bc8b4d1b62f/1242_U002a2688_p1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 1"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/9f/42/bc9f4244-58f8-5f8c-befe-9032eb83074e/1242_U002a2688_p2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 2"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/c1/24/46c12472-7620-4973-ca38-83b32e655d40/1242_U002a2688_p3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 3"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/bc/df/d7bcdf60-af24-47bc-8bf0-391f8a3c6c1d/1242_U002a2688_p4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 4"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/cc/81/77cc8191-8eb4-7b72-7b49-e9f5a74138c6/1242_U002a2688_p5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 5"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/10/51/4b1051db-e29a-892c-5f38-a34fd53bf4ed/1242_U002a2688_p6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 6"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/92/02/f592024b-8b56-bd67-d144-4c2c3952b0e9/2048_U002a2732_p1.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 7"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0e/df/510edf48-e3bf-e79e-0a4f-b42e650e8d22/2048_U002a2732_p2.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 8"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/2c/04/c92c047c-cf5d-cd15-0f69-a9a50de4bdfd/2048_U002a2732_p3.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 9"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/f1/81/42f181c6-8c0a-b92b-7baa-55956916b4fc/2048_U002a2732_p4.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 10"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/0a/71f50a8b-edf5-a9e0-fd17-10cfe6004416/2048_U002a2732_p5.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 11"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/45/eb/d345eb8e-0198-409d-a86e-166879821d9b/2048_U002a2732_p6.jpg/626x1112bb.jpg",
+   "kind": "screenshot",
+   "source": "App Store（us）",
+   "caption": "官方实机截图 12"
+  }
+ ],
+ "evidence": [
+  {
+   "claim": "iOS 美区 373MB、4.70 分 6,484 条、2026-10-29 上线、版本 1.0.10、4+ 分级",
+   "level": "confirmed"
+  },
+  {
+   "claim": "Google Play 15.6 万条评价 4.7 分、益智免费 #5；包名 com.oakever.sortparade、商店描述残留 Sort Parade，推断曾用名 Sort Parade",
+   "level": "confirmed"
+  },
+  {
+   "claim": "引擎为 Unity：乐信圣文校招 JD 明确招 Unity 工程师并写「深入 Unity 引擎」，同厂 Colorever/Amaze GO 档案同为 Unity；本作无客户端取证",
+   "level": "inferred"
+  },
+  {
+   "claim": "玩法机制（神秘花朵、锁定花朵、提示/撤销/加绳道具、花盆收集条）来自 Google Play 官方简介与商店截图目视",
+   "level": "confirmed"
+  },
+  {
+   "claim": "发行方为乐信圣文（OAKEVER GAMES PTE. LTD. 新加坡主体）自研自发",
+   "level": "confirmed"
+  }
+ ],
+ "sources": [
+  "https://apps.apple.com/us/app/sort-streak-color-puzzle/id6812166638?uo=4",
+  "https://play.google.com/store/apps/details?id=com.oakever.sortparade",
+  "https://www.taptap.io/tw/app/34202034",
+  "https://learnings.jobs.feishu.cn/948023"
+ ],
+ "notes": "",
+ "issues": [],
+ "media": {
+  "matched": true,
+  "match_score": 1.0,
+  "match_name": "Sort Streak: Color Puzzle",
+  "country": "us",
+  "track_id": 6812166638,
+  "seller": "OAKEVER GAMES PTE. LTD.",
+  "genres": [
+   "Games",
+   "Puzzle",
+   "Casual",
+   "Entertainment"
+  ],
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/be/8d/93be8dd1-a300-58a6-5886-8b63e4090e21/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+  "screenshots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/8a/99/068a998b-8b1e-7dfa-f11d-3bc8b4d1b62f/1242_U002a2688_p1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/9f/42/bc9f4244-58f8-5f8c-befe-9032eb83074e/1242_U002a2688_p2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/c1/24/46c12472-7620-4973-ca38-83b32e655d40/1242_U002a2688_p3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/bc/df/d7bcdf60-af24-47bc-8bf0-391f8a3c6c1d/1242_U002a2688_p4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/cc/81/77cc8191-8eb4-7b72-7b49-e9f5a74138c6/1242_U002a2688_p5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/10/51/4b1051db-e29a-892c-5f38-a34fd53bf4ed/1242_U002a2688_p6.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/92/02/f592024b-8b56-bd67-d144-4c2c3952b0e9/2048_U002a2732_p1.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0e/df/510edf48-e3bf-e79e-0a4f-b42e650e8d22/2048_U002a2732_p2.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/2c/04/c92c047c-cf5d-cd15-0f69-a9a50de4bdfd/2048_U002a2732_p3.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/f1/81/42f181c6-8c0a-b92b-7baa-55956916b4fc/2048_U002a2732_p4.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f5/0a/71f50a8b-edf5-a9e0-fd17-10cfe6004416/2048_U002a2732_p5.jpg/626x1112bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/45/eb/d345eb8e-0198-409d-a86e-166879821d9b/2048_U002a2732_p6.jpg/626x1112bb.jpg"
+  ],
+  "description": "SORT STREAK: COLOR PUZZLE\n\nSort, match, and arrange colorful flowers in a satisfying sorting puzzle adventure!\n\nSort Streak is a relaxing color sorting puzzle game and matching game that combines simple drag-and-drop gameplay with thoughtful planning. Colorful flowers are arranged on ropes, and your goal is to sort flowers by color, match them to the right rope, complete objectives, and fill flower pots.\n\nThe gameplay is easy to learn, but every move matters. Rearrange the flowers, manage limited rope space, and find the best solution for every puzzle level. Whether you want to relax or train your logical thinking, Sort Parade offers a colorful and satisfying puzzle challenge.\n\nHOW TO PLAY\n\n• Pick up a flower or a connected group of flowers from a rope.\n• Drag the flowers onto an empty rope.\n• You can also place them onto a rope with the same color at its free end and enough space.\n• Sort and match flowers by color while carefully planning each move.\n• Complete a full group of flowers on the matching rope.\n• Watch the completed group collect into a flower pot.\n• Complete all objectives and fill the required pots to clear the level.\n\nEvery move can change the entire board. Look ahead, rearrange the flowers, and use the available rope space wisely. If there are no legal moves left, the level ends. Can you overcome every sorting challenge and complete the objectives?\n\nWHY YOU’LL LOVE SORT STREAK\n\n• Relaxing color sorting gameplay that is easy to learn.\n• Simple drag-and-drop controls for an intuitive matching game experience.\n• Colorful flowers, ropes, and satisfying sorting animations.\n• Puzzle levels ranging from easy introductions to challenging arrangements.\n• Different levels and layouts that keep the sorting adventure fresh.\n• Helpful tools, including Hint, Undo, and Add a Rope.\n• Satisfying flower grouping and flower pot collection feedback.\n• A casual puzzle game for a quick break or a longer gameplay session.\n• A fun way to practice logical thinking, spatial planning, and problem-solving.\n\nSPECIAL PUZZLE MECHANICS\n\nMystery Flowers add surprise to your color sorting adventure. Move the flowers underneath to bring a Mystery Flower to the end of the rope and reveal its true color. Once revealed, the flower can be sorted and matched according to the color rules.\n\nLocked Flowers create new obstacles and objectives. Locked flowers cannot be moved until you complete the required color objective or the required number of group objectives. Unlock new possibilities, rearrange the ropes, and find a way through each challenging puzzle level.\n\nAs you progress, the flower arrangements become more complex. You will need to read the flower order, overcome obstacles, manage limited space, and choose every move carefully.\n\nSORT, MATCH, AND TRAIN YOUR BRAIN\n\nSort Streak gives you a peaceful break while encouraging logical thinking, spatial planning, and problem-solving. Take your time to sort colorful flowers, match the right colors, complete objectives, and enjoy the satisfying feeling of solving a puzzle.\n\nWhether you enjoy sorting games, matching games, color sorting puzzles, brain teasers, or casual puzzle games, Sort Parade offers an easy-to-learn experience with satisfying challenges for every puzzle fan.\n\nCan you sort every flower, overcome every obstacle, unlock every possibility, fill every flower pot, and complete the parade? \nStart playing Sort Streak today and enjoy a colorful sorting puzzle adventure!",
+  "release_notes": "Bug Fixes and Performance Improvements",
+  "file_size_bytes": 373779456,
+  "min_os": "15.0",
+  "version": "1.0.10",
+  "release_date": "2026-10-29",
+  "rating": 4.70357,
+  "rating_count": 6484,
+  "price": "Free",
+  "advisory": "4+",
+  "url": "https://apps.apple.com/us/app/sort-streak-color-puzzle/id6812166638?uo=4",
+  "fetched_at": "2026-11-20T12:13:00+08:00"
+ },
+ "slug": "Sort_Streak_Color_Puzzle_dac872"
+}
